@@ -1,5 +1,5 @@
-<h2>Group7 Software Engineering Project <a href="https://www.cmpe.boun.edu.tr/tr/courses/cmpe352">@Cmpe352 BOUN</a></h2>
-<p>This is a group project developed by Boğaziçi University Computer Engineering department students</p>
+<h2>Group 7 Software Engineering Project <a href="https://www.cmpe.boun.edu.tr/tr/courses/cmpe352">@Cmpe352 BOUN</a></h2>
+<p>This is a group project developed by Boğaziçi University Computer Engineering students.</p>
 <h3>Developers</h3>
 <p>Necil Albayrak</p>
 <p>Muhammet Yunus Şeker</p>
