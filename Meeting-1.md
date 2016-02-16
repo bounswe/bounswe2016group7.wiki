@@ -1,6 +1,6 @@
 <p><b>Date:</b> 16.02.2016</p> 
 <p><b>Time:</b> 17.00</p> 
-<p><b>Location:</b> BM</p>
+<p><b>Location:</b> BM @Boğaziçi University North Campus</p>
 
 <p><b>Participants:</b></p>
 <ul>
@@ -23,12 +23,12 @@
 
 <p><b>Meeting Outcomes:</b></p>
 <ul>
-  <li>Group members get know each other</li>
-  <li>Meeting date has been set to tuesday 17:00</li>
-  <li>Assignment of this week's tasks</li>
+  <li>Group members met and introduced themselves to each other.</li>
+  <li>Meeting time has been decided upon as Tuesday 17:00 for further meetings.</li>
+  <li>Assigned this week's homework tasks.</li>
   <ul>
-   <li>Versioning system (Necil Albayrak)</li>
-   <li>Issue system (Aydın Aksoy)</li>
+   <li>Research and documentation of versioning system (Necil Albayrak)</li>
+   <li>Research and documentation of issue system (Aydın Aksoy)</li>
   </ul>
-  <li>Selected an organizator (Aydın Aksoy)</li>
+  <li>Selected a group organizator/communicator. (Aydın Aksoy)</li>
 </ul>
