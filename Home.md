@@ -7,7 +7,7 @@
 <p>Salih Can Egin</p>
 <p>Aydın Aksoy</p>
 <p>Kübra Eşmeli</p>
-<p>Denizalp Kapısız</p>
+
 [Denizalp Kapısız](https://github.com/bounswe/bounswe2016group7/wiki/Denizalp-KAPISIZ)
 
 
