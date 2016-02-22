@@ -2,4 +2,4 @@ I am Salih Can Egin. I am on my sixth semester as a Computer Engineer junior at 
 
 <b>E-mail:</b> salihegin94@gmail.com
 
-<b>GSM:</b> +905305153889 
+<b>GSM:</b> +905555522094 
