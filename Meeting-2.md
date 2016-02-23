@@ -16,7 +16,7 @@
 <p><b>Meeting Objectives:</b></p>
 <ul>
   <li>Distribution of second week's assignment tasks.</li>
-  <li>Discussion of uncompleted task from last week.</li>
+  <li>Discussion of uncompleted tasks from last week.</li>
   <li>Evaluating last week's feedback on progress.</li>
 </ul>
 
