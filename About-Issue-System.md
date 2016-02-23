@@ -11,3 +11,5 @@ While they're useful for developers, they're also good for the organizer of the 
 Pull requests in general are a great means of peer review and have helped to keep the quality of our code up to everyone's standards. There's a bit of overhead in that it may take a little longer for some new piece of code to be merged in, so plan accordingly. But this also means we find bugs sooner, typically before they're actually introduced into the master branch of the code.</p>
 <h3> MILESTONES </h3>
 <p>GitHub has a mechanism for milestones that is actually quite typical of many project systems these days. When you create a new milestone, it simply has a title, description, and a date choosing mechanism. You can have a nice overview during the time-boxed iteration that gives you the percentage complete. We tend to only plan one sprint ahead, but there is a milestone created for each iteration up until the end of the project. </p>
+
+<a href="https://www.lullabot.com/articles/managing-projects-with-github">Reference: www.lullabot.com</a>
