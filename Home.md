@@ -2,8 +2,8 @@
 <p>This is a group project developed by Boğaziçi University Computer Engineering students.</p>
 <h3>Developers</h3>
 <p>Necil Albayrak</p>
-[Muhammet Yunus Şeker](https://github.com/bounswe/bounswe2016group7/wiki/Muhammet-Yunus-%C5%9Eeker)
-[Yiğit Alperen Bildik](https://github.com/bounswe/bounswe2016group7/wiki/Yi%C4%9Fit-Alperen-Bildik)
+[Muhammet Yunus Şeker](https://github.com/bounswe/bounswe2016group7/wiki/Muhammet-Yunus-%C5%9Eeker)</p>
+[Yiğit Alperen Bildik](https://github.com/bounswe/bounswe2016group7/wiki/Yi%C4%9Fit-Alperen-Bildik)</p>
 <p>Salih Can Egin</p>
 [Aydın Aksoy](https://github.com/bounswe/bounswe2016group7/wiki/Ayd%C4%B1n-Aksoy)</p>
 [Kübra Eşmeli](https://github.com/bounswe/bounswe2016group7/wiki/K%C3%BCbra-E%C5%9Fmeli)<p> </p>
