@@ -14,4 +14,4 @@ Other benefits of using a VCS are even independent of working in a team or on yo
 <p>A side-effect of using a distributed VCS like Git is that it can act as a backup; every team member has a full-blown version of the project on his disk - including the project's complete history. Should your beloved central server break down (and your backup drives fail), all you need for recovery is one of your teammates' local Git repository.
 </p>
 
-<a href="https://www.git-tower.com/learn/git/ebook/mac/basics/why-use-version-control">Reference: git-tower</a>
+<a href="https://www.git-tower.com/learn/git/ebook/mac/basics/why-use-version-control">Source: git-tower</a>
