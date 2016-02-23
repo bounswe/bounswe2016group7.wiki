@@ -23,9 +23,13 @@
 
 ## Release Planning
 
+![](http://www.scrumhub.com/wp-content/uploads/2014/09/product-backlog-release.jpg)![](http://www.scrumhub.com/wp-content/uploads/2014/09/release-backlog-estimates.jpg)
+
 &emsp;The most important feature of the Scrum is that it can realisticly estimate the project release. It starts with Product Backlog. Than team identifies the user stories they want into the release. This backlog is called "Release Backlog". In release backlog there are some features and team prioritizes these user stories and estimates the time amount of work involved for each feature. Some large user stories have to be broken down into smaller and more managable chunks.
 
 ## Estimates
+
+![](http://www.scrumhub.com/wp-content/uploads/2014/09/estimations.jpg)
 
 &emsp; There are many ways to estimate a project release but frequently used are those.(Scrum uses the second approach)
 * One approach is that estimating in story points where estimates are made relative to building a small component with a known level of difficulty.
@@ -67,3 +71,5 @@ It is meeting where the team can reflect on what went right and areas of improve
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 [Scrum Wikipedia Page](https://en.wikipedia.org/wiki/Scrum_(software_development))
+
+Most Of the Pictures are linked from [ScrumHub](http://www.scrumhub.com)
