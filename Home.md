@@ -18,5 +18,5 @@
 * [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#links)
 * [About Versioning System](https://github.com/bounswe/bounswe2016group7/wiki/About-Versioning-System)
 * [About Issue System](https://github.com/bounswe/bounswe2016group7/wiki/About-Issue-System)
-* [Teamwork](https://github.com/bounswe/bounswe2016group7/wiki/Feeling-Teamwork)
- 
+* [Teamwork](https://github.com/bounswe/bounswe2016group7/wiki/Feeling-Teamwork)  
+* [Communication in Engineering](https://github.com/bounswe/bounswe2016group7/wiki/Communication-in-Software-Engineering)
