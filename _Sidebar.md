@@ -4,7 +4,7 @@
   * [Muhammet Yunus Şeker](https://github.com/bounswe/bounswe2016group7/wiki/Muhammet-Yunus-%C5%9Eeker)
   * [Denizalp Kapısız](https://github.com/bounswe/bounswe2016group7/wiki/Denizalp-KAPISIZ)
   * [Kübra Eşmeli](https://github.com/bounswe/bounswe2016group7/wiki/K%C3%BCbra-E%C5%9Fmeli)  
-  * [Yiğit Alperen Bildik]
+  * [Yiğit Alperen Bildik](https://github.com/bounswe/bounswe2016group7/wiki/Yi%C4%9Fit-Alperen-Bildik)
   * [Salih Can Egin]
   * [Necil Albayrak]
 
