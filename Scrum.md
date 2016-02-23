@@ -1,7 +1,40 @@
 # Scrum
 
-<p>Scrum is an agile software development methodology for managing product development. It is not a project temple or it is not a project architecture. It is just an ideology to help the project is done in a proper way. It is also useful in making estimates and collecting statistics about project. It defines a flexible, holistic product development strategy where a development team works as a unit to reach a common goal. A key principle of scrum is its recognition that during production processes, the customers can change their minds about what they want and need (generally called Product Backlogs), and that unpredicted challenges cannot be easily addressed in a traditional predictive or planned manner.</p>
-<p>Usually all projects starts with feature requests. These requests come from Customer, Executives, or even Team Members.These user stories are collected and constitute a Product Backlog. Product Backlog is like a wish list and we will explain it later. First look at the roles in the Scrum methodology</p>
+<p>&emsp;Scrum is an agile software development methodology for managing product development. It is not a project temple or it is not a project architecture. It is just an ideology to help the project is done in a proper way. It is also useful in making estimates and collecting statistics about project. It defines a flexible, holistic product development strategy where a development team works as a unit to reach a common goal. A key principle of scrum is its recognition that during production processes, the customers can change their minds about what they want and need (generally called Product Backlogs), and that unpredicted challenges cannot be easily addressed in a traditional predictive or planned manner.</p>
+<p>&emsp;Usually all projects starts with feature requests. These requests come from Customer, Executives, or even Team Members.These user stories are collected and constitute a Product Backlog. Product Backlog is like a wish list and we will explain it later. First look at the roles in the Scrum methodology</p>
+
+## Roles
+* Product Owner
+
+&emsp; Product Owner helps to make sure the right features make it into the product backlog representing the users and customers of the product.
+
+* Scrum Master (Because Project Manager is too boring)
+
+&emsp; Scrum Master has a job that is to make sure the project is progressing smoothly and that every member of the team has the tools they need to get their job done. He/She sets up the meetings, monitors the work being done and facilitate release planning
+
+* Developers who build the project
+
+* Testers who test the project to make sure it works right
+
+* Customer
+
+* Executives
+
+## Release Planning
+
+&emsp;The most important feature of the Scrum is that it can realisticly estimate the project release. It starts with Product Backlog. Than team identifies the user stories they want into the release. This backlog is called "Release Backlog". In release backlog there are some features and team prioritizes these user stories and estimates the time amount of work involved for each feature. Some large user stories have to be broken down into smaller and more managable chunks.
+
+## Estimates
+
+&emsp; There are many ways to estimate a project release but frequently used are those.(Scrum uses the second approach)
+* One approach is that estimating in story points where estimates are made relative to building a small component with a known level of difficulty.
+
+* First approach unfortunately cannot answer the question "When will my project ship?". So Scrum uses a estimate in hours approach but with a standart. For example we got 1,2,4,8 hour boxes and we put our release backlogs which we attend them an estimated work hour into those boxes. A 3 hours of work goes into the 4 hours box. So, all estimates in between will fall into the next larger bucket
 
 ## References
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=XU0llRltyFM
+" target="_blank"><img src="http://img.youtube.com/vi/XU0llRltyFM/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+
 [Scrum Wikipedia Page](https://en.wikipedia.org/wiki/Scrum_(software_development))
