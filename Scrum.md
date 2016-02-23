@@ -31,6 +31,14 @@
 
 * First approach unfortunately cannot answer the question "When will my project ship?". So Scrum uses a estimate in hours approach but with a standart. For example we got 1,2,4,8 hour boxes and we put our release backlogs which we attend them an estimated work hour into those boxes. A 3 hours of work goes into the 4 hours box. So, all estimates in between will fall into the next larger bucket
 
+## Sprints
+
+&emsp; Sprints are made of release backlogs and they generate a sprint backlog. They are short duration milestones that allow teams to tackle a managable chunk of the project and get it to a ship ready state. Sprints are ranged from 1 day to 30 days. Sprint backlogs have an importance that the goal of each sprint is to get a subset of the release backlog to a ready state. End of the each sprint , team members should have a fully tested product with all the features of that sprint. Also, a late finish of a sprint is a great indicator of that project is not going very well and it is not on schedule. Members can monitor each sprint with Burndown Charts.
+
+## Burndown Chart
+
+&emsp; The reason why Scrum is so popular is burndown charts, one of the best project visibility tools to ensure a project is progressing smoothly. It provides a day by day measure of the amount of work that remains in a given sprint. It goes up and down day by day but generally it goes to zero. Using the burndown chart slope of the graph can be calculated. It is also called burndown velocity, the average rate of productivity for each day. We can compare our actual velocity and projected completion date to what the team needs to do in order to finish on time. This chart has a proof that the project is on track or it is going to be late. There is a total work that the sum of the backlogs' estimated remaining times. Developers works on a backlog and at the end of the day updates the reamining time. So sprint total time changes and hopefully hits zero when sprint time ends. 
+
 ## References
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=XU0llRltyFM
