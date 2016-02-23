@@ -4,6 +4,7 @@
 <p>&emsp;Usually all projects starts with feature requests. These requests come from Customer, Executives, or even Team Members.These user stories are collected and constitute a Product Backlog. Product Backlog is like a wish list and we will explain it later. First look at the roles in the Scrum methodology</p>
 
 ## Roles
+![](https://www.safaribooksonline.com/library/view/the-professional-scrummasters/9781849688024/graphics/8024_01_04.jpg)
 * Product Owner
 
 &emsp; Product Owner helps to make sure the right features make it into the product backlog representing the users and customers of the product.
@@ -33,11 +34,25 @@
 
 ## Sprints
 
+![](http://blog.crisp.se/mattiasskarin/images/demystifyroadmaps/sprint1.png)
+
 &emsp; Sprints are made of release backlogs and they generate a sprint backlog. They are short duration milestones that allow teams to tackle a managable chunk of the project and get it to a ship ready state. Sprints are ranged from 1 day to 30 days. Sprint backlogs have an importance that the goal of each sprint is to get a subset of the release backlog to a ready state. End of the each sprint , team members should have a fully tested product with all the features of that sprint. Also, a late finish of a sprint is a great indicator of that project is not going very well and it is not on schedule. Members can monitor each sprint with Burndown Charts.
 
 ## Burndown Chart
 
+![](http://www.scrumhub.com/wp-content/uploads/2014/09/burndown-chart-formula.jpg)
+
 &emsp; The reason why Scrum is so popular is burndown charts, one of the best project visibility tools to ensure a project is progressing smoothly. It provides a day by day measure of the amount of work that remains in a given sprint. It goes up and down day by day but generally it goes to zero. Using the burndown chart slope of the graph can be calculated. It is also called burndown velocity, the average rate of productivity for each day. We can compare our actual velocity and projected completion date to what the team needs to do in order to finish on time. This chart has a proof that the project is on track or it is going to be late. There is a total work that the sum of the backlogs' estimated remaining times. Developers works on a backlog and at the end of the day updates the reamining time. So sprint total time changes and hopefully hits zero when sprint time ends. 
+
+## Daily Scrums
+
+![](http://www.scrumhub.com/wp-content/uploads/2014/09/standup-meeting.jpg)
+
+&emsp; It is an essential tool to having communication flow freely between team members. It is 15 minutes stand up talks and idea is to have fast paced standup
+
+## Review
+
+![](http://image.slidesharecdn.com/lifeb4andafterscrumfinale-090713091628-phpapp01/95/life-b4-and-after-scrum-13-728.jpg?cb=1247555862)
 
 ## References
 
