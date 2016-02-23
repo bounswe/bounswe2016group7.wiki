@@ -1,7 +1,7 @@
 <h2>Group 7 Software Engineering Project <a href="https://www.cmpe.boun.edu.tr/tr/courses/cmpe352">@Cmpe352 BOUN</a></h2>
 <p>This is a group project developed by Boğaziçi University Computer Engineering students.</p>
 <h3>Developers</h3>
-Necil Albayrak  
+[Necil Albayrak](https://github.com/bounswe/bounswe2016group7/wiki/Necil-Albayrak)  
 [Muhammet Yunus Şeker](https://github.com/bounswe/bounswe2016group7/wiki/Muhammet-Yunus-%C5%9Eeker)  
 [Yiğit Alperen Bildik](https://github.com/bounswe/bounswe2016group7/wiki/Yi%C4%9Fit-Alperen-Bildik)   
 [Salih Can Egin](https://github.com/bounswe/bounswe2016group7/wiki/Salih-Can-Egin)  
