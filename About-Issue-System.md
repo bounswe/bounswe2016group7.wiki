@@ -12,4 +12,4 @@ Pull requests in general are a great means of peer review and have helped to kee
 <h3> MILESTONES </h3>
 <p>GitHub has a mechanism for milestones that is actually quite typical of many project systems these days. When you create a new milestone, it simply has a title, description, and a date choosing mechanism. You can have a nice overview during the time-boxed iteration that gives you the percentage complete. We tend to only plan one sprint ahead, but there is a milestone created for each iteration up until the end of the project. </p>
 
-<a href="https://www.lullabot.com/articles/managing-projects-with-github"><span>Source: www.lullabot.com</span></a>
+<a href="https://www.lullabot.com/articles/managing-projects-with-github"><span>Source: lullabot</span></a>
