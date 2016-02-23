@@ -11,4 +11,4 @@ There are some real nice tips on how to communicate on here. It also has a "TL;D
 * NEVER discourage anyone from submitting patches or bug reports to your open-source project, or any other.
 * Effective communication is a skill worth improving, inside engineering and out.
 
-<b>Source:</b> (https://www.alfajango.com/blog/communicating-with-engineers-and-contributing-to-open-source/)
+<b>Source:</b> https://www.alfajango.com/blog/communicating-with-engineers-and-contributing-to-open-source/
