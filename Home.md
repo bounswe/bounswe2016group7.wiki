@@ -19,3 +19,4 @@
 * [About Issue System](https://github.com/bounswe/bounswe2016group7/wiki/About-Issue-System)
 * [Teamwork](https://github.com/bounswe/bounswe2016group7/wiki/Feeling-Teamwork)  
 * [Communication in Engineering](https://github.com/bounswe/bounswe2016group7/wiki/Communication-in-Software-Engineering)
+* [Lifecycles in Software Engineering](https://github.com/bounswe/bounswe2016group7/wiki/Lifecycles-in-Software-Engineering)
