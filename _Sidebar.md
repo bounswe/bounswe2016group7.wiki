@@ -9,4 +9,19 @@
   * [Necil Albayrak]
 
 ***
+
+* <h3>Meetings</h3>  
+  * [Meeting 1 - 16.02.2016](https://github.com/bounswe/bounswe2016group7/wiki/Meeting-1)
+  * [Meeting 2 - 23.02.2016](https://github.com/bounswe/bounswe2016group7/wiki/Meeting-2)
+
+***
+
+* <h3>Useful Information</h3>  
+  * [General Tutorials](https://github.com/bounswe/bounswe2016group7/wiki/Useful-Information-and-Tutorials)  
+  * [About Versioning System](https://github.com/bounswe/bounswe2016group7/wiki/About-Versioning-System)
+  * [About Issue System](https://github.com/bounswe/bounswe2016group7/wiki/About-Issue-System)
+  * [Teamwork](https://github.com/bounswe/bounswe2016group7/wiki/Feeling-Teamwork)  
+  * [Communication in Engineering](https://github.com/bounswe/bounswe2016group7/wiki/Communication-in-Software-Engineering)
+  * [Lifecycles in Software Engineering](https://github.com/bounswe/bounswe2016group7/wiki/Lifecycles-in-Software-Engineering)
+  * [Good and Bad Practices in Software Engineering](https://github.com/bounswe/bounswe2016group7/wiki/Good-and-Bad-Practices-in-Software-Engineering)
   
