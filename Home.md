@@ -1,13 +1,13 @@
 <h2>Group 7 Software Engineering Project <a href="https://www.cmpe.boun.edu.tr/tr/courses/cmpe352">@Cmpe352 BOUN</a></h2>
 <p>This is a group project developed by Boğaziçi University Computer Engineering students.</p>
 <h3>Developers</h3>
-<p>Necil Albayrak</p>
-[Muhammet Yunus Şeker](https://github.com/bounswe/bounswe2016group7/wiki/Muhammet-Yunus-%C5%9Eeker)</p>
-[Yiğit Alperen Bildik](https://github.com/bounswe/bounswe2016group7/wiki/Yi%C4%9Fit-Alperen-Bildik)</p>
-<p>Salih Can Egin</p>
-[Aydın Aksoy](https://github.com/bounswe/bounswe2016group7/wiki/Ayd%C4%B1n-Aksoy)</p>
-[Kübra Eşmeli](https://github.com/bounswe/bounswe2016group7/wiki/K%C3%BCbra-E%C5%9Fmeli)<p> </p>
-[Denizalp Kapısız](https://github.com/bounswe/bounswe2016group7/wiki/Denizalp-KAPISIZ)
+Necil Albayrak  
+[Muhammet Yunus Şeker](https://github.com/bounswe/bounswe2016group7/wiki/Muhammet-Yunus-%C5%9Eeker)  
+[Yiğit Alperen Bildik](https://github.com/bounswe/bounswe2016group7/wiki/Yi%C4%9Fit-Alperen-Bildik)   
+Salih Can Egin  
+[Aydın Aksoy](https://github.com/bounswe/bounswe2016group7/wiki/Ayd%C4%B1n-Aksoy)  
+[Kübra Eşmeli](https://github.com/bounswe/bounswe2016group7/wiki/K%C3%BCbra-E%C5%9Fmeli)  
+[Denizalp Kapısız](https://github.com/bounswe/bounswe2016group7/wiki/Denizalp-KAPISIZ)  
 
 <h3>Meetings</h3>  
 * [Meeting 1 - 16.02.2016](https://github.com/bounswe/bounswe2016group7/wiki/Meeting-1)
