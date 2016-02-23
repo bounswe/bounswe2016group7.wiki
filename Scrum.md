@@ -48,7 +48,13 @@
 
 ![](http://www.scrumhub.com/wp-content/uploads/2014/09/standup-meeting.jpg)
 
-&emsp; It is an essential tool to having communication flow freely between team members. It is 15 minutes stand up talks and idea is to have fast paced standup
+&emsp; It is an essential tool to having communication flow freely between team members. It is 15 minutes stand up talks and idea is to have fast paced standup meetings where team members quickly list the work completed since the last meeting, and obstacles in their way. Daily meeting ensures the team is always in insync and prevents the late notification of a major issue.
+
+## Sprint Retrospective Meeting
+
+![](http://www.scrumhub.com/wp-content/uploads/2014/09/sprint-retrospectives.jpg)
+
+It is meeting where the team can reflect on what went right and areas of improvement.
 
 ## Review
 
