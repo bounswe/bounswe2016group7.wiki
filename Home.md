@@ -5,7 +5,7 @@
 <p>Muhammet Yunus Şeker</p>
 <p>Yiğit Alperen Bildik</p>
 <p>Salih Can Egin</p>
-<p>Aydın Aksoy</p>
+[Aydın Aksoy](https://github.com/bounswe/bounswe2016group7/wiki/Ayd%C4%B1n-Aksoy)
 <p>Kübra Eşmeli</p>
 
 [Denizalp Kapısız](https://github.com/bounswe/bounswe2016group7/wiki/Denizalp-KAPISIZ)
