@@ -13,6 +13,7 @@
 * [Meeting 1 - 16.02.2016](https://github.com/bounswe/bounswe2016group7/wiki/Meeting-1)
 
 <h3>Useful Information</h3>  
+* [General Tutorials](https://github.com/bounswe/bounswe2016group7/wiki/Useful-Information-and-Tutorials)  
 * [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#links)
 * [About Versioning System](https://github.com/bounswe/bounswe2016group7/wiki/About-Versioning-System)
 * [About Issue System](https://github.com/bounswe/bounswe2016group7/wiki/About-Issue-System)
