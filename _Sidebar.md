@@ -5,7 +5,7 @@
   * [Denizalp Kapısız](https://github.com/bounswe/bounswe2016group7/wiki/Denizalp-KAPISIZ)
   * [Kübra Eşmeli](https://github.com/bounswe/bounswe2016group7/wiki/K%C3%BCbra-E%C5%9Fmeli)  
   * [Yiğit Alperen Bildik](https://github.com/bounswe/bounswe2016group7/wiki/Yi%C4%9Fit-Alperen-Bildik)
-  * [Salih Can Egin]
+  * [Salih Can Egin](https://github.com/bounswe/bounswe2016group7/wiki/Salih-Can-Egin)
   * [Necil Albayrak]
 
 ***
