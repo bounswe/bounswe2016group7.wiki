@@ -10,4 +10,4 @@
 [Denizalp Kapısız](https://github.com/bounswe/bounswe2016group7/wiki/Denizalp-KAPISIZ)
 
 <h3>Meetings</h3>  
-*[Meeting 1 - 16.02.2016](https://github.com/bounswe/bounswe2016group7/wiki/Meeting-1)
+* [Meeting 1 - 16.02.2016](https://github.com/bounswe/bounswe2016group7/wiki/Meeting-1)
