@@ -38,3 +38,16 @@ Quora: How important is communication skills for a software engineer?
 Here is a good explanation of communication on agile software teams with illustrations and graphs. Author, Scott W. Ambler, simply compares the effectiveness of communication ways and tools within stakeholders and team members. 
 
 <b>Source:</b>http://www.agilemodeling.com/essays/communication.htm
+
+***
+
+Some may argue that the effectiveness of communication in software engineering may depends on various factors. It is a well known fact that the failure of the software projects depends mainly on the communication problems. There are three major causes for the lack of communication between the stakeholders and analysts:
+
+* Ineffectiveness of the current communication channels
+* Restrictions on expressiveness imposed by notations
+* Social and organizational barriers
+
+These terms are explained more detailed in the article Communication Problems in Requirements Engineering: A Field Study.
+
+<b>Source:</b>http://www.cs.toronto.edu/~sme/papers/1996/NASA-IVV-96-002.pdf
+
