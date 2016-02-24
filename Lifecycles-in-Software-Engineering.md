@@ -79,3 +79,4 @@ In software development, the V-model represents a development process that may b
 
 3.4	User acceptance testing
 
+Source: [Wikipedia](https://en.wikipedia.org/wiki/V-Model_(software_development))
