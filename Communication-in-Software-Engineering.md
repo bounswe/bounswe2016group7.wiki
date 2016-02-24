@@ -13,6 +13,8 @@ There are some real nice tips on how to communicate on here. It also has a "TL;D
 
 <b>Source:</b> https://www.alfajango.com/blog/communicating-with-engineers-and-contributing-to-open-source/
 
+***
+
 According to the 7 Cs, communication needs to be:
 * Clear.
 * Concise.
