@@ -35,6 +35,6 @@ Quora: How important is communication skills for a software engineer?
 ***
 ![alt text](http://agilemodeling.com/images/communicationModes.gif)
 
-Here is a good explanation of communication on agile software teams with illustrations and graphs. Author, Scott W. Ambler, simply compares the effectiveness of communivation ways and tools within stakeholder and team members. 
+Here is a good explanation of communication on agile software teams with illustrations and graphs. Author, Scott W. Ambler, simply compares the effectiveness of communication ways and tools within stakeholders and team members. 
 
 <b>Source:</b>http://www.agilemodeling.com/essays/communication.htm
