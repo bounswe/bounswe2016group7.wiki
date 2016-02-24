@@ -9,7 +9,7 @@ There are some real nice tips on how to communicate on here. It also has a "TL;D
 * Be courteous but clear when submitting patches or bug reports to open-source projects.
 * If someone submits a patch to your open-source project, don't dismiss their work by re-implementing their patch yourself.
 * NEVER discourage anyone from submitting patches or bug reports to your open-source project, or any other.
-* Effective communication is a skill worth improving, inside engineering and out.
+* Effective communication is a skill worth improving, inside engineering and out.  
 
 <b>Source:</b> https://www.alfajango.com/blog/communicating-with-engineers-and-contributing-to-open-source/
 
@@ -23,5 +23,6 @@ According to the 7 Cs, communication needs to be:
 * Coherent.
 * Complete.
 * Courteous.  
-In this article, 7 Cs of Communication is explained, and it is illustrated for each element with both good and bad examples.
+In this article, 7 Cs of Communication is explained, and it is illustrated for each element with both good and bad examples.  
+
 <b>Source:</b>https://www.mindtools.com/pages/article/newCS_85.htm
