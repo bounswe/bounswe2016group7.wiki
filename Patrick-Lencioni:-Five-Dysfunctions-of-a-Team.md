@@ -1,4 +1,4 @@
-# Five Dysfunction of a Team
+# Five Dysfunctions of a Team
 
 &emsp; Patrick Lencioni talks about the leadership and it specifies his topic to leadership about the people on your team. In that video he touches the point of "absence of trust" in a team which is the one of the five dysfunctions that he describes.
 
