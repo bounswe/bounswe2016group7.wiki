@@ -19,3 +19,9 @@ Quora is a great web-site that works on a question-answer basis. Here is a good 
 Here is a nice guideline for applying agile development. There are links to sources in every single element on the list. There is also some information about Scrum as well: 
 
 <b>Source:</b>https://effectivesoftwaredesign.com/2013/11/20/35-agile-development-best-practices/
+
+***
+
+A funny but bad example of project managing:
+
+https://www.youtube.com/watch?v=P6v-I9VvTq4
