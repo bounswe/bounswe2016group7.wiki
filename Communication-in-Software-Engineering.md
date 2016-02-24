@@ -26,3 +26,8 @@ According to the 7 Cs, communication needs to be:
 In this article, 7 Cs of Communication is explained, and it is illustrated for each element with both good and bad examples.  
 
 <b>Source:</b>https://www.mindtools.com/pages/article/newCS_85.htm
+
+***
+
+Quora: How important is communication skills for a software engineer?
+<b>Source:</b>https://www.quora.com/How-important-is-communication-skills-for-a-software-engineer
