@@ -22,6 +22,6 @@ According to the 7 Cs, communication needs to be:
 * Correct.
 * Coherent.
 * Complete.
-* Courteous.
-* In this article, 7 Cs of Communication is explained, and it is illustrated for each element with both good and bad examples.
+* Courteous.  
+In this article, 7 Cs of Communication is explained, and it is illustrated for each element with both good and bad examples.
 <b>Source:</b>https://www.mindtools.com/pages/article/newCS_85.htm
