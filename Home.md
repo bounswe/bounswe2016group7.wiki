@@ -22,4 +22,4 @@
 * [Lifecycles in Software Engineering](https://github.com/bounswe/bounswe2016group7/wiki/Lifecycles-in-Software-Engineering)
 * [Good and Bad Practices in Software Engineering](https://github.com/bounswe/bounswe2016group7/wiki/Good-and-Bad-Practices-in-Software-Engineering)
 * [About Scrum](https://github.com/bounswe/bounswe2016group7/wiki/Scrum)  
-* [Five Dysfunctions of a Team](https://github.com/bounswe/bounswe2016group7/wiki/Patrick-Lencioni:-Five-Dysfunction-of-a-Team)
+* [Five Dysfunctions of a Team](https://github.com/bounswe/bounswe2016group7/wiki/Patrick-Lencioni:-Five-Dysfunctions-of-a-Team)
