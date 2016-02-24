@@ -31,3 +31,10 @@ In this article, 7 Cs of Communication is explained, and it is illustrated for e
 
 Quora: How important is communication skills for a software engineer?
 <b>Source:</b>https://www.quora.com/How-important-is-communication-skills-for-a-software-engineer
+
+***
+![alt text](http://agilemodeling.com/images/communicationModes.gif)
+
+Here is a good explanation of communication on agile software teams with illustrations and graphs. Author, Scott W. Ambler, simply compares the effectiveness of communivation ways and tools within stakeholder and team members. 
+
+<b>Source:</b>http://www.agilemodeling.com/essays/communication.htm
