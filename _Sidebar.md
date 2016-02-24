@@ -21,7 +21,7 @@
   * [About Versioning System](https://github.com/bounswe/bounswe2016group7/wiki/About-Versioning-System)
   * [About Issue System](https://github.com/bounswe/bounswe2016group7/wiki/About-Issue-System)
   * [Scrum Documentation](https://github.com/bounswe/bounswe2016group7/wiki/Scrum)
-  * [Patrick Lencioni: Five Dysfunction of a Team](https://github.com/bounswe/bounswe2016group7/wiki/Patrick-Lencioni:-Five-Dysfunctions-of-a-Team)
+  * [Patrick Lencioni: Five Dysfunctions of a Team](https://github.com/bounswe/bounswe2016group7/wiki/Patrick-Lencioni:-Five-Dysfunctions-of-a-Team)
   * [Teamwork](https://github.com/bounswe/bounswe2016group7/wiki/Feeling-Teamwork)  
   * [Communication in Engineering](https://github.com/bounswe/bounswe2016group7/wiki/Communication-in-Software-Engineering)
   * [Lifecycles in Software Engineering](https://github.com/bounswe/bounswe2016group7/wiki/Lifecycles-in-Software-Engineering)
