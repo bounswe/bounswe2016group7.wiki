@@ -58,13 +58,24 @@ In software development, the V-model represents a development process that may b
 <b>Phases</b>
 
 1	Verification phases
+
 1.1	Requirements analysis
+
 1.2	System design
+
 1.3	Architecture design
+
 1.4	Module design
+
 2       Implemantation
+
 3	Validation phases
+
 3.1	Unit testing
+
 3.2	Integration testing
+
 3.3	System testing
+
 3.4	User acceptance testing
+
