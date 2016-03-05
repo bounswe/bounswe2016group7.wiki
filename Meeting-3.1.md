@@ -50,6 +50,6 @@
      + [Kübra Esmeli](https://github.com/bounswe/bounswe2016group7/wiki/K%C3%BCbra-E%C5%9Fmeli) - Tutorials Point
      + [Necil Albayrak](https://github.com/bounswe/bounswe2016group7/wiki/Necil-Albayrak) - Code Academy/ Stack Overflow
 
-* Deadline for the given assignments is 08.03.2016 Monday 23:59
+* Deadline for the given assignments is 07.03.2016 Monday 23:59
 
 * A second meeting for this week is scheduled to Monday in order to finalize the homework and plan what pages will be edited or not
