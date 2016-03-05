@@ -28,3 +28,10 @@
   * [Lifecycles in Software Engineering](https://github.com/bounswe/bounswe2016group7/wiki/Lifecycles-in-Software-Engineering)
   * [Good and Bad Practices in Software Engineering](https://github.com/bounswe/bounswe2016group7/wiki/Good-and-Bad-Practices-in-Software-Engineering)
   
+***
+
+* <b>About Project</b> 
+  * [Domain Analysis](https://github.com/bounswe/bounswe2016group7/wiki/Domain-Analysis)  
+  * [User Stories](https://github.com/bounswe/bounswe2016group7/wiki/User-Stories)  
+  * [Personas](https://github.com/bounswe/bounswe2016group7/wiki/Personas)  
+  * [Features/Themes](https://github.com/bounswe/bounswe2016group7/wiki/Features)  
