@@ -31,7 +31,7 @@
 ***
 
 * <b>About Project</b> 
-  * [Project Description]()  
+  * [Project Description](https://github.com/bounswe/bounswe2016group7/wiki/Project-Description)  
   * [Domain Analysis](https://github.com/bounswe/bounswe2016group7/wiki/Domain-Analysis)  
   * [User Stories](https://github.com/bounswe/bounswe2016group7/wiki/User-Stories)  
   * [Personas](https://github.com/bounswe/bounswe2016group7/wiki/Personas)  
