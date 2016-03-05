@@ -25,12 +25,9 @@
 * [About Scrum](https://github.com/bounswe/bounswe2016group7/wiki/Scrum)  
 * [Five Dysfunctions of a Team](https://github.com/bounswe/bounswe2016group7/wiki/Patrick-Lencioni:-Five-Dysfunctions-of-a-Team)
 
-<h3> Issue Label Customization </h3>
-
-* **bug**:
-* **duplicate**:
-* **enhancement**:
-* **help wanted**:
-* **invalid**:
-* **question**:
-* **request**:
+<h3>About Project</h3>
+* [Project Description](https://github.com/bounswe/bounswe2016group7/wiki/Project-Description)  
+* [Domain Analysis](https://github.com/bounswe/bounswe2016group7/wiki/Domain-Analysis)  
+* [User Stories](https://github.com/bounswe/bounswe2016group7/wiki/User-Stories)  
+* [Personas](https://github.com/bounswe/bounswe2016group7/wiki/Personas)  
+* [Features/Themes](https://github.com/bounswe/bounswe2016group7/wiki/Features)  
