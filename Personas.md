@@ -27,7 +27,7 @@
   * Welders
   * Plumbers
 
-<b>Note:</b> Any other ordinary people who want to improve themselves on various materials are also can be users.
+<b>Note:</b> Any other ordinary people who want to improve themselves on various materials also can be users.
  
 ***
 
