@@ -46,7 +46,7 @@ A user story encapsulates the action of one function making it possible for soft
      + Rate should be Integer.
      + I should not be able to rate a course for twice.
 
-* As an attentive user, I want to rate a user page so that a person who gives lectures in a professional way or a person who contributes and comments to discussions can be seen on top of the searches and prioritized over the other lecturers.
+* As an attentive user, I want to rate a user page so that a person who gives lectures in a professional way or a person who deliberately contributes and comments to discussions can be seen on top of the searches and prioritized over the other lecturers.
 
      + Rating should be over 5.
      + Rate should be Integer.
