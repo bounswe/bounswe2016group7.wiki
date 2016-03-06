@@ -40,7 +40,7 @@ A user story encapsulates the action of one function making it possible for soft
 
 <h3> Rating and Badges </h3>
 
-* As an attentive user, I want to rate a course page so that well organized and deserving courses can be seen on top of the searches and prioritized over courses having same topic.
+* As an attentive user, I want to rate a course page so that well organized and deserving courses can be seen on top of the searches and prioritized over courses having the same topic.
 
      + Rating should be on 5.
      + Rate should be Integer.
