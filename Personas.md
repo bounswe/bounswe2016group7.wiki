@@ -49,7 +49,23 @@ A user persona is a representation of the goals and behavior of a hypothesized g
   * Actors
   * Writers
 * <b>Skilled Workers</b>
-  * Gardeners
+
+  * **Eva Menderes**
+      
+    <img src="http://i.dailymail.co.uk/i/pix/2010/05/11/article-1277389-0040548E00000258-919_468x572.jpg" height="200" width="200">
+     
+    Eva Menderes is 22 years old. She is from Spain. She spent her childhood there but after that she moved to USA and started her own career as a gardener at the age of 18. Although her parents were mumbling about that, she did not quit her passions and did not attend a university at all. 
+    
+    Eva thinks that gardening is an art and she wants everyone to see what is she capable of especially she wants her parents to see how successful she is. She wants to be one of the famous gardeners, but first, she wants gardeners to be able to get famous. She wants her work to reach more people via internet or TV.  
+
+  * **Dean Winchester**
+    
+    <img src="http://super-natural.ucoz.ru/_ph/2/394952594.jpg" height="200" width="200">
+
+     Dean Winchester is a well-skilled hunter. He was born on 24 January 1979 in Kansas. He is a mature, naive, emotional and loving man. He also has a younger brother: Sam Winchester. After their mother was killed by demons, her father started investigating supernatural things and became an demon hunter, also raised Sam and Dean to be demon hunters.
+     
+     Time to time, Dean faces some horrible situations and he is left with no chance except making a deal with demons. Finding a demon to make a deal is not so easy and demons may not always keep their promises either. Dean's wish is to have a social network that consists of real demon accounts and provide a platform to make serious contracts. Also the feedback from the user should be taken into account so that only the trustworthy demons should be reachable.
+ 
   * Welders
   * Plumbers
 
@@ -60,6 +76,6 @@ A user persona is a representation of the goals and behavior of a hypothesized g
       
       Ayşe Bacı is 62 years old and she is a housewife of a happy family. She is married for 43 years and her husband  still loves her to death. She got a huge kitchen and she is able to make delicious "gold day" dinners. She loves to go to gold days with her neighbors and friends because she wants to be more social and more aware of the gossips turn around at her neighborhood.
 
-      Ayşe has a goal. She wants to be a more popular person within her friends so that she can be happier and more social. She knows that the only way to be a more popular person is to make more delicious gold day dinners (especially kısır). So, she is asking her son to find a website that she can search a material or a course for how to make a more delicious gold day dinner(especially kısır) so that she can learn new techniques from the instructor and share her experiences or discuss with other housewifes. 
+      Ayşe has a goal. She wants to be a more popular person within her friends so that she can be happier and more social. She knows that the only way to be a more popular person is to make more delicious gold day dinners (especially kısır). So, she is asking her son to find a website that she can search a material or a course for how to make a more delicious gold day dinner(especially kısır) so that she can learn new techniques from the instructor and share her experiences or discuss with other housewives. 
 
 <h3>Persona Examples</h3>
