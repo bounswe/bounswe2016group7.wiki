@@ -18,7 +18,6 @@ Themes may be thought of as groups of related stories. Often the stories all con
 * <b>Users should be able to take self-tests. Their progress on them should also be tracked.</b>
 * <b>Users should be able to share their progress on social media.</b>
 * <b>Discussion pages should allow for user generated content(videos, links about the material, etc.).</b>
-* <b>Material on site should be categorized with semantic tags.</b>
 * <b>There should be a ranking system for lectures/material/users.</b>
 * <b>Users should be able to see recommendations based on their current progress and lectures/material.</b>
 * <b>A general glossary should be available for the users who give lectures or contribute material for definitions.</b>
