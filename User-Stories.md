@@ -42,7 +42,7 @@ A user story encapsulates the action of one function making it possible for soft
 
 * As an attentive user, I want to rate a course page so that well organized and deserving courses can be seen on top of the searches and prioritized over courses having the same topic.
 
-     + Rating should be on 5.
+     + Rating should be over 5.
      + Rate should be Integer.
      + I should not be able to rate a course for twice.
   
