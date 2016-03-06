@@ -7,3 +7,14 @@ A user story encapsulates the action of one function making it possible for soft
 ***
 
 <h3>Example User Stories</h3>
+
+* As a teacher, I want to associate questions with my material so that people who ask that questions to the search engine can find my lectures with the related questions.
+
+* As a musician, I want all the content about music to be categorized so that I can see all the materials and lectures about music processionally.
+
+* As a university student, I want to see if the materials are available in my local language so that I don't waste time looking at the materials whose languages I don't speak.
+
+* As a university student, I want to take self-tests after I study the material so that I can measure my understanding of the topic.
+  
+* As a university student, I want to see the answers of the tests after I take them so that I can see my mistakes and misunderstandings.
+  
