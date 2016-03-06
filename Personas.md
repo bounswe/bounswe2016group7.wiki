@@ -11,6 +11,13 @@ A user persona is a representation of the goals and behavior of a hypothesized g
 <h3>General Persona Categories</h3>
 
 * <b>University Students</b>
+  * **Emre Eruhlu**
+
+    <img src="http://gamanoid.ru/wp-content/uploads/2015/11/latenight_gamer_by_havocghost-d38qhms.jpg" height="125" width="200">
+ 
+    Emre is a 21-year-old CET freshman at Boğaziçi University. He is apart from his family for the first time in his life.  He enjoys most of his time hanging out with his friends, watching sport events and playing video games. Since its his first year at the university, he is not motivated enough to actually care about the courses he is taking. His focus is mainly on traveling İstanbul, seeing as many places as he can. He also participates movie and game nights with his flatmates, therefore his sleeping pattern is irregular, strictly speaking he is quite a night owl.
+
+    Besides, he is aware that he needs to pass the physics course that he is struggling going to its classes at 9 am because his unique schedule makes it challenging for him to go to morning classes.  So he wants to be able to learn these class' subjects while keeping his habits and social life unchanged. He is searching for an online learning environment to achieve his goal.
 
 * <b>Professors/Teachers</b>
 
