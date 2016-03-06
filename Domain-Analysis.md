@@ -1,3 +1,27 @@
 <h2>What is "Domain Analysis"?</h2>
 In software engineering, domain analysis, or product line analysis, is the process of analyzing related software systems in a domain to find their common and variable parts. It is a model of wider business context for the system.  
 <b>Source:</b> https://en.wikipedia.org/wiki/Domain_analysis
+
+***
+
+<h3>Why is our project is different from Piazza</h3>
+	
+Piazza is a platform where the instructors and students meet on web. Like our project it has the same purpose: serving a better learning environment for students, increasing a communication among instructors and students. By the end of 2011, it was using by over 330 schools and tens of thousands of students*. The similarities between Piazza and our project are:
+	
+<li>They both offer Q&A section where students can ask and answer question, while the instructor controls.</li>
+<li>They both offer a separate resource page, which can be edited only by the instructor, in order to share course materials and related resources.</li>
+<li>They both offer a mobile platform ,beside the web application, to get notified instantly from any message or update about the course.</li>
+<li>They both offer a feedback system to evaluate the course itself and the instructor.</li>
+       
+<br />
+While Piazza is aiming universities, our project will be available to anyone who wants to learn, and these are the key features that distinguishes our project from the Piazza. 
+
+
+<li>In Piazza a student cannot enroll to a course, he/she need to be invited by the instructor,  whereas in our project, a student can browse through the available courses and enroll any of them.</li>
+<li>In Piazza most of the courses limited by a certain university, whereas in our project people around the world can take and contribute to a course. </li>
+
+<br />
+To review, even the two project have the same purpose, Piazza is limited by the university professors and students, but our project will be a platform where students are free to take any courses by their interests. This will create an environment which has different approaches by people with various backgrounds. 
+
+
+<b>Source:</b>*http://www.nytimes.com/2011/07/04/technology/04piazza.html?pagewanted=1&ref=technology
