@@ -24,4 +24,4 @@ While Piazza is aiming universities, our project will be available to anyone who
 To review, even the two project have the same purpose, Piazza is limited by the university professors and students, but our project will be a platform where students are free to take any courses by their interests. This will create an environment which has different approaches by people with various backgrounds. 
 
 
-<b>Source:</b>*http://www.nytimes.com/2011/07/04/technology/04piazza.html?pagewanted=1&ref=technology
+<b>*Source:</b>http://www.nytimes.com/2011/07/04/technology/04piazza.html?pagewanted=1&ref=technology
