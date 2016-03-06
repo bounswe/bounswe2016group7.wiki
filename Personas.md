@@ -48,6 +48,11 @@ A user persona is a representation of the goals and behavior of a hypothesized g
 
 * <b>People Want to Improve themselves</b>
     * **Ayşe Bacı**
-    ![](http://www.mayadroomajans.com/CastImages/1b524729-1cd6-4032-93df-3b943ad188cc/1.jpg)
+   
+      <img src="http://www.mayadroomajans.com/CastImages/1b524729-1cd6-4032-93df-3b943ad188cc/1.jpg" height="200" width="170">
+      
+      Ayşe Bacı is 62 years old and she is a housewife of a happy family. She is married for 43 years and her husband  still loves her to death. She got a huge kitchen and she is able to make delicious "gold day" dinners. She loves to go to gold days with her neighbors and friends because she wants to be more social and more aware of the gossips turn around at her neighborhood.
+
+      Ayşe has a goal. She wants to be a more popular person within her friends so that she can be happier and more social. She knows that the only way to be a more popular person is to make more delicious gold day dinners (especially kısır). So, she is asking her son to find a website that she can search a material or a course for how to make a more delicious gold day dinner(especially kısır) so that she can learn new techniques from the instructor and share her experiences or discuss with other housewifes. 
 
 <h3>Persona Examples</h3>
