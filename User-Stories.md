@@ -51,4 +51,41 @@ A user story encapsulates the action of one function making it possible for soft
      + Rating should be over 5.
      + Rate should be Integer.
      + I should not be able to rate a user for twice but I can change my rate
+
+<h3> Semantic Search </h3>
   
+* As a typical user, when I search “Why is solar power is good?” I want to be able to see the related courses like clean energy, environmental pollution or global warming. Therefore, I can see recommended courses without making a new search.
+
+     + There should be at most 10 courses.
+     + Courses must be ordered by their similarities 
+
+<h3> Course Main Page </h3>
+
+* As a typical user, before enrolling a course, I want to see what are the requirements for the course so that, I can avoid to take a course which needs detailed knowledge about the topic.
+
+     + Advance courses must includes required knowledge
+     + If the course has a previous course, it must be indicated.
+
+* As an instructor, I should be able to upload different types of course material to the main page; therefore, the students  can reach various materials. 
+
+     + It should support document files like .pdf, .ppt, .doc,
+     + It should support multimedia files like .mp4, .mp3,
+     + This materials should also be accessible from the mobile application
+
+
+<h3> Discussion Page </h3>
+
+* As an instructor, when a student have a question , he/she should be able to ask to the discussion platform, where students can reply; so, I can save time and students can brainstorm.
+
+    + When I make a comment, it should be in a different color. 
+    + I should be able to delete comments which has false information.  
+
+<h3> Mobile Application </h3>
+
+* As a typical user, I want to have a mobile application to get notified instantly when someone writes to the discussion that I created.
+
+     + It should be supported on Android,
+     + It should be able to give notifications,
+     + It should check for an update every 15-minutes.
+
+
