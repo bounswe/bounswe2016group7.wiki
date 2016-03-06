@@ -20,5 +20,5 @@ A user story encapsulates the action of one function making it possible for soft
 
 <h3> Sharing </h3>
 
-* As a social media user, I want to share a course on social media so that my friends can see it and be informed and may be they want to take that course too.
+* As a social media user, I want to share a course on social media so that my friends can see it and be informed and maybe they want to take that course too.
   
