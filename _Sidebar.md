@@ -10,6 +10,15 @@
 
 ***
 
+* <b>About Project</b> 
+  * [Project Description](https://github.com/bounswe/bounswe2016group7/wiki/Project-Description)  
+  * [Domain Analysis](https://github.com/bounswe/bounswe2016group7/wiki/Domain-Analysis)  
+  * [User Stories](https://github.com/bounswe/bounswe2016group7/wiki/User-Stories)  
+  * [Personas](https://github.com/bounswe/bounswe2016group7/wiki/Personas)  
+  * [Features/Themes](https://github.com/bounswe/bounswe2016group7/wiki/Features)  
+
+***
+
 * <b>Meetings</b>  
   * [Meeting 1 - 16.02.2016](https://github.com/bounswe/bounswe2016group7/wiki/Meeting-1)
   * [Meeting 2 - 23.02.2016](https://github.com/bounswe/bounswe2016group7/wiki/Meeting-2)
@@ -28,11 +37,3 @@
   * [Lifecycles in Software Engineering](https://github.com/bounswe/bounswe2016group7/wiki/Lifecycles-in-Software-Engineering)
   * [Good and Bad Practices in Software Engineering](https://github.com/bounswe/bounswe2016group7/wiki/Good-and-Bad-Practices-in-Software-Engineering)
   
-***
-
-* <b>About Project</b> 
-  * [Project Description](https://github.com/bounswe/bounswe2016group7/wiki/Project-Description)  
-  * [Domain Analysis](https://github.com/bounswe/bounswe2016group7/wiki/Domain-Analysis)  
-  * [User Stories](https://github.com/bounswe/bounswe2016group7/wiki/User-Stories)  
-  * [Personas](https://github.com/bounswe/bounswe2016group7/wiki/Personas)  
-  * [Features/Themes](https://github.com/bounswe/bounswe2016group7/wiki/Features)  
