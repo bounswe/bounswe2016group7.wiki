@@ -24,7 +24,7 @@ A user story encapsulates the action of one function making it possible for soft
     + I should be able to share on Facebook
     + I should be able to share on Twitter
 
-<h3> User Profile </h3>
+<h3> User(Student/Teacher) Profile </h3>
 
 * As a typical user, I want to be able to create a user profile so that people can see my information, profile picture, my rating and have an idea about me.
 
@@ -32,4 +32,6 @@ A user story encapsulates the action of one function making it possible for soft
     + I should be able to edit my info.
     + My rating should be seen on my user page.
     + I should be able to upload profile picture .jpeg , .png.
+
+* As a lecturer of a course, I want a section on my profile page about my other courses so that my students a from a course can see and access to my other courses.
   
