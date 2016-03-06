@@ -29,13 +29,13 @@ A user persona is a representation of the goals and behavior of a hypothesized g
 * <b>Artists</b>
   * Sculptors
   
-  * **Bob Ross**
+  * **Rob Boss**
 
     <img src="http://s3.amazonaws.com/cdn.roosterteeth.com/uploads/images/d5f455e9-d831-488d-bfb3-f29d83178368/original/2136878-1446691562840-889540a40debce92b4c8015c4d7767a2_400x400.jpeg" height="200" width="200">
  
-    Bob Ross is an American painter and art instructor. He got no money and no income but he thinks that there is more important things than money. He is 52 years old. He loves painting happy trees and beating the devil out of his brush. He is painting for 30+ years and his motto is "There is no mistakes, there is only happy accidents".
+    Rob Boss is an American painter and art instructor. He got no money and no income but he thinks that there is more important things than money. He is 52 years old. He loves painting happy trees and beating the devil out of his brush. He is painting for 30+ years and his motto is "There is no mistakes, there is only happy accidents".
 
-    Bob has a goal. His goal is to introduce his life motto and painting style to people so that he makes people love the world and get a more positive thinking about their painting talent. So, He wants to find a platform that he can create a course named "The Joy Of Painting" and add that platform his videos while painting and telling wise words.
+    Rob has a goal. His goal is to introduce his life motto and painting style to people so that he makes people love the world and get a more positive thinking about their painting talent. So, He wants to find a free platform that he can create a course named "The Joy Of Painting" and add that platform his videos while painting and telling wise words.
 
 
   * Musicians
@@ -46,8 +46,8 @@ A user persona is a representation of the goals and behavior of a hypothesized g
   * Welders
   * Plumbers
 
-<b>Note:</b> Any other ordinary people who want to improve themselves on various materials also can be users.
- 
-***
+* <b>People Want to Improve themselves</b>
+    * **Ayşe Bacı**
+    ![](http://www.mayadroomajans.com/CastImages/1b524729-1cd6-4032-93df-3b943ad188cc/1.jpg)
 
 <h3>Persona Examples</h3>
