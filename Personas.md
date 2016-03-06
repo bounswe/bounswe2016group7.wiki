@@ -28,7 +28,14 @@ A user persona is a representation of the goals and behavior of a hypothesized g
   * Weightlifters
 * <b>Artists</b>
   * Sculptors
-  * Painters
+  
+  * **Bob Ross**
+
+    <img src="http://s3.amazonaws.com/cdn.roosterteeth.com/uploads/images/d5f455e9-d831-488d-bfb3-f29d83178368/original/2136878-1446691562840-889540a40debce92b4c8015c4d7767a2_400x400.jpeg" height="200" width="200">
+ 
+    Bob ross is an American painter and art instructor. He got no money and no income but he thinks that there is more important things than money. He is 52 years old. He loves painting happy trees and beating the devil out of his brush.
+
+
   * Musicians
   * Actors
   * Writers
