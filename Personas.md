@@ -33,7 +33,9 @@ A user persona is a representation of the goals and behavior of a hypothesized g
 
     <img src="http://s3.amazonaws.com/cdn.roosterteeth.com/uploads/images/d5f455e9-d831-488d-bfb3-f29d83178368/original/2136878-1446691562840-889540a40debce92b4c8015c4d7767a2_400x400.jpeg" height="200" width="200">
  
-    Bob ross is an American painter and art instructor. He got no money and no income but he thinks that there is more important things than money. He is 52 years old. He loves painting happy trees and beating the devil out of his brush.
+    Bob Ross is an American painter and art instructor. He got no money and no income but he thinks that there is more important things than money. He is 52 years old. He loves painting happy trees and beating the devil out of his brush. He is painting for 30+ years and his motto is "There is no mistakes, there is only happy accidents".
+
+    Bob has a goal. His goal is to introduce his life motto and painting style to people so that he makes people love the world and get a more positive thinking about their painting talent. So, He wants to find a platform that he can create a course named "The Joy Of Painting" and add that platform his videos while painting and telling wise words.
 
 
   * Musicians
