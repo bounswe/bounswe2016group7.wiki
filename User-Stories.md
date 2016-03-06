@@ -33,5 +33,8 @@ A user story encapsulates the action of one function making it possible for soft
     + My rating should be seen on my user page.
     + I should be able to upload profile picture .jpeg , .png.
 
-* As a lecturer of a course, I want a section on my profile page about my other courses so that my students a from a course can see and access to my other courses.
+* As a lecturer of a course, I want a section on my profile page about my other courses so that my students from that course can see and access to my other courses.
+   
+    + My courses should be sorted by date.
+    + Users can go to that course page by clicking on it.
   
