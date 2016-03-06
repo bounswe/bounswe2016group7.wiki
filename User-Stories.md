@@ -37,4 +37,12 @@ A user story encapsulates the action of one function making it possible for soft
    
     + My courses should be sorted by date.
     + Users can go to that course page by clicking on it.
+
+<h3> Rating and Badges </h3>
+
+* As an attentive user, I want to rate a course page so that well organized and deserving courses can be seen on top of the searches and prioritized over courses having same topic.
+
+     + Rating should be on 5.
+     + Rate should be Integer.
+     + I should not be able to rate a course for twice.
   
