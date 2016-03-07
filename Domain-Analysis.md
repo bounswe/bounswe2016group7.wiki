@@ -25,3 +25,30 @@ To review, even the two project have the same purpose, Piazza is limited by the 
 
 
 <b>*Source:</b>http://www.nytimes.com/2011/07/04/technology/04piazza.html?pagewanted=1&ref=technology
+
+***
+
+<h3>Khan Academy</h3>
+
+Khan Academy is an educational organization with the aim of providing free education for anyone. The organization produces short lectures in the form of YouTube videos.
+
+<b>Features</b>
+
+* instructional videos
+* practice exercise
+* personalized learning dashboard
+* maintaining records of learning progress
+* resources are available for free to anyone
+* content is available in many languages
+* question asking and answering section
+* categorized content
+* coaching section that enables people to keep track of their students
+* a user can both learn and be a coach for someone
+
+<b>Differences between our project and Khan Academy</b>
+
+In Khan Academy materials are uploaded by professional staff whereas in our project anyone who experted a topic can create a learning environment and give lectures to the people who want to learn about that topic.
+
+In Khan Academy students can't contribute to the platform except asking questions in the Q&A section whereas in our project student are able to introduce content that is relevant to aspects of the topic such as photographs, articles and videos.
+
+Khan Academy's aim has similarities with our project considering educational videos, enabling students to ask questions and get answers from all the people who is interested in with that topic. But Khan Academy mainly focuses on subjects regarded as basic topics in high schools, universities and conservatories. In addition to that subjects, our project offers a much wider range of subjects that includes anything about life such as recipes, reparing, gaming, sporting, anything you can imagine. Also the role of the instructor is more dominant in our project since the student's learning process is designed by the one who will keep track of her/his understanding. Whereas in Khan Academy, coaches can keep track of their students understanding, BUT based on somebody else's lectures and materials. The feedback system is more effective in our project in this manner.
