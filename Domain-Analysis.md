@@ -56,3 +56,18 @@ In Khan Academy materials are uploaded by professional staff whereas in our proj
 In Khan Academy students can't contribute to the platform except asking questions in the Q&A section whereas in our project student are able to introduce content that is relevant to aspects of the topic such as photographs, articles and videos.
 
 Khan Academy's aim has similarities with our project considering educational videos, enabling students to ask questions and get answers from all the people who is interested in with that topic. But Khan Academy mainly focuses on subjects regarded as basic topics in high schools, universities and conservatories. In addition to that subjects, our project offers a much wider range of subjects that includes anything about life such as recipes, reparing, gaming, sporting, anything you can imagine. Also the role of the instructor is more dominant in our project since the student's learning process is designed by the one who will keep track of her/his understanding. Whereas in Khan Academy, coaches can keep track of their students understanding, BUT based on somebody else's lectures and materials. The feedback system is more effective in our project in this manner.
+
+***
+
+<h3>Quora</h3>
+
+<img src="https://konklone.com/assets/images/blog/quora/quora-logo.png" height="200" width="350">
+
+Quora is a question-and-answer website where questions are asked, answered, edited and organized by its community of users. The firm was founded in June 2009, and the website was made available to the public on June 21, 2010.
+
+<b>Features</b>
+
+
+
+<b>Differences between our project and Khan Academy</b>
+
