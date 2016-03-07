@@ -60,6 +60,7 @@ Khan Academy's aim has similarities with our project considering educational vid
 <b>Sources:</b>
 * http://whatis.techtarget.com/definition/Khan-Academy
 * https://www.khanacademy.org/about
+
 ***
 
 <h3>UZMANTV</h3>
