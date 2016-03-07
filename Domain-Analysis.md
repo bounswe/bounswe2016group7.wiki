@@ -38,7 +38,7 @@ Khan Academy is an educational organization with the aim of providing free educa
 
 <b>Features</b>
 
-* İnstructional videos
+* Instructional videos
 * Practice exercise
 * Personalized learning dashboard
 * Maintaining records of learning progress
