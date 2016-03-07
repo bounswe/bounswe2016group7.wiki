@@ -12,7 +12,10 @@
 * Necil Albayrak
 
 **Meeting Objectives:**
-
+* Review of the previous meeting outcomes.
+* Editing 
 
 **Meeting Outcomes:**
+* Editing and final touches on User Stories is assigned to Aydın Aksoy.
+* 
 
