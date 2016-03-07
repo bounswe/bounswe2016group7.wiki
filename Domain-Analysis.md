@@ -59,6 +59,12 @@ Khan Academy's aim has similarities with our project considering educational vid
 
 ***
 
+<h3>UZMANTV</h3>
+
+<img src="http://www.webmasto.com/wp-content/uploads/2015/12/uzman-tv-696x397.png" height="160" width="350">
+
+***
+
 <h3>Quora</h3>
 
 <img src="https://konklone.com/assets/images/blog/quora/quora-logo.png" height="160" width="350">
@@ -89,4 +95,3 @@ https://www.quora.com/What-are-some-useful-features-of-Quora-that-are-not-obviou
 https://www.quora.com/What-features-has-Quora-recently-launched  
 <b>What is Quora?:</b>  
 http://www.businessnewsdaily.com/6301-what-is-quora.html
-
