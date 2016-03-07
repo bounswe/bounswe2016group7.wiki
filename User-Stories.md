@@ -18,6 +18,14 @@ A user story encapsulates the action of one function making it possible for soft
   
 * As a university student, I want to see the answers of the tests after I take them so that I can see my mistakes and misunderstandings.
 
+* As a typical user I want my search findings to be filterable, so that I can select the form of the material I want to see(i.e. when searching for cooking, one might want to see only video lectures etc.).
+
+* As a teacher I want to create a glossary page spesific to my lecture/material so that my students can easily look up the definitions and useful information on the concepts I mention in my lecture/material.
+
+* As a typical user I want to be able to see recommendations regarding my current progress and interest in materials without searching(i.e. the recommendations should be on the main page of the project under the searchbar) so that I can explore related content easily.
+
+* As a typical user I want to contact any other user by just a click of a button/link, either via messaging or integrated e-mail system, so that I can be productive and keep up to date with my fellow users.
+
 <h3> Sharing </h3>
 
 * As a social media user, I want to share a course on social media so that my friends can see it and be informed and maybe they want to take that course too.
@@ -79,6 +87,8 @@ A user story encapsulates the action of one function making it possible for soft
 
     + When I make a comment, it should be in a different color. 
     + I should be able to delete comments which has false information.  
+
+* As a user I want to be able to add pictures, videos or documents that support my replies in discussion pages, so that I can express myself more clearly.
 
 <h3> Mobile Application </h3>
 
