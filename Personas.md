@@ -20,9 +20,12 @@ A user persona is a representation of the goals and behavior of a hypothesized g
     Besides, he is aware that he needs to pass the physics course that he is struggling going to its classes at 9 a.m. , because his unique schedule makes it challenging for him to go to morning classes.  So he wants to be able to learn these class' subjects while keeping his habits and social life unchanged. He is searching for an online learning environment to achieve his goal.
 
 * <b>Professors/Teachers</b>
-  * Med Tosby
+  * Med Tosby 
+ 
+     <img src="https://images8.alphacoders.com/485/485333.jpg" height="150" width="240">
+     Med Tosby is 35 years old. He is married with kids and lives and teaches an architecture class as a professor in New York. He absolutely loves historical buildings and frequently visits them. He has experience in giving lectures and guiding tourists.
 
-   <img src="https://images8.alphacoders.com/485/485333.jpg" height="150" width="240">
+     Med wants to constantly improve his knowledge about historical sites in his local vicinity and keep his students up to date with information, documentaries and pictures related to his classes in university. He also likes to explore and learn new things inn internet.
 
 * <b>Govermental Organizations</b>
   * WWF
