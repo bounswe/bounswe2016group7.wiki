@@ -65,7 +65,9 @@ She also likes to share relevant material on social media as well, so she wants 
 
    <img src="http://www.kamuturk.net/file/news/default/ergin-ataman-da-milli-tehlikkee-24701.jpg" height="150" width="240">
 
-   Gergin Ataman.
+   He is a professional basketball coach who coaches Galatasaray Odeabank and Turkish National Men Basketball Team. He was born in Istanbul and is 50 years old. He likes 1-on-1 defence. He is famous for his technical fouls at critical games and gives young players a chance when his team is behind at least 20 points or if there remains 10 seconds to the end.
+
+   He wants to learn zone-press defence. 
   
   * Weightlifters
 * <b>Artists</b>
