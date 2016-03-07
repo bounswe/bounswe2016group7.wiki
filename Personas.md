@@ -10,7 +10,7 @@ A user persona is a representation of the goals and behavior of a hypothesized g
 
 <h3>General Persona Categories and Examples</h3>
 
-* <b>University Students</b>
+* <h4>University Students</h4>
   * **Emre Eruhlu**
 
     <img src="http://gamanoid.ru/wp-content/uploads/2015/11/latenight_gamer_by_havocghost-d38qhms.jpg" height="150" width="240">
@@ -19,8 +19,8 @@ A user persona is a representation of the goals and behavior of a hypothesized g
 
     Besides, he is aware that he needs to pass the physics course that he is struggling going to its classes at 9 a.m. , because his unique schedule makes it challenging for him to go to morning classes.  So he wants to be able to learn these class' subjects while keeping his habits and social life unchanged. He is searching for an online learning environment to achieve his goal.
 
-* <b>Professors/Teachers</b>
-  * Med Tosby 
+* <h4>Professors/Teachers</h4>
+  * **Med Tosby** 
  
      <img src="https://images8.alphacoders.com/485/485333.jpg" height="150" width="240">  
 
@@ -28,7 +28,7 @@ A user persona is a representation of the goals and behavior of a hypothesized g
 
      Med wants to constantly improve his knowledge about historical sites in his local vicinity and keep his students up to date with information, documentaries and pictures related to his classes in university. He also likes to explore and learn new things inn internet.
 
-* <b>Govermental Organizations</b>
+* <h4>Govermental Organizations</h4>
   * Abdülrezzak Çimentocugil - A Kızılay Represantative 
  
      <img src="http://www.memurlar.net/common/news/images/453778/headline.jpg" height="150" width="240">  
@@ -37,22 +37,17 @@ A user persona is a representation of the goals and behavior of a hypothesized g
 
     Abdülrezzak wants to represent Kızılay and teach teenagers and young-adults about the importance of blood donataion. He also wants to educate them on small first-aid procedures and wants to test people who participate in his lectures. 
 
-  * Global Water Partnership
-  * The Nature Conservancy
-* <b>Non-govermental Organizations</b>
-  * Mervecan Has - A IHD(İnsan Hakları Derneği) Represantative 
+* <h4>Non-govermental Organizations</h4>
+  * **Mervecan Has - A IHD(İnsan Hakları Derneği) Represantative** 
  
      <img src="http://img.haberler.com/haber/609/genc-kadin-tam-6-yil-boyunca-saclarini-yikamadi-7169609_x_7553_o.jpg" height="150" width="240">  
 
-    Mervecan is born in İstanbul. She is 24 years old and currently a student in İstanbul University. She likes to go on hikes, sightseeings and generally enjoys nature. She has a little sister of age 12 and she lives with her parents in Şişli. She is a really outgoing and social person but she is also a bit hot-headed.
+    Mervecan was born in İstanbul. She is 24 years old and currently a student in İstanbul University. She likes to go on hikes, sightseeings and generally enjoys nature. She has a little sister of age 12 and she lives with her parents in Şişli. She is a really outgoing and social person but she is also a bit hot-headed.
 
     She wants to represent "İnsan Hakları Derneği" in İstanbul by rasing awareness towards the violation of human rights and abuse. She wants to lecture people who need help by showing them what they can to and guiding a path for them online.
 She also likes to share relevant material on social media as well, so she wants to be able to share videos and photos on the subject.
 
-  * The Wikimedia Foundation
-  * Cure Violence
-  * Barefoot College
-* <b>Athletes and Professional Sportsmen</b>
+* <h4>Athletes and Professional Sportsmen</h4>
   * **Jan Vesely**
 
    <img src="http://www.truthaboutit.net/wp-content/uploads/2012/03/120305-jan-vesely-vs-warriors.jpg" height="150" width="240">
@@ -69,9 +64,7 @@ She also likes to share relevant material on social media as well, so she wants 
 
    He wants to learn zone-press defence. Since he works a lot, he would like to tutor himself by his smartphone. He also wants to track his players whether they follow the tutorials. He also likes to share relevant material on social media and to evaluate the instructor so that other coaches can benefit.
   
-  * Weightlifters
-* <b>Artists</b>
-  * Sculptors
+* <h4>Artists</h4>
   
   * **Rob Boss**
 
@@ -81,11 +74,7 @@ She also likes to share relevant material on social media as well, so she wants 
 
     Rob has a goal. His goal is to introduce his life motto and painting style to people so that he makes people love the world and get a more positive thinking about their painting talent. So, He wants to find a free platform that he can create a course named "The Joy Of Painting" and add that platform his videos while painting and telling wise words.
 
-
-  * Musicians
-  * Actors
-  * Writers
-* <b>Skilled Workers</b>
+* <h4>Skilled Workers</h4>
 
   * **Eva Menderes**
       
@@ -103,10 +92,7 @@ She also likes to share relevant material on social media as well, so she wants 
      
      Time to time, Dean faces some horrible situations and he is left with no chance except making a deal with demons. Finding a demon to make a deal is not so easy and demons may not always keep their promises either. Dean's wish is to have a social network that consists of real demon accounts and provide a platform to make serious contracts. Also the feedback from the user should be taken into account so that only the trustworthy demons should be reachable.
  
-  * Welders
-  * Plumbers
-
-* <b>People Want to Improve themselves</b>
+* <h4>People Want to Improve themselves</h4>
     * **Ayşe Bacı**
    
       <img src="http://www.mayadroomajans.com/CastImages/1b524729-1cd6-4032-93df-3b943ad188cc/1.jpg" height="200" width="150">
