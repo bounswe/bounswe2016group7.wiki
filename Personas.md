@@ -20,6 +20,9 @@ A user persona is a representation of the goals and behavior of a hypothesized g
     Besides, he is aware that he needs to pass the physics course that he is struggling going to its classes at 9 a.m. , because his unique schedule makes it challenging for him to go to morning classes.  So he wants to be able to learn these class' subjects while keeping his habits and social life unchanged. He is searching for an online learning environment to achieve his goal.
 
 * <b>Professors/Teachers</b>
+  * Med Tosby
+
+   <img src="http://gamanoid.ru/wp-content/uploads/2015/11/latenight_gamer_by_havocghost-d38qhms.jpg" height="150" width="240">
 
 * <b>Govermental Organizations</b>
   * WWF
@@ -38,7 +41,7 @@ A user persona is a representation of the goals and behavior of a hypothesized g
   
   * **Rob Boss**
 
-    <img src="http://s3.amazonaws.com/cdn.roosterteeth.com/uploads/images/d5f455e9-d831-488d-bfb3-f29d83178368/original/2136878-1446691562840-889540a40debce92b4c8015c4d7767a2_400x400.jpeg" height="200" width="200">
+    <img src="https://images8.alphacoders.com/485/485333.jpg" height="200" width="200">
  
     Rob Boss is an American painter and art instructor. He got no money and no income but he thinks that there is more important things than money. He is 52 years old. He loves painting happy trees and beating the devil out of his brush. He is painting for 30+ years and his motto is "There is no mistakes, there is only happy accidents".
 
