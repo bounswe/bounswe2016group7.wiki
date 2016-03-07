@@ -13,6 +13,7 @@
 * [Meeting 1 - 16.02.2016](https://github.com/bounswe/bounswe2016group7/wiki/Meeting-1)
 * [Meeting 2 - 23.02.2016](https://github.com/bounswe/bounswe2016group7/wiki/Meeting-2)
 * [Meeting 3.1 - 05.03.2016](https://github.com/bounswe/bounswe2016group7/wiki/Meeting-3.1)
+* [Meeting 3.2 - 07.03.2016](https://github.com/bounswe/bounswe2016group7/wiki/Meeting-3.2)
 
 <h3>Useful Information</h3>  
 * [General Tutorials](https://github.com/bounswe/bounswe2016group7/wiki/Useful-Information-and-Tutorials)  
