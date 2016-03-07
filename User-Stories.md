@@ -5,6 +5,8 @@ A user story encapsulates the action of one function making it possible for soft
 <b>Source:</b> https://en.wikipedia.org/wiki/User_story
 
 ***
+<h2> Example User Stories </h2>
+
 <h3> Sharing </h3>
 
 * As a social media user, I want to share a course on social media so that my friends can see it and be informed and maybe they want to take that course too.
@@ -123,7 +125,6 @@ A user story encapsulates the action of one function making it possible for soft
 * As a regular citizen, I want an on line hospital system so that i will not have to go to hospital again to get my test results and see the doctor again to have some medication. When the doctor looks at my test results, he/she should write my prescription  on the internet and i should be able to get them via using some password or just my id number.
 
 * As a creative director, when my series is on TV, there should also be instant comments the lower right corner of the screen. A website and a messaging system should be available in order to do that. People can comment both anonymously or can create a user profile. By this, our producers and i can see what kind of interactions we will get on every scene and improve the series accordingly.
-
 
 
 
