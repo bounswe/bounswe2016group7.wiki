@@ -38,16 +38,16 @@ Khan Academy is an educational organization with the aim of providing free educa
 
 <b>Features</b>
 
-* instructional videos
-* practice exercise
-* personalized learning dashboard
-* maintaining records of learning progress
-* resources are available for free to anyone
-* content is available in many languages
-* question asking and answering section
-* categorized content
-* coaching section that enables people to keep track of their students
-* a user can both learn and be a coach for someone
+* İnstructional videos
+* Practice exercise
+* Personalized learning dashboard
+* Maintaining records of learning progress
+* Resources are available for free to anyone
+* Content is available in many languages
+* Question asking and answering section
+* Categorized content
+* Coaching section that enables people to keep track of their students
+* A user can both learn and be a coach for someone
 
 <b>Differences between our project and Khan Academy</b>
 
