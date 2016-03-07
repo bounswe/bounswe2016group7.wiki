@@ -4,7 +4,7 @@ In software engineering, domain analysis, or product line analysis, is the proce
 
 ***
 
-<h3>Why is our project is different from Piazza</h3>
+<h3>Piazza</h3>
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/8/8e/Piazza_logo.png" height="115" width="432">
 	
