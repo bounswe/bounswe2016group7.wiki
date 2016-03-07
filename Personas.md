@@ -75,7 +75,7 @@ She also likes to share relevant material on social media as well, so she wants 
 
   * **Eva Menderes**
       
-    <img src="http://i.dailymail.co.uk/i/pix/2010/05/11/article-1277389-0040548E00000258-919_468x572.jpg" height="200" width="200">
+    <img src="http://i.dailymail.co.uk/i/pix/2010/05/11/article-1277389-0040548E00000258-919_468x572.jpg" height="150" width="240">
      
     Eva Menderes is 22 years old. She is from Spain. She spent her childhood there but after that she moved to USA and started her own career as a gardener at the age of 18. Although her parents were mumbling about that, she did not quit her passions and did not attend a university at all. 
     
@@ -83,7 +83,7 @@ She also likes to share relevant material on social media as well, so she wants 
 
   * **Dean Winchester**
     
-    <img src="http://super-natural.ucoz.ru/_ph/2/394952594.jpg" height="200" width="200">
+    <img src="http://super-natural.ucoz.ru/_ph/2/394952594.jpg" height="150" width="240">
 
      Dean Winchester is a well-skilled hunter. He was born on 24 January 1979 in Kansas. He is a mature, naive, emotional and loving man. He also has a younger brother: Sam Winchester. After their mother was killed by demons, her father started investigating supernatural things and became an demon hunter, also raised Sam and Dean to be demon hunters.
      
@@ -95,7 +95,7 @@ She also likes to share relevant material on social media as well, so she wants 
 * <b>People Want to Improve themselves</b>
     * **Ayşe Bacı**
    
-      <img src="http://www.mayadroomajans.com/CastImages/1b524729-1cd6-4032-93df-3b943ad188cc/1.jpg" height="200" width="170">
+      <img src="http://www.mayadroomajans.com/CastImages/1b524729-1cd6-4032-93df-3b943ad188cc/1.jpg" height="150" width="240">
       
       Ayşe Bacı is 62 years old and she is a housewife of a happy family. She is married for 43 years and her husband  still loves her to death. She got a huge kitchen and she is able to make delicious "gold day" dinners. She loves to go to gold days with her neighbors and friends because she wants to be more social and more aware of the gossips turn around at her neighborhood.
 
