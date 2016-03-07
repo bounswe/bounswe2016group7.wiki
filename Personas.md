@@ -50,19 +50,19 @@ She also likes to share relevant material on social media as well, so she wants 
 * <h4>Athletes and Professional Sportsmen</h4>
   * **Jan Vesely**
 
-   <img src="http://www.truthaboutit.net/wp-content/uploads/2012/03/120305-jan-vesely-vs-warriors.jpg" height="150" width="240">
+  <img src="http://www.truthaboutit.net/wp-content/uploads/2012/03/120305-jan-vesely-vs-warriors.jpg" height="150" width="240">
 
-   He is a professional basketball player who plays for Fenerbahce Ulker Istanbul. He was born in Ostrava and is 25 years old. He likes to play power forward and center positions. He is famous for his blocks and posters. Recently, he awarded as January MVP on Turkish Airlines Euroleague 2015-16.
+  He is a professional basketball player who plays for Fenerbahce Ulker Istanbul. He was born in Ostrava and is 25 years old. He likes to play power forward and center positions. He is famous for his blocks and posters. Recently, he awarded as January MVP on Turkish Airlines Euroleague 2015-16.
 
-   He wants to develop his mid-range shoot and free throws by watching videos of top shooters and learning about shoot mechanics. He also wants to continue his training while going to the matches and on his free days. If he increases his shooting percentage, he would like to recommend the tutorial to his teammates. 
+  He wants to develop his mid-range shoot and free throws by watching videos of top shooters and learning about shoot mechanics. He also wants to continue his training while going to the matches and on his free days. If he increases his shooting percentage, he would like to recommend the tutorial to his teammates. 
 
   * **Ergin Ataman**
 
    <img src="http://www.kamuturk.net/file/news/default/ergin-ataman-da-milli-tehlikkee-24701.jpg" height="150" width="240">
+  
+  He is a professional basketball coach who coaches Galatasaray Odeabank and Turkish National Men Basketball Team. He was born in Istanbul and is 50 years old. He likes 1-on-1 defence. He is famous for his technical fouls at critical games and gives young players a chance when his team is behind at least 20 points or if there remains 10 seconds to the end.
 
-   He is a professional basketball coach who coaches Galatasaray Odeabank and Turkish National Men Basketball Team. He was born in Istanbul and is 50 years old. He likes 1-on-1 defence. He is famous for his technical fouls at critical games and gives young players a chance when his team is behind at least 20 points or if there remains 10 seconds to the end.
-
-   He wants to learn zone-press defence. Since he works a lot, he would like to tutor himself by his smartphone. He also wants to track his players whether they follow the tutorials. He also likes to share relevant material on social media and to evaluate the instructor so that other coaches can benefit.
+  He wants to learn zone-press defence. Since he works a lot, he would like to tutor himself by his smartphone. He also wants to track his players whether they follow the tutorials. He also likes to share relevant material on social media and to evaluate the instructor so that other coaches can benefit.
   
 * <h4>Artists</h4>
   
