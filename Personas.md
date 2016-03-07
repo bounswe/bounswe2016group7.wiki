@@ -57,7 +57,7 @@ She also likes to share relevant material on social media as well, so she wants 
 
    <img src="http://www.truthaboutit.net/wp-content/uploads/2012/03/120305-jan-vesely-vs-warriors.jpg" height="150" width="240">
 
-   He is a professional basketball player who plays for Fenerbahce Ulker Istanbul. He was born in Ostrava and is 25 years old. He likes to play power forward and center positions. He is famous for its blocks and posters. Recently, he awarded as January MVP on Turkish Airlines Euroleague 2015-16.
+   He is a professional basketball player who plays for Fenerbahce Ulker Istanbul. He was born in Ostrava and is 25 years old. He likes to play power forward and center positions. He is famous for his blocks and posters. Recently, he awarded as January MVP on Turkish Airlines Euroleague 2015-16.
 
    He wants to develop his mid-range shoot and free throws by watching videos of top shooters and learning about shoot mechanics. He also wants to continue his training while going to the matches and on his free days. If he increases his shooting percentage, he would like to recommend the tutorial to his teammates. 
 
