@@ -100,3 +100,19 @@ She also likes to share relevant material on social media as well, so she wants 
       Ayşe Bacı is 62 years old and she is a housewife of a happy family. She is married for 43 years and her husband  still loves her to death. She got a huge kitchen and she is able to make delicious "gold day" dinners. She loves to go to gold days with her neighbors and friends because she wants to be more social and more aware of the gossips turn around at her neighborhood.
 
       Ayşe has a goal. She wants to be a more popular person within her friends so that she can be happier and more social. She knows that the only way to be a more popular person is to make more delicious gold day dinners (especially kısır). So, she is asking her son to find a website that she can search a material or a course for how to make a more delicious gold day dinner(especially kısır) so that she can learn new techniques from the instructor and share her experiences or discuss with other housewives. 
+
+ * **Ed Star**
+
+     <img src="https://pbs.twimg.com/profile_images/1797689677/EddardStark_400x400.jpg" height="200" width="150">
+
+      Ed is 52-years old, and he was born is northern coast of Scotland. He is a lumberjack like his father. He lives in his old cottage with his wife, two daughters and 4 sons. He loves sitting next to his fireplace during the cold winters. He hates summer and always waits for the winter. However, the winter that he waits is never coming.
+
+      He heard about global warming from his friends, but he is too proud to ask for their help. He looks for a place where he can get an answer for the question he is obsessed by  “Why Earth is getting warmer?”
+
+  * **Erol Keskiner**
+
+     <img src="https://scontent-cdg2-1.xx.fbcdn.net/hphotos-xpa1/v/t1.0-9/549119_4907304884698_1182904244_n.jpg?oh=6451b27ad11f20d88463a7e50c0af29b&oe=57509828" height="200" width="150">
+     
+      Erol is 24 years old, he is just finished his bachelor degree on computer science. After he had worked for 6 months in a company as a white collar worker, he decided this is not what he wants to do for rest of his life. He wants to go back where he was happy, his father's potato farm in Ödemiş.
+
+      He barely worked in agriculture and he wants to improve his father's farm. He is looking for someone who can teach new technologies, and advanced techniques of farming. He believes that if he works enough he can accomplish his current life goal,  winning Ödemiş golden potato award
