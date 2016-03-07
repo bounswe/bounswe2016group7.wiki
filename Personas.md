@@ -24,7 +24,7 @@ A user persona is a representation of the goals and behavior of a hypothesized g
  
      <img src="https://images8.alphacoders.com/485/485333.jpg" height="150" width="240">  
 
-     Med Tosby is 35 years old. He is married with kids and lives and teaches an architecture class as a professor in New York. He absolutely loves historical buildings and frequently visits them. He has experience in giving lectures and guiding tourists.
+     Med Tosby is 35 years old. He is married with kids and lives and teaches an architecture class as a professor in New York. He absolutely loves historical buildings and frequently visits them. He has experience in giving lectures and guiding tourists. He is usually shy and unable to express his feelings when in face-to-face conversations.
 
      Med wants to constantly improve his knowledge about historical sites in his local vicinity and keep his students up to date with information, documentaries and pictures related to his classes in university. He also likes to explore and learn new things inn internet.
 
@@ -40,6 +40,15 @@ A user persona is a representation of the goals and behavior of a hypothesized g
   * Global Water Partnership
   * The Nature Conservancy
 * <b>Non-govermental Organizations</b>
+  * Mervecan Has - A IHD(İnsan Hakları Derneği) Represantative 
+ 
+     <img src="http://img.haberler.com/haber/609/genc-kadin-tam-6-yil-boyunca-saclarini-yikamadi-7169609_x_7553_o.jpg" height="150" width="240">  
+
+    Mervecan is born in İstanbul. She is 24 years old and currently a student in İstanbul University. She likes to go on hikes, sightseeings and generally enjoys nature. She has a little sister of age 12 and she lives with her parents in Şişli. She is a really outgoing and social person but she is also a bit hot-headed.
+
+    She wants to represent "İnsan Hakları Derneği" in İstanbul by rasing awareness towards the violation of human rights and abuse. She wants to lecture people who need help by showing them what they can to and guiding a path for them online.
+She also likes to share relevant material on social media as well, so she wants to be able to share videos and photos on the subject.
+
   * The Wikimedia Foundation
   * Cure Violence
   * Barefoot College
