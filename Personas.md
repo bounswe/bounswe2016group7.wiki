@@ -29,7 +29,14 @@ A user persona is a representation of the goals and behavior of a hypothesized g
      Med wants to constantly improve his knowledge about historical sites in his local vicinity and keep his students up to date with information, documentaries and pictures related to his classes in university. He also likes to explore and learn new things inn internet.
 
 * <b>Govermental Organizations</b>
-  * WWF
+  * Abdülrezzak Çimentocugil - A Kızılay Represantative 
+ 
+     <img src="http://www.memurlar.net/common/news/images/453778/headline.jpg" height="150" width="240">  
+
+     Abdülrezzak is 62 years old. He was born in Konya and completed his education in Hacettepe University. He then chose to work in Kızılay as a hobby and a side activity. He likes to read books and interact with children. He has 6 children on his own. He wants to spread awareness on blood donations and importance of first-aid.
+
+    Abdülrezzak wants to represent Kızılay and teach teenagers and young-adults about the importance of blood donataion. He also wants to educate them on small first-aid procedures and wants to test people who participate in his lectures. 
+
   * Global Water Partnership
   * The Nature Conservancy
 * <b>Non-govermental Organizations</b>
