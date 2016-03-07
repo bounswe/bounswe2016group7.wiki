@@ -53,7 +53,12 @@ She also likes to share relevant material on social media as well, so she wants 
   * Cure Violence
   * Barefoot College
 * <b>Athletes and Professional Sportsmen</b>
-  * Runners
+  * **Jan Vesely**
+
+   <img src="http://www.truthaboutit.net/wp-content/uploads/2012/03/120305-jan-vesely-vs-warriors.jpg" height="150" width="240">
+
+    January MVP of Turkish Airlines season 2015-16.
+
   * Training Coaches
   * Weightlifters
 * <b>Artists</b>
@@ -100,4 +105,3 @@ She also likes to share relevant material on social media as well, so she wants 
       Ayşe Bacı is 62 years old and she is a housewife of a happy family. She is married for 43 years and her husband  still loves her to death. She got a huge kitchen and she is able to make delicious "gold day" dinners. She loves to go to gold days with her neighbors and friends because she wants to be more social and more aware of the gossips turn around at her neighborhood.
 
       Ayşe has a goal. She wants to be a more popular person within her friends so that she can be happier and more social. She knows that the only way to be a more popular person is to make more delicious gold day dinners (especially kısır). So, she is asking her son to find a website that she can search a material or a course for how to make a more delicious gold day dinner(especially kısır) so that she can learn new techniques from the instructor and share her experiences or discuss with other housewives. 
-
