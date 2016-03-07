@@ -6,7 +6,7 @@ In software engineering, domain analysis, or product line analysis, is the proce
 
 <h3>Why is our project is different from Piazza</h3>
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/8/8e/Piazza_logo.png" height="153" width="576">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8e/Piazza_logo.png" height="115" width="432">
 	
 Piazza is a platform where the instructors and students meet on web. Like our project it has the same purpose: serving a better learning environment for students, increasing a communication among instructors and students. By the end of 2011, it was using by over 330 schools and tens of thousands of students*. The similarities between Piazza and our project are:
 	
