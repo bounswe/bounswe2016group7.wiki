@@ -29,7 +29,7 @@ A user persona is a representation of the goals and behavior of a hypothesized g
      Med wants to constantly improve his knowledge about historical sites in his local vicinity and keep his students up to date with information, documentaries and pictures related to his classes in university. He also likes to explore and learn new things inn internet.
 
 * <h4>Govermental Organizations</h4>
-  * Abdülrezzak Çimentocugil - A Kızılay Represantative 
+  * **Abdülrezzak Çimentocugil - A Kızılay Represantative** 
  
      <img src="http://www.memurlar.net/common/news/images/453778/headline.jpg" height="150" width="240">  
 
