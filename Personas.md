@@ -22,7 +22,7 @@ A user persona is a representation of the goals and behavior of a hypothesized g
 * <b>Professors/Teachers</b>
   * Med Tosby
 
-   <img src="http://gamanoid.ru/wp-content/uploads/2015/11/latenight_gamer_by_havocghost-d38qhms.jpg" height="150" width="240">
+   <img src="https://images8.alphacoders.com/485/485333.jpg" height="150" width="240">
 
 * <b>Govermental Organizations</b>
   * WWF
