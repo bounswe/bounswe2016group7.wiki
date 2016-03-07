@@ -79,10 +79,12 @@ Uzman TV is a video platform carries various channels ranging from daily life an
 <b>What's different?</b>
 
   First of all, UZMANTV does not provide any kind of material other than video; however, our application will have slides, images, articles, and tests on various topics. Secondly, the former does not have any channel about Sciences and Mathematics; but, these topics and those all in UZMANTV will be included into the latter. Lastly, it does not have a discussion arena, it is just videos of specialists; however, our platform will have this so that students can discuss on some points. 
+  
   What we are trying to develop is that there is a learning place where instructors put their material about miscellaneous subjects including numerical ones by means of papers and audiovisual files. It also presents discussion platform like Piazza and evaluation system on subjects, students, and instructors.
 
 <h4>Further Readings</h4>
 <b>History of UZMANTV</b>
+
 http://www.girisimhaber.com/post/2012/09/15/Interaktif-Bir-Basari-Hikayesi-Ersan-Ozer-ve-Uzman-TV.aspx
 
 ***
