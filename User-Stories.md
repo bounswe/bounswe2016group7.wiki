@@ -108,4 +108,28 @@ A user story encapsulates the action of one function making it possible for soft
      + It should be able to give notifications,
      + It should check for an update every 15-minutes.
 
+<h3> Athlete </h3>
+
+* As a basketball player, I want to enhance my shooting technique so that I can help my team win.
+
+    + It should provide videos of top NBA shooters such as Stephen Curry and articles about shoot mechanic.
+    + It should keep track of my progress.
+
+* As a basketball coach, I want to add some materials on zone press so that my players can train themselves on free days.
+
+    + There should be YouTube support so that the videos could be watched on app.
+    + It should have a tracking system by which I can detect which of my players do not work on the tutorial.
+
+* As a home trainer, I would like to learn new moves on fitness so that I do not have to go to the gym.
+
+    + It should provide links of the materials for offline usage.
+    + It should provide a recommendation link on before and after the workout nutrition based on my cuisine.
+
+
+
+
+
+
+
+
 
