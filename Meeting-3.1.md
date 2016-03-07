@@ -1,6 +1,6 @@
-**Date:** 05.03.2016
-**Time:** 16:00
-**Location:** Study @Boğaziçi University North Campus
+**Date:** 05.03.2016  
+**Time:** 16:00  
+**Location:** Study @Boğaziçi University North Campus  
 
 **Participants:**
 * Salih Can Egin
