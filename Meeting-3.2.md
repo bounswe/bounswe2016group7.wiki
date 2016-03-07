@@ -13,7 +13,7 @@
 
 **Meeting Objectives:**
 * Review of the previous meeting outcomes.
-* Editing 
+* Finalizing User Stories, Personas, Themes/Features, and Domain Analyses 
 
 **Meeting Outcomes:**
 * Editing and final touches on User Stories is assigned to Aydın Aksoy.
