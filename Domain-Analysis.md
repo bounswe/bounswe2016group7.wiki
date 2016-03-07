@@ -57,6 +57,9 @@ In Khan Academy students can't contribute to the platform except asking question
 
 Khan Academy's aim has similarities with our project considering educational videos, enabling students to ask questions and get answers from all the people who is interested in with that topic. But Khan Academy mainly focuses on subjects regarded as basic topics in high schools, universities and conservatories. In addition to that subjects, our project offers a much wider range of subjects that includes anything about life such as recipes, reparing, gaming, sporting, anything you can imagine. Also the role of the instructor is more dominant in our project since the student's learning process is designed by the one who will keep track of her/his understanding. Whereas in Khan Academy, coaches can keep track of their students understanding, BUT based on somebody else's lectures and materials. The feedback system is more effective in our project in this manner.
 
+<b>Sources:</b>
+* http://whatis.techtarget.com/definition/Khan-Academy
+* https://www.khanacademy.org/about
 ***
 
 <h3>UZMANTV</h3>
