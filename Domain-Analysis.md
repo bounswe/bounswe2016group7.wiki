@@ -28,6 +28,8 @@ To review, even the two project have the same purpose, Piazza is limited by the 
 
 ***
 
+<img src="https://wiki.itap.purdue.edu/download/attachments/22414392/khan-academy.png?version=1&modificationDate=1330550567000&api=v2" height="200" width="350">
+
 <h3>Khan Academy</h3>
 
 Khan Academy is an educational organization with the aim of providing free education for anyone. The organization produces short lectures in the form of YouTube videos.
