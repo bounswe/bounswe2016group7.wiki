@@ -67,7 +67,7 @@ She also likes to share relevant material on social media as well, so she wants 
 
    He is a professional basketball coach who coaches Galatasaray Odeabank and Turkish National Men Basketball Team. He was born in Istanbul and is 50 years old. He likes 1-on-1 defence. He is famous for his technical fouls at critical games and gives young players a chance when his team is behind at least 20 points or if there remains 10 seconds to the end.
 
-   He wants to learn zone-press defence. 
+   He wants to learn zone-press defence. Since he works a lot, he would like to tutor himself by his smartphone. He also wants to track his players whether they follow the tutorials. He also likes to share relevant material on social media and to evaluate the instructor so that other coaches can benefit.
   
   * Weightlifters
 * <b>Artists</b>
