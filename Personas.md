@@ -61,7 +61,12 @@ She also likes to share relevant material on social media as well, so she wants 
 
    He wants to develop his mid-range shoot and free throws by watching videos of top shooters and learning about shoot mechanics. He also wants to continue his training while going to the matches and on his free days. If he increases his shooting percentage, he would like to recommend the tutorial to his teammates. 
 
-  * Training Coaches
+  * **Ergin Ataman**
+
+   <img src="http://www.kamuturk.net/file/news/default/ergin-ataman-da-milli-tehlikkee-24701.jpg" height="150" width="240">
+
+   Gergin Ataman.
+  
   * Weightlifters
 * <b>Artists</b>
   * Sculptors
