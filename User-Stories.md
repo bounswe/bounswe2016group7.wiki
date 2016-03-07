@@ -73,7 +73,6 @@ A user story encapsulates the action of one function making it possible for soft
      + It should support multimedia files like .mp4, .mp3,
      + This materials should also be accessible from the mobile application
 
-
 <h3> Discussion Page </h3>
 
 * As an instructor, when a student have a question , he/she should be able to ask to the discussion platform, where students can reply; so, I can save time and students can brainstorm.
