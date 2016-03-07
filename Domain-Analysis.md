@@ -61,7 +61,7 @@ Khan Academy's aim has similarities with our project considering educational vid
 
 <h3>Quora</h3>
 
-<img src="https://konklone.com/assets/images/blog/quora/quora-logo.png" height="200" width="350">
+<img src="https://konklone.com/assets/images/blog/quora/quora-logo.png" height="160" width="350">
 
 Quora is a question-and-answer website where questions are asked, answered, edited and organized by its community of users. The firm was founded in June 2009, and the website was made available to the public on June 21, 2010.
 
