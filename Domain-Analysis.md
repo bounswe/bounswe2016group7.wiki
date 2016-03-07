@@ -63,11 +63,30 @@ Khan Academy's aim has similarities with our project considering educational vid
 
 <img src="https://konklone.com/assets/images/blog/quora/quora-logo.png" height="160" width="350">
 
-Quora is a question-and-answer website where questions are asked, answered, edited and organized by its community of users. The firm was founded in June 2009, and the website was made available to the public on June 21, 2010.
+Quora is a question-and-answer website where questions are asked, answered, edited and organized by its community of users. The firm was founded in June 2009, and the website was made available to the public on June 21, 2010.  
+[Wikipedia](https://en.wikipedia.org/wiki/Quora)
 
-<b>Features</b>
+<b>Features of Quora and its Similarities to our Project</b>
+* Everybody can post quesstions and answers no matter who they are and what title they hold. This is one of the major similarities.
+* People can upvote and downvote questions and comments. This is similar to our ranking content idea.
+* People can comment on questions which in our case, this will be handled by discussion pages.
+* People can share the questions and answers on social media.
+* People can report questions and answers of inappropriate nature.
+* People explore the content based on their interests. They choose their areas of interest when they create an account.
+* There are welcome pages for topics that people can see all the related questions and content.
+* People can add an answer or a question to their "read it later" lists.
+* Daily feed of a user consists of the user's interests but users are free to explore the content via questions or keywords. This is maybe the key similarity since we are trying to implement the query based approach.
+* People can mark a question as a related question to another one. This enables quick exploration and is really intuitive.
+* Design is sleek and really comfortable. Nothing sticks out and it is a breeze to navigate the site.
 
+<b>What's different?</b>  
+  Quora is a place where there is only questions and answers. Our platform will enable for lectures, courses and evaluation tests about them, which are absent from Quora. We are trying to build a place where the discussion pages for each lecture/material should look like Quora. Also we will build a collectively growing glosssary which summarizes and explains our content briefly and easily.
 
-
-<b>Differences between our project and Khan Academy</b>
+<h4>Further Readings</h4>
+<b>About features of Quora that are not obvious:</b>  
+https://www.quora.com/What-are-some-useful-features-of-Quora-that-are-not-obvious  
+<b>Recently launched features of Quora and a short history of previous ones:</b>  
+https://www.quora.com/What-features-has-Quora-recently-launched  
+<b>What is Quora?:</b>  
+http://www.businessnewsdaily.com/6301-what-is-quora.html
 
