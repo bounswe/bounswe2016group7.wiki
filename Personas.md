@@ -61,7 +61,7 @@ She also likes to share relevant material on social media as well, so she wants 
   
   * **Rob Boss**
 
-    <img src="https://images8.alphacoders.com/485/485333.jpg" height="200" width="200">
+    <img src="http://images.mentalfloss.com/sites/default/files/styles/article_640x430/public/bob_0.png" height="150" width="240">
  
     Rob Boss is an American painter and art instructor. He got no money and no income but he thinks that there is more important things than money. He is 52 years old. He loves painting happy trees and beating the devil out of his brush. He is painting for 30+ years and his motto is "There is no mistakes, there is only happy accidents".
 
