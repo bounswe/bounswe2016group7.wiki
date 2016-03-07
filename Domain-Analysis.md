@@ -63,6 +63,8 @@ Khan Academy's aim has similarities with our project considering educational vid
 
 <img src="http://www.webmasto.com/wp-content/uploads/2015/12/uzman-tv-696x397.png" height="160" width="350">
 
+Uzman TV is a video platform carries various topics ranging from daily life and medical issues. 
+
 ***
 
 <h3>Quora</h3>
