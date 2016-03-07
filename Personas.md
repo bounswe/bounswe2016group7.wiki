@@ -75,7 +75,7 @@ She also likes to share relevant material on social media as well, so she wants 
 
   * **Eva Menderes**
       
-    <img src="http://i.dailymail.co.uk/i/pix/2010/05/11/article-1277389-0040548E00000258-919_468x572.jpg" height="200" width="200">
+    <img src="http://i.dailymail.co.uk/i/pix/2010/05/11/article-1277389-0040548E00000258-919_468x572.jpg" height="200" width="170">
      
     Eva Menderes is 22 years old. She is from Spain. She spent her childhood there but after that she moved to USA and started her own career as a gardener at the age of 18. Although her parents were mumbling about that, she did not quit her passions and did not attend a university at all. 
     
