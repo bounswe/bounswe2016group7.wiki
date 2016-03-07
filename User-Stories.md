@@ -5,27 +5,6 @@ A user story encapsulates the action of one function making it possible for soft
 <b>Source:</b> https://en.wikipedia.org/wiki/User_story
 
 ***
-
-<h3>Example User Stories</h3>
-
-* As a musician, I want all the content about music to be categorized so that I can see all the materials and lectures about music processionally.
-
-* As a typical user I want my search findings to be filterable, so that I can select the form of the material I want to see(i.e. when searching for cooking, one might want to see only video lectures etc.).
-
-* As a typical user I want to be able to see recommendations regarding my current progress and interest in materials without searching(i.e. the recommendations should be on the main page of the project under the searchbar) so that I can explore related content easily.
-
-* As a typical user I want to contact any other user by just a click of a button/link, either via messaging or integrated e-mail system, so that I can be productive and keep up to date with my fellow users.
-
-* As a CmpE student, I would like to be able to see previous years projects of a lecture and to be able download the best one that is written by the students so that i can study more projects related to that lecture.
-
-* As a company manager, I want to have a system (easier than the mailing system) to communicate with my associates any time and when my workers have a question, they may reach each other easily on that system.
-
-* As a regular citizen, I want an on line hospital system so that i will not have to go to hospital again to get my test results and see the doctor again to have some medication. When the doctor looks at my test results, he/she should write my prescription  on the internet and i should be able to get them via using some password or just my id number.
-
-* As a creative director, when my series is on TV, there should also be instant comments the lower right corner of the screen. A website and a messaging system should be available in order to do that. People can comment both anonymously or can create a user profile. By this, our producers and i can see what kind of interactions we will get on every scene and improve the series accordingly. 
-
-* As a personal trainer, i am having trouble to track the improvement of my clients or whether they are applying their program correctly or not. My phone does not stop ringing and also could not be very efficient for me to do my job. That's why i want a website to create my clients' profiles and they can text me by using that website. So that when they text me, i can see their profile and remember their progress. They should also be able to fill their daily program so that i can see whether they are applying it correctly or not. 
-
 <h3> Sharing </h3>
 
 * As a social media user, I want to share a course on social media so that my friends can see it and be informed and maybe they want to take that course too.
@@ -55,6 +34,8 @@ A user story encapsulates the action of one function making it possible for soft
 * As a teacher, I want to associate questions with my material so that people who ask that questions to the search engine can find my lectures with the related questions.
 
 * As a teacher I want to create a glossary page spesific to my lecture/material so that my students can easily look up the definitions and useful information on the concepts I mention in my lecture/material.
+
+* As a CmpE student, I would like to be able to see previous years projects of a lecture and to be able download the best one that is written by the students so that i can study more projects related to that lecture.
 
 <h3> Rating and Badges </h3>
 
@@ -124,6 +105,24 @@ A user story encapsulates the action of one function making it possible for soft
 
     + It should provide links of the materials for offline usage.
     + It should provide a recommendation link on before and after the workout nutrition based on my cuisine.
+
+* As a personal trainer, i am having trouble to track the improvement of my clients or whether they are applying their program correctly or not. My phone does not stop ringing and also could not be very efficient for me to do my job. That's why i want a website to create my clients' profiles and they can text me by using that website. So that when they text me, i can see their profile and remember their progress. They should also be able to fill their daily program so that i can see whether they are applying it correctly or not.
+
+<h3>Miscellaneous</h3>
+
+* As a typical user I want my search findings to be filterable, so that I can select the form of the material I want to see(i.e. when searching for cooking, one might want to see only video lectures etc.).
+
+* As a typical user I want to be able to see recommendations regarding my current progress and interest in materials without searching(i.e. the recommendations should be on the main page of the project under the searchbar) so that I can explore related content easily.
+
+* As a typical user I want to contact any other user by just a click of a button/link, either via messaging or integrated e-mail system, so that I can be productive and keep up to date with my fellow users.
+
+* As a musician, I want all the content about music to be categorized so that I can see all the materials and lectures about music processionally.
+
+* As a company manager, I want to have a system (easier than the mailing system) to communicate with my associates any time and when my workers have a question, they may reach each other easily on that system.
+
+* As a regular citizen, I want an on line hospital system so that i will not have to go to hospital again to get my test results and see the doctor again to have some medication. When the doctor looks at my test results, he/she should write my prescription  on the internet and i should be able to get them via using some password or just my id number.
+
+* As a creative director, when my series is on TV, there should also be instant comments the lower right corner of the screen. A website and a messaging system should be available in order to do that. People can comment both anonymously or can create a user profile. By this, our producers and i can see what kind of interactions we will get on every scene and improve the series accordingly.
 
 
 
