@@ -5,6 +5,8 @@ In software engineering, domain analysis, or product line analysis, is the proce
 ***
 
 <h3>Why is our project is different from Piazza</h3>
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8e/Piazza_logo.png" height="153" width="576">
 	
 Piazza is a platform where the instructors and students meet on web. Like our project it has the same purpose: serving a better learning environment for students, increasing a communication among instructors and students. By the end of 2011, it was using by over 330 schools and tens of thousands of students*. The similarities between Piazza and our project are:
 	
@@ -28,9 +30,9 @@ To review, even the two project have the same purpose, Piazza is limited by the 
 
 ***
 
-<img src="https://wiki.itap.purdue.edu/download/attachments/22414392/khan-academy.png?version=1&modificationDate=1330550567000&api=v2" height="200" width="350">
-
 <h3>Khan Academy</h3>
+
+<img src="https://wiki.itap.purdue.edu/download/attachments/22414392/khan-academy.png?version=1&modificationDate=1330550567000&api=v2" height="200" width="350">
 
 Khan Academy is an educational organization with the aim of providing free education for anyone. The organization produces short lectures in the form of YouTube videos.
 
