@@ -22,7 +22,8 @@ A user persona is a representation of the goals and behavior of a hypothesized g
 * <b>Professors/Teachers</b>
   * Med Tosby 
  
-     <img src="https://images8.alphacoders.com/485/485333.jpg" height="150" width="240">
+     <img src="https://images8.alphacoders.com/485/485333.jpg" height="150" width="240">  
+
      Med Tosby is 35 years old. He is married with kids and lives and teaches an architecture class as a professor in New York. He absolutely loves historical buildings and frequently visits them. He has experience in giving lectures and guiding tourists.
 
      Med wants to constantly improve his knowledge about historical sites in his local vicinity and keep his students up to date with information, documentaries and pictures related to his classes in university. He also likes to explore and learn new things inn internet.
