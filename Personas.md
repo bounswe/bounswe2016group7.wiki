@@ -8,7 +8,7 @@ A user persona is a representation of the goals and behavior of a hypothesized g
 
 ***
 
-<h3>General Persona Categories</h3>
+<h3>General Persona Categories and Examples</h3>
 
 * <b>University Students</b>
   * **Emre Eruhlu**
@@ -101,4 +101,3 @@ She also likes to share relevant material on social media as well, so she wants 
 
       Ayşe has a goal. She wants to be a more popular person within her friends so that she can be happier and more social. She knows that the only way to be a more popular person is to make more delicious gold day dinners (especially kısır). So, she is asking her son to find a website that she can search a material or a course for how to make a more delicious gold day dinner(especially kısır) so that she can learn new techniques from the instructor and share her experiences or discuss with other housewives. 
 
-<h3>Persona Examples</h3>
