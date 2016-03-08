@@ -36,7 +36,7 @@ A user story encapsulates the action of one function making it possible for soft
      + Seek bar should be on main page.
      + Results should be opened on a search page.
 
-<h3> Searching / Search Filtering </h3>
+<h3> Searching / Search Filtering / Course Tags</h3>
 
 * As a typical user I want to search a topic on seek bar whenever I want so that I can reach a material related to my topic.
 
@@ -49,6 +49,11 @@ A user story encapsulates the action of one function making it possible for soft
      + There should be Check boxes on the left of the main page.
      + Filters should be in categories (Date Filter, Rate Filter ... ) .
 
+* As a teacher, I want to associate questions with my material so that people who ask that questions to the search engine can find my lectures with the related questions.
+
+* As an instructor, I should be able to tag my course with topics and basics of it so that when a student searches with that tag it can see my course more top of the list.
+
+     + Only instructor should give tags to his course.
 
 <h3> User Main Page </h3>
 
@@ -195,6 +200,5 @@ A user story encapsulates the action of one function making it possible for soft
 
 * As a university student, I want to see if the materials are available in my local language so that I don't waste time looking at the materials whose languages I don't speak.
 
-* As a teacher, I want to associate questions with my material so that people who ask that questions to the search engine can find my lectures with the related questions.
 
 * As a CmpE student, I would like to be able to see previous years projects of a lecture and to be able download the best one that is written by the students so that i can study more projects related to that lecture.
