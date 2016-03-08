@@ -92,6 +92,10 @@ A user story encapsulates the action of one function making it possible for soft
 
 <h3> Mobile Application </h3>
 
+* As a mobile user, I want to be able to reach the website on my phone so that I can keep track of the course even I don"t have a computer by my side.
+
+     + It should support Android. 
+
 * As a typical user, I want to have a mobile application to get notified instantly when someone writes to the discussion that I created.
 
      + It should be supported on Android,
