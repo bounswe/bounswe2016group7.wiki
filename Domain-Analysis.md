@@ -158,5 +158,35 @@ Although there are some similarities, there are also some major differences betw
 
 <b>Source:</b> http://www.tutorialspoint.com/index.htm
 
+***
+
+<h3> Coursera </h3>
+
+![](http://brickingtips.com/wp-content/uploads/2015/01/coursera.png)
+
+**What is Coursera**
+
+* Coursera is a venture-backed, for-profit, educational technology company that offers massive open online courses.
+
+Coursera works with top universities and organizations to make some of their courses available online, and offers courses in many subjects, including: physics, engineering, humanities, medicine, biology, social sciences, mathematics, business, computer science, digital marketing, data science, and other subjects. As of 2012 Coursera was reported to have 1.5 million students signed up for its programs serving at 100 online courses. In September 2013, it announced it had earned $1 million in revenue through verified certificates that authenticate successful course completion. As of December 2013, the company had raised $85 million in venture capital.The website provides courses in a variety of areas, including Humanities, Medicine, Biology, Social Sciences, Mathematics, Business, Computer Science, Digital Marketing and Data Science. Each course includes short video lectures on different topics and assignments to be submitted, usually on a weekly basis.
+
+Coursera courses are approximately four to ten weeks long, with one to two hours of video lectures a week. These courses provide quizzes, weekly exercises, peer-graded assignments, and sometimes a final project or exam. Courses are also provided on-demand in which the user can take his/her time in completing the course with all of the material available at once, and as of May 2015, 104 courses are on-demand.
+
+* Currently some of the courses are available for free.
+* A list of ways to generate revenue includes verified certification fees , specialization in areas of expertise.
+* Other possibilities include introducing students to potential employers and recruiters (with student consent), tutoring, licensing, sponsorships and tuition fees.	
+* Coursera offers a mobile app for iOS and Android operating systems.
+* Coursera offers certificates from participating colleges that students can use to demonstrate completion of a series of classes.
+
+ All courses offered by Coursera are "accessible for free" and some give the option to pay a fee to join the "Signature Track." Students on the Signature Track receive verified certificates, appropriate for employment purposes. These students authenticate their course submissions by sending webcam photos and having their typing pattern analyzed.
+
+    Similar to our website, coursera offers online courses to students and keeping track of the participants by quizzes, homework and tests. The main idea of the coursera is really really similar to our website but there is some other differences.
+
+* Our site have a discussion page about the course.
+* Coursera is only for university and organization online open courses, in our website every one can offer a course.
+* Our topics are broader. It can be a amateur music production course.
+* Our certificates are free. All materials are free.
+
+
 
   
