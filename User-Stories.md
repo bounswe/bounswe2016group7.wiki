@@ -52,11 +52,15 @@ A user story encapsulates the action of one function making it possible for soft
     
     + User profile should be generic.
 
-* As a lecturer of a course, I want a section on my profile page about my other courses so that my students from that course can see and access to my other courses.
+* As a lecturer of a course, I want a section on my profile page about my other courses that I'm giving so that my students from that course can see and access to my other courses.
    
     + My courses should be sorted by date.
-    + Users can go to that course page by clicking on it.
+    + I can go to that course page by clicking on it.
 
+* As a student, I want a section on my profile page about my other courses that I'm taking so that I can see what I have learned so far or switch between my courses easily.
+   
+    + My courses should be sorted by date.
+    + I can go to that course page by clicking on it.
 
 <h3> Course Main Page </h3>
 
