@@ -34,6 +34,21 @@ A user story encapsulates the action of one function making it possible for soft
      + There should be at most 10 courses.
      + Courses must be ordered by their similarities 
 
+<h3> User Main Page </h3>
+
+* As a typical user, I want to be able to create a user profile so that people can see my information, profile picture, my rating and have an idea about me.
+
+    + I should be able to assign a unique username.
+    + I should be able to edit my info.
+    + My rating should be seen on my user page.
+    + I should be able to upload profile picture .jpeg , .png.
+
+* As a lecturer of a course, I want a section on my profile page about my other courses so that my students from that course can see and access to my other courses.
+   
+    + My courses should be sorted by date.
+    + Users can go to that course page by clicking on it.
+
+
 <h3> Course Main Page </h3>
 
 * As a typical user, before enrolling a course, I want to see what are the requirements for the course so that, I can avoid to take a course which needs detailed knowledge about the topic.
@@ -96,17 +111,6 @@ A user story encapsulates the action of one function making it possible for soft
     + It should provide a recommendation link on before and after the workout nutrition based on my cuisine.
 
 * As a personal trainer, i am having trouble to track the improvement of my clients or whether they are applying their program correctly or not. My phone does not stop ringing and also could not be very efficient for me to do my job. That's why i want a website to create my clients' profiles and they can text me by using that website. So that when they text me, i can see their profile and remember their progress. They should also be able to fill their daily program so that i can see whether they are applying it correctly or not.
-* As a typical user, I want to be able to create a user profile so that people can see my information, profile picture, my rating and have an idea about me.
-
-    + I should be able to assign a unique username.
-    + I should be able to edit my info.
-    + My rating should be seen on my user page.
-    + I should be able to upload profile picture .jpeg , .png.
-
-* As a lecturer of a course, I want a section on my profile page about my other courses so that my students from that course can see and access to my other courses.
-   
-    + My courses should be sorted by date.
-    + Users can go to that course page by clicking on it.
 
 * As a university student, I want to see if the materials are available in my local language so that I don't waste time looking at the materials whose languages I don't speak.
 
@@ -119,7 +123,6 @@ A user story encapsulates the action of one function making it possible for soft
 * As a teacher I want to create a glossary page spesific to my lecture/material so that my students can easily look up the definitions and useful information on the concepts I mention in my lecture/material.
 
 * As a CmpE student, I would like to be able to see previous years projects of a lecture and to be able download the best one that is written by the students so that i can study more projects related to that lecture.
-
 
 
 
