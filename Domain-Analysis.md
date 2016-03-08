@@ -71,14 +71,14 @@ Uzman TV is a video platform carries various channels ranging from daily life an
 
 <b>Features</b>
 
-*Brief instructional videos
-*Categorized channels
-*Contact info of each specialist
-*Sharing options on social media
-*The number of viewers and rating for each video
-*Registering via Facebook
-*Support for iOS, Android, and Windows Phone
-*Recommendation on similar videos
+* Brief instructional videos
+* Categorized channels
+* Contact info of each specialist
+* Sharing options on social media
+* The number of viewers and rating for each video
+* Registering via Facebook
+* Support for iOS, Android, and Windows Phone
+* Recommendation on similar videos
 
 <b>What's different?</b>
 
@@ -123,3 +123,40 @@ https://www.quora.com/What-are-some-useful-features-of-Quora-that-are-not-obviou
 https://www.quora.com/What-features-has-Quora-recently-launched  
 <b>What is Quora?:</b>  
 http://www.businessnewsdaily.com/6301-what-is-quora.html
+
+***
+
+<h3>Tutorials Point</h3>
+
+<img src="https://lh3.ggpht.com/FnKKlX-4e6SZjODG0_9TMd5FZ7zuO_OOh7lbRgqB8DxWTZVUiALW6qh3YUT6xARYdZQ=h310" height="250" width="350">
+ 
+   Tutorials point provides a variety of resources for software developers. It provides an opportunity to read some coding related articles, have some quizzes, and organize online meetings. The website also contains a tutorial library which consists of the following categories:
+  
+   * Java Technologies
+   * Programming
+   * Web Development
+   * Scripts
+   * Managament
+   * Big Data & Analytics
+   * Digital Marketing
+   * SAP
+   * Mainframe Development
+   * DataBases
+   * Microsoft Technologies
+   * Academic
+   * Soft Skills
+   * Sports
+   * Mobile Development
+
+and some more categories that are not mentioned above. It also contains subtitles below them which leads the user to a new page that consists the related material.
+
+For a subject, the website provides lots of information. Detailed information about that subject is available, example codes and questions and answers section are also available. For most of the languages, the website provides an online compiler to practise easily. Quizzes and other sources(links of other useful websites and some qualified books) can be reached at that topic. Besides questions, users may leave a comment on the topic by using their Facebook accounts. 
+ 
+The similarities between Tutorials Point and our project is, they both provide open source for the beginners, both aim to educate people by using the information that is provided by someone who is an expert on that subject. The other similarity is, both websites have questions and answers section and also provide some tests to make users understand more clearly. Web annotation method is used in both of them. Slides, photographs, articles are available.
+Although there are some similarities, there are also some major differences between them. First of all, in Tutorials Point, the feedback from users is not so important,in our project feedback between learners and between learner and teacher is needed. Interaction may be regarding a question or following relationship. Secondly, as it is mentioned above, Tutorials Point does provide more than our project(i.e. creating a new meeting, looking for tutorials that shared by the internet community). 
+
+
+<b>Source:</b> http://www.tutorialspoint.com/index.htm
+
+
+  
