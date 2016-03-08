@@ -67,6 +67,11 @@ A user story encapsulates the action of one function making it possible for soft
      + It should support multimedia files like .mp4, .mp3,
      + This materials should also be accessible from the mobile application
 
+* As a typical user, I should be able to see and reach to the Instructor by clicking the Instructor link on the Course Page so that I can contact him or get information about him easier.
+
+     + Link should be under the course title on the page.
+     + Its punto should be adequate to see but not to disturb whole page.
+
 <h3> Discussion Page </h3>
 
 * As an instructor, when a student have a question , he/she should be able to ask to the discussion platform, where students can reply; so, I can save time and students can brainstorm.
