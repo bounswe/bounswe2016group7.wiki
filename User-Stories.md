@@ -67,6 +67,11 @@ A user story encapsulates the action of one function making it possible for soft
 
 <h3> User Main Page </h3>
 
+* As a typical user I can register/log in to system so that I can use my profile.
+
+    + I should register with a unique e-mail and a at least 8 character alphanumeric password.
+    + I should log in with a mail adress or username and a password if I registered.
+
 * As a typical user, I want to be able to create a user profile so that people can see my information, profile picture, my rating and have an idea about me.
 
     + I should be able to assign a unique username.
