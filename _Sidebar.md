@@ -12,10 +12,10 @@
 
 * <b>About Project</b> 
   * [Project Description](https://github.com/bounswe/bounswe2016group7/wiki/Project-Description)  
-  * [Domain Analysis](https://github.com/bounswe/bounswe2016group7/wiki/Domain-Analysis)  
+  * [Features/Themes](https://github.com/bounswe/bounswe2016group7/wiki/Features) 
   * [User Stories](https://github.com/bounswe/bounswe2016group7/wiki/User-Stories)  
-  * [Personas](https://github.com/bounswe/bounswe2016group7/wiki/Personas)  
-  * [Features/Themes](https://github.com/bounswe/bounswe2016group7/wiki/Features)  
+  * [Personas](https://github.com/bounswe/bounswe2016group7/wiki/Personas)   
+  * [Domain Analysis](https://github.com/bounswe/bounswe2016group7/wiki/Domain-Analysis)  
 
 ***
 
