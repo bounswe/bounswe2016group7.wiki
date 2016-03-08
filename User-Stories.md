@@ -85,6 +85,10 @@ A user story encapsulates the action of one function making it possible for soft
 
 * As a user I want to be able to add pictures, videos or documents that support my replies in discussion pages, so that I can express myself more clearly.
 
+* As an Instructor I want to be able to choose a comment as an answer or write a comment as the answer of that question, so that students can see that question is solved and approved by me.
+    
+    + Background color of the answer should be green.
+    + Title of the Topic should be edited to "Solved" when answers is given.
 
 <h3> Mobile Application </h3>
 
