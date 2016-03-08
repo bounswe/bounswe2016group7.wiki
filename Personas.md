@@ -103,7 +103,7 @@ She also likes to share relevant material on social media as well, so she wants 
 
  * **Ed Star**
 
-     <img src="https://pbs.twimg.com/profile_images/1797689677/EddardStark_400x400.jpg" height="200" width="150">
+     <img src="https://pbs.twimg.com/profile_images/1797689677/EddardStark_400x400.jpg" height="200" width="200">
 
       Ed is 52-years old, and he was born is northern coast of Scotland. He is a lumberjack like his father. He lives in his old cottage with his wife, two daughters and 4 sons. He loves sitting next to his fireplace during the cold winters. He hates summer and always waits for the winter. However, the winter that he waits is never coming.
 
