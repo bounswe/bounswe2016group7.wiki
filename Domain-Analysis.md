@@ -186,6 +186,7 @@ Coursera courses are approximately four to ten weeks long, with one to two hours
 * Coursera is only for university and organization online open courses, in our website every one can offer a course.
 * Our topics are broader. It can be a amateur music production course.
 * Our certificates are free. All materials are free.
+* Our website is only supported on Android as mobile application.
 
 
 
