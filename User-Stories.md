@@ -135,6 +135,10 @@ A user story encapsulates the action of one function making it possible for soft
 
 * As a musician, I want all the content about music to be categorized so that I can see all the materials and lectures about music processionally.
 
+     + It should be on the left side of the page and sorted , listed.
+     + I should hide it with a button.
+     + It should grow to the right when I clicked on a main category to show sub categories.
+
 <h3>Miscellaneous</h3>
 
 * As a typical user I want to contact any other user by just a click of a button/link, either via messaging or integrated e-mail system, so that I can be productive and keep up to date with my fellow users.
