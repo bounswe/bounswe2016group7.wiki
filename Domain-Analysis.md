@@ -128,7 +128,7 @@ http://www.businessnewsdaily.com/6301-what-is-quora.html
 
 <h3>Tutorials Point</h3>
 
-<img src="https://lh3.ggpht.com/FnKKlX-4e6SZjODG0_9TMd5FZ7zuO_OOh7lbRgqB8DxWTZVUiALW6qh3YUT6xARYdZQ=h310" height="250" width="350">
+<img src="https://lh3.ggpht.com/FnKKlX-4e6SZjODG0_9TMd5FZ7zuO_OOh7lbRgqB8DxWTZVUiALW6qh3YUT6xARYdZQ=h310" height="300" width="350">
  
    Tutorials point provides a variety of resources for software developers. It provides an opportunity to read some coding related articles, have some quizzes, and organize online meetings. The website also contains a tutorial library which consists of the following categories:
   
