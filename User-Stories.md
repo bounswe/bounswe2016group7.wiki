@@ -51,6 +51,8 @@ A user story encapsulates the action of one function making it possible for soft
 
 * As a teacher, I want to associate questions with my material so that people who ask that questions to the search engine can find my lectures with the related questions.
 
+     + Only instructor can associate questions to his course.
+
 * As an instructor, I should be able to tag my course with topics and basics of it so that when a student searches with that tag it can see my course more top of the list.
 
      + Only instructor should give tags to his course.
