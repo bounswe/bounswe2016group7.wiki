@@ -200,11 +200,11 @@ A user story encapsulates the action of one function making it possible for soft
 
 * As a personal trainer, i am having trouble to track the improvement of my clients or whether they are applying their program correctly or not. My phone does not stop ringing and also could not be very efficient for me to do my job. That's why i want a website to create my clients' profiles and they can text me by using that website. So that when they text me, i can see their profile and remember their progress. They should also be able to fill their daily program so that i can see whether they are applying it correctly or not.
 
+* As a creative director, when my series is on TV, there should also be instant comments the lower right corner of the screen. A website and a messaging system should be available in order to do that. People can comment both anonymously or can create a user profile. By this, our producers and i can see what kind of interactions we will get on every scene and improve the series accordingly.
+
 <h3>Other Examples</h3>
 
 * As a regular citizen, I want an on line hospital system so that i will not have to go to hospital again to get my test results and see the doctor again to have some medication. When the doctor looks at my test results, he/she should write my prescription  on the internet and i should be able to get them via using some password or just my id number.
-
-* As a creative director, when my series is on TV, there should also be instant comments the lower right corner of the screen. A website and a messaging system should be available in order to do that. People can comment both anonymously or can create a user profile. By this, our producers and i can see what kind of interactions we will get on every scene and improve the series accordingly.
 
 * As a basketball player, I want to enhance my shooting technique so that I can help my team win.
 
