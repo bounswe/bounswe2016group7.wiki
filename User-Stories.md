@@ -120,6 +120,16 @@ A user story encapsulates the action of one function making it possible for soft
 
      + I should see reviews and who typed them as a box list under the course description.
 
+* As a teacher I want to be able to add and list my Lectures on the course page so that my students can keep track of the lectures more easily.
+
+     + It should be listed by lecture date.
+     + I can delete a lecture.
+
+* As a student I want to be able to mark a lecture of a course as 'done' so that I can remember where was I even after some time.
+  
+     + There should be a check box near to lecture title
+     + Title background should turn into green when a checked 'done'.
+
 <h3> Discussion Page </h3>
 
 * As a typical user I should be able to create new discussions or questions so that I can brain-storm it with other students or our instructor can answer it .
