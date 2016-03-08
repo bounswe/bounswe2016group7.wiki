@@ -79,6 +79,12 @@ A user story encapsulates the action of one function making it possible for soft
      + It should be able to give notifications,
      + It should check for an update every 15-minutes.
 
+<h3> Self-Tests & Quizzes </h3>
+
+* As a university student, I want to take self-tests after I study the material so that I can measure my understanding of the topic.
+  
+* As a university student, I want to see the answers of the tests after I take them so that I can see my mistakes and misunderstandings.
+
 <h3>Miscellaneous</h3>
 
 * As a typical user I want my search findings to be filterable, so that I can select the form of the material I want to see(i.e. when searching for cooking, one might want to see only video lectures etc.).
@@ -114,16 +120,11 @@ A user story encapsulates the action of one function making it possible for soft
 
 * As a university student, I want to see if the materials are available in my local language so that I don't waste time looking at the materials whose languages I don't speak.
 
-* As a university student, I want to take self-tests after I study the material so that I can measure my understanding of the topic.
-  
-* As a university student, I want to see the answers of the tests after I take them so that I can see my mistakes and misunderstandings.
-
 * As a teacher, I want to associate questions with my material so that people who ask that questions to the search engine can find my lectures with the related questions.
 
 * As a teacher I want to create a glossary page spesific to my lecture/material so that my students can easily look up the definitions and useful information on the concepts I mention in my lecture/material.
 
 * As a CmpE student, I would like to be able to see previous years projects of a lecture and to be able download the best one that is written by the students so that i can study more projects related to that lecture.
-
 
 
 
