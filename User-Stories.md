@@ -13,7 +13,7 @@ A user story encapsulates the action of one function making it possible for soft
     + I should be able to share on Facebook
     + I should be able to share on Twitter
 
-<h3> Rating and Badges </h3>
+<h3> Rating and Badges / Feedback </h3>
 
 * As an attentive user, I want to rate a course page so that well organized and deserving courses can be seen on top of the searches and prioritized over courses having the same topic.
 
@@ -25,7 +25,15 @@ A user story encapsulates the action of one function making it possible for soft
 
      + Rating should be over 5.
      + Rate should be Integer.
-     + I should not be able to rate a user for twice but I can change my rate
+     + I should not be able to rate a user for twice but I can change my rate.
+
+* As a typical user, I want to write a review about a course so that I can express my experience and people can have an idea about the course by reading my review.
+
+     + I should be able to write only one review.
+
+* As a typical user, I want to be able to upvote a review so that review has got a place on the top reviews of the course on its page and people can have a more accurate guideline about that course.
+ 
+     + I should be able to upvote a review once.
 
 <h3> Semantic Search </h3>
   
