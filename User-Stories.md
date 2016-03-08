@@ -113,6 +113,11 @@ A user story encapsulates the action of one function making it possible for soft
     + Background color of the answer should be green.
     + Title of the Topic should be edited to "Solved" when answers is given.
 
+* As a class mate, I want to be able to tag my friend in a comment when I want him to see it so that he can get notified about it and see it.
+    
+    + Name should be colored blue when it is tagged.
+    + It should linked to that users main page.
+
 <h3> Mobile Application </h3>
 
 * As a mobile user, I want to be able to reach the website on my phone so that I can keep track of the course even I don"t have a computer by my side.
