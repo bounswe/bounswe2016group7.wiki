@@ -34,6 +34,11 @@ A user story encapsulates the action of one function making it possible for soft
      + There should be at most 10 courses.
      + Courses must be ordered by their similarities 
 
+<h3> Search Filtering </h3>
+
+* As a typical user I want my search findings to be filterable, so that I can select the form of the material I want to see(i.e. when searching for cooking, one might want to see only video lectures etc.).
+
+
 <h3> User Main Page </h3>
 
 * As a typical user, I want to be able to create a user profile so that people can see my information, profile picture, my rating and have an idea about me.
@@ -86,8 +91,6 @@ A user story encapsulates the action of one function making it possible for soft
 * As a university student, I want to see the answers of the tests after I take them so that I can see my mistakes and misunderstandings.
 
 <h3>Miscellaneous</h3>
-
-* As a typical user I want my search findings to be filterable, so that I can select the form of the material I want to see(i.e. when searching for cooking, one might want to see only video lectures etc.).
 
 * As a typical user I want to be able to see recommendations regarding my current progress and interest in materials without searching(i.e. the recommendations should be on the main page of the project under the searchbar) so that I can explore related content easily.
 
