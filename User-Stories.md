@@ -145,7 +145,13 @@ A user story encapsulates the action of one function making it possible for soft
 
 * As a typical user I want to be able to see recommendations regarding my current progress and interest in materials without searching(i.e. the recommendations should be on the main page of the project under the searchbar) so that I can explore related content easily.
 
+     + There should be at most 10 trending courses.
+     + They should be seen as boxes on main page.
+
 * As a typical user I want to be able to see trending courses on the main page so that I can track popular topics and courses.
+     
+     + There should be at most 10 trending courses.
+     + They should be seen as boxes on main page.
 
 * As a typical user I want to see search recommendations when I'm typing on seek bar so that I can find what I was trying to mean.
 
