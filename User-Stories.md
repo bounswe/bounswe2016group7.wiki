@@ -74,12 +74,17 @@ A user story encapsulates the action of one function making it possible for soft
 
 <h3> Discussion Page </h3>
 
+* As a typical user I should be able to create new discussions or questions so that I can brain-storm it with other students or our instructor can answer it .
+    + I should be able to delete my question
+    + I should be able to tag my question with a lecture or a topic of the course.
+
 * As an instructor, when a student have a question , he/she should be able to ask to the discussion platform, where students can reply; so, I can save time and students can brainstorm.
 
     + When I make a comment, it should be in a different color. 
     + I should be able to delete comments which has false information.  
 
 * As a user I want to be able to add pictures, videos or documents that support my replies in discussion pages, so that I can express myself more clearly.
+
 
 <h3> Mobile Application </h3>
 
@@ -141,5 +146,4 @@ A user story encapsulates the action of one function making it possible for soft
 * As a teacher, I want to associate questions with my material so that people who ask that questions to the search engine can find my lectures with the related questions.
 
 * As a CmpE student, I would like to be able to see previous years projects of a lecture and to be able download the best one that is written by the students so that i can study more projects related to that lecture.
-
 
