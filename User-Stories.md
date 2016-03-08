@@ -198,6 +198,10 @@ A user story encapsulates the action of one function making it possible for soft
 
 * As a typical user I want a notification section so that whenever I tagged on a discussion or my instructor has a announcement I can immediately notified. 
 
+* As a student I want feedback of my homework and project so that I can see my grade and overall evaluation and informe
+
+     + Feedback should be sent by e-mail. 
+
 * As a typical user I want to contact any other user by just a click of a button/link, either via messaging or integrated e-mail system, so that I can be productive and keep up to date with my fellow users.
 
 * As a company manager, I want to have a system (easier than the mailing system) to communicate with my associates any time and when my workers have a question, they may reach each other easily on that system.
