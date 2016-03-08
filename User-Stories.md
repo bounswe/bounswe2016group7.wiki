@@ -34,7 +34,12 @@ A user story encapsulates the action of one function making it possible for soft
      + There should be at most 10 courses.
      + Courses must be ordered by their similarities 
 
-<h3> Search Filtering </h3>
+<h3> Searching / Search Filtering </h3>
+
+* As a typical user I want to search a topic on seek bar so that I can reach a course related to my topic.
+
+     + Result should be open on a search page.
+     + I should see search recommendations when I'm typing.
 
 * As a typical user I want my search findings to be filterable, so that I can select the form of the material I want to see(i.e. when searching for cooking, one might want to see only video lectures etc.).
 
