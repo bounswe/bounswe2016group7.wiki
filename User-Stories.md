@@ -155,11 +155,15 @@ A user story encapsulates the action of one function making it possible for soft
      + It should be able to give notifications,
      + It should check for an update every 15-minutes.
 
-<h3> Self-Tests & Quizzes </h3>
+<h3> Self-Tests & Quizzes / Projects </h3>
 
 * As a university student, I want to take self-tests after I study the material so that I can measure my understanding of the topic.
   
 * As a university student, I want to see the answers of the tests after I take them so that I can see my mistakes and misunderstandings.
+
+* As a student I want to be able to submit my homework or project to the course page so that my instructor can evaluate me.
+   
+     + It should support .zip, .doc files.
 
 <h3> Glossary </h3>
 
