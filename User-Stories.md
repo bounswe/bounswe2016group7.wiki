@@ -48,6 +48,10 @@ A user story encapsulates the action of one function making it possible for soft
     + My rating should be seen on my user page.
     + I should be able to upload profile picture .jpeg , .png.
 
+* As a teacher, I want to be both instructor and student on same profile so that I don't waste my time switching users and also I don't force my self to keep track of these two profiles.
+    
+    + User profile should be generic.
+
 * As a lecturer of a course, I want a section on my profile page about my other courses so that my students from that course can see and access to my other courses.
    
     + My courses should be sorted by date.
