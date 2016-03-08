@@ -33,6 +33,8 @@ A user story encapsulates the action of one function making it possible for soft
 
      + There should be at most 10 courses.
      + Courses must be ordered by their similarities 
+     + Seek bar should be on main page.
+     + Results should be opened on a search page.
 
 <h3> Searching / Search Filtering </h3>
 
