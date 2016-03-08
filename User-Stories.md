@@ -94,13 +94,17 @@ A user story encapsulates the action of one function making it possible for soft
 
 * As a teacher I want to create a glossary page spesific to my lecture/material so that my students can easily look up the definitions and useful information on the concepts I mention in my lecture/material.
 
+<h3> Recommendation </h3>
+
+* As a typical user I want to be able to see recommendations regarding my current progress and interest in materials without searching(i.e. the recommendations should be on the main page of the project under the searchbar) so that I can explore related content easily.
+
+* As a typical user I want to be able to see trending courses on the main page so that I can track popular topics and courses.
+
 <h3> Categorization </h3>
 
 * As a musician, I want all the content about music to be categorized so that I can see all the materials and lectures about music processionally.
 
 <h3>Miscellaneous</h3>
-
-* As a typical user I want to be able to see recommendations regarding my current progress and interest in materials without searching(i.e. the recommendations should be on the main page of the project under the searchbar) so that I can explore related content easily.
 
 * As a typical user I want to contact any other user by just a click of a button/link, either via messaging or integrated e-mail system, so that I can be productive and keep up to date with my fellow users.
 
@@ -132,6 +136,5 @@ A user story encapsulates the action of one function making it possible for soft
 * As a teacher, I want to associate questions with my material so that people who ask that questions to the search engine can find my lectures with the related questions.
 
 * As a CmpE student, I would like to be able to see previous years projects of a lecture and to be able download the best one that is written by the students so that i can study more projects related to that lecture.
-
 
 
