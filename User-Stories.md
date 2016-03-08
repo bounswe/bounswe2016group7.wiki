@@ -87,6 +87,11 @@ A user story encapsulates the action of one function making it possible for soft
 
 <h3> Course Main Page </h3>
 
+* As a teacher, I want to be able to write a basic description of my course on its main page and upload an icon to it so that students who come to my course can see what is in this course and what is course about or it has quizzes or homework.
+
+     + I should be edit the information.
+     + Icon should be .ico , .jpeg
+
 * As a typical user, before enrolling a course, I want to see what are the requirements for the course so that, I can avoid to take a course which needs detailed knowledge about the topic.
 
      + Advance courses must includes required knowledge
