@@ -190,11 +190,17 @@ A user story encapsulates the action of one function making it possible for soft
      + I should hide it with a button.
      + It should grow to the right when I clicked on a main category to show sub categories.
 
-<h3>Other Examples</h3>
+<h3> Feedback / Communications / Notifications </h3>
+
+* As a typical user I want a notification section so that whenever I tagged on a discussion or my instructor has a announcement I can immediately notified. 
 
 * As a typical user I want to contact any other user by just a click of a button/link, either via messaging or integrated e-mail system, so that I can be productive and keep up to date with my fellow users.
 
 * As a company manager, I want to have a system (easier than the mailing system) to communicate with my associates any time and when my workers have a question, they may reach each other easily on that system.
+
+* As a personal trainer, i am having trouble to track the improvement of my clients or whether they are applying their program correctly or not. My phone does not stop ringing and also could not be very efficient for me to do my job. That's why i want a website to create my clients' profiles and they can text me by using that website. So that when they text me, i can see their profile and remember their progress. They should also be able to fill their daily program so that i can see whether they are applying it correctly or not.
+
+<h3>Other Examples</h3>
 
 * As a regular citizen, I want an on line hospital system so that i will not have to go to hospital again to get my test results and see the doctor again to have some medication. When the doctor looks at my test results, he/she should write my prescription  on the internet and i should be able to get them via using some password or just my id number.
 
@@ -215,7 +221,6 @@ A user story encapsulates the action of one function making it possible for soft
     + It should provide links of the materials for offline usage.
     + It should provide a recommendation link on before and after the workout nutrition based on my cuisine.
 
-* As a personal trainer, i am having trouble to track the improvement of my clients or whether they are applying their program correctly or not. My phone does not stop ringing and also could not be very efficient for me to do my job. That's why i want a website to create my clients' profiles and they can text me by using that website. So that when they text me, i can see their profile and remember their progress. They should also be able to fill their daily program so that i can see whether they are applying it correctly or not.
 
 * As a university student, I want to see if the materials are available in my local language so that I don't waste time looking at the materials whose languages I don't speak.
 
