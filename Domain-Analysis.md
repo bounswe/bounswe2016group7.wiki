@@ -188,6 +188,11 @@ Coursera courses are approximately four to ten weeks long, with one to two hours
 * Our certificates are free. All materials are free.
 * Our website is only supported on Android as mobile application.
 
+<h4>References and Further Readings</h4>
+
+About Coursera : https://en.wikipedia.org/wiki/Coursera
+
+Official Page : https://tr.coursera.org/about/
 
 
   
