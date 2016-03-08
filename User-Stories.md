@@ -43,11 +43,6 @@ A user story encapsulates the action of one function making it possible for soft
      + Result should be open on a search page.
      + Seek bar should be on every page.
 
-* As a typical user I want to see search recommendations when I'm typing on seek bar so that I can find what I was trying to mean.
-
-     + There should be at most 10 recommendations.
-     + There should be seen under the seek bar as a list.
-
 
 * As a typical user I want my search findings to be filterable, so that I can select the form of the material I want to see(i.e. when searching for cooking, one might want to see only video lectures etc.).
 
@@ -146,11 +141,16 @@ A user story encapsulates the action of one function making it possible for soft
 
 * As a teacher I want to create a glossary page spesific to my lecture/material so that my students can easily look up the definitions and useful information on the concepts I mention in my lecture/material.
 
-<h3> Recommendation </h3>
+<h3> Recommendations </h3>
 
 * As a typical user I want to be able to see recommendations regarding my current progress and interest in materials without searching(i.e. the recommendations should be on the main page of the project under the searchbar) so that I can explore related content easily.
 
 * As a typical user I want to be able to see trending courses on the main page so that I can track popular topics and courses.
+
+* As a typical user I want to see search recommendations when I'm typing on seek bar so that I can find what I was trying to mean.
+
+     + There should be at most 10 recommendations.
+     + There should be seen under the seek bar as a list.
 
 <h3> Categorization </h3>
 
@@ -160,7 +160,7 @@ A user story encapsulates the action of one function making it possible for soft
      + I should hide it with a button.
      + It should grow to the right when I clicked on a main category to show sub categories.
 
-<h3>Miscellaneous</h3>
+<h3>Other Examples</h3>
 
 * As a typical user I want to contact any other user by just a click of a button/link, either via messaging or integrated e-mail system, so that I can be productive and keep up to date with my fellow users.
 
@@ -192,4 +192,3 @@ A user story encapsulates the action of one function making it possible for soft
 * As a teacher, I want to associate questions with my material so that people who ask that questions to the search engine can find my lectures with the related questions.
 
 * As a CmpE student, I would like to be able to see previous years projects of a lecture and to be able download the best one that is written by the students so that i can study more projects related to that lecture.
-
