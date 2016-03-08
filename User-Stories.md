@@ -62,6 +62,11 @@ A user story encapsulates the action of one function making it possible for soft
     + My courses should be sorted by date.
     + I can go to that course page by clicking on it.
 
+* As an academician, I want to be able to upload my CV to the website so that people can see my academic researches in more details.
+  
+    + I should be able to upload .pdf
+    + The link should be seen in my profile info
+
 <h3> Course Main Page </h3>
 
 * As a typical user, before enrolling a course, I want to see what are the requirements for the course so that, I can avoid to take a course which needs detailed knowledge about the topic.
