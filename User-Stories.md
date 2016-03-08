@@ -43,6 +43,9 @@ A user story encapsulates the action of one function making it possible for soft
 
 * As a typical user I want my search findings to be filterable, so that I can select the form of the material I want to see(i.e. when searching for cooking, one might want to see only video lectures etc.).
 
+     + There should be Check boxes on the left of the main page.
+     + Filters should be in categories (Date Filter, Rate Filter ... ) .
+
 
 <h3> User Main Page </h3>
 
