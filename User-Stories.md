@@ -38,10 +38,16 @@ A user story encapsulates the action of one function making it possible for soft
 
 <h3> Searching / Search Filtering </h3>
 
-* As a typical user I want to search a topic on seek bar so that I can reach a course related to my topic.
+* As a typical user I want to search a topic on seek bar whenever I want so that I can reach a material related to my topic.
 
      + Result should be open on a search page.
-     + I should see search recommendations when I'm typing.
+     + Seek bar should be on every page.
+
+* As a typical user I want to see search recommendations when I'm typing on seek bar so that I can find what I was trying to mean.
+
+     + There should be at most 10 recommendations.
+     + There should be seen under the seek bar as a list.
+
 
 * As a typical user I want my search findings to be filterable, so that I can select the form of the material I want to see(i.e. when searching for cooking, one might want to see only video lectures etc.).
 
