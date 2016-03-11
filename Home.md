@@ -14,6 +14,7 @@
 * [Meeting 2 - 23.02.2016](https://github.com/bounswe/bounswe2016group7/wiki/Meeting-2)
 * [Meeting 3.1 - 05.03.2016](https://github.com/bounswe/bounswe2016group7/wiki/Meeting-3.1)
 * [Meeting 3.2 - 07.03.2016](https://github.com/bounswe/bounswe2016group7/wiki/Meeting-3.2)
+* [Meeting 4 - 11.03.2016](https://github.com/bounswe/bounswe2016group7/wiki/Meeting-4) 
 
 <h3>About Project</h3>
 * [Project Description](https://github.com/bounswe/bounswe2016group7/wiki/Project-Description)  
