@@ -29,6 +29,10 @@ test2
 1.4.3. Every user shall be able to rate the topics.
 1.4.4. Every user shall be able to check topics as "interested" to add it to their list in their profile.
 1.4.5. Every topic shall have a main page consisting of 3 tabs.
-  1.4.5.1. Materials tab shall include 
+  1.4.5.1. Every topic shall have a materials tab.
+    1.4.5.1.1 Materials tab shall include materials has been added by creator of topic.
+    1.4.5.1.2 Materials tab shall be able to be edited by "Creator".
+  1.4.5.2. Every Topic shall have a  discussion tab.
+    1.4.5.2.1. 
 <h3>2.Non-Functional Requirements</h3>
 test4
