@@ -33,6 +33,8 @@ test2
     1.4.5.1.1 Materials tab shall include materials has been added by creator of topic.
     1.4.5.1.2 Materials tab shall be able to be edited by "Creator".
   1.4.5.2. Every Topic shall have a  discussion tab.
-    1.4.5.2.1. 
+    1.4.5.2.1. Discussion tab shall display all comments as a list box.
+    1.4.5.2.2. "Creator" of that topic shall be able to hide comments.
+    1.4.5.2.3. Users shall add new comments.
 <h3>2.Non-Functional Requirements</h3>
 test4
