@@ -1,0 +1,21 @@
+**Date:** 11.03.2016  
+**Time:** 18:00  
+**Location:** BM Çatı @Boğaziçi University North Campus  
+
+**Participants:**
+* Salih Can Egin
+* Denizalp Kapısız
+* Yiğit Alperen Bildik
+* Muhammet Yunus Şeker
+* Aydın Aksoy
+* Kübra Eşmeli
+* Necil Albayrak
+
+**Meeting Objectives:**
+* Discussion of "Requirements and Initial Plan" homework.
+
+**Meeting Outcomes:**
+* The general concepts of "Software Requirements Specification" is overviewed.
+* Requirement analysis has been done.
+* Team members are familiarized with ProjectLibre.
+* Gantt chart and the project plan has been created and documented. 
