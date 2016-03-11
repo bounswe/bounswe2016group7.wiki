@@ -15,10 +15,12 @@ test2
 1.2.1. Every user shall have their own profile page where they can access and see information below.  
   1.2.1.1. Users shall be able to upload a profile picture (Maximum 5 Mb in size).
   1.2.1.2. Users shall be able to change their profile picture later on.
-  1.2.1.3. Users shall be able to see their progress on quizzes related topics.
-  1.2.1.4. Users shall be able to see their topics they checked as "interested".
-1.2.2. "Creator" type user shall be able to see their rating 
-1.2.1. 
+  1.2.1.3. Users shall see their progress on quizzes related topics.
+  1.2.1.4. Users shall see their topics they checked as "interested" as a list.
+1.2.2. "Creator" type users shall be able to see exclusive information below on profile page.
+  1.2.2.1. "Creator" type users shall see their rating on their profile page.
+  1.2.2.2. "Creator" type users shall see their topics they created.
+  1.2.2.2. 
 <h4>1.3. Search Requirements</h4>
 <h4>1.4. Topic Requirements</h4>
 <h3>2.Non-Functional Requirements</h3>
