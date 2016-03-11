@@ -53,5 +53,13 @@ Creator:
 &emsp;&emsp;1.4.5.3. Every Topic shall have a quiz tab.  
 &emsp;&emsp;&emsp;1.4.5.3.1 Quizzes shall consist of multiple choice questions.  
 &emsp;&emsp;&emsp;1.4.5.3.2 Users shall be able to see their scores after clicking the evaluate button at the end.    
+<h4>1.5. Landing Page Requirements</h4>
+&emsp;1.5.1 When site is opened by guest user landing page shall be displayed.  
+&emsp;1.5.2 Landing page shall contain a header with search option.  
+&emsp;1.5.3 Landing page shall contain a toolbar with login - signup buttons.  
+&emsp;1.5.4 Landing page shall contain a list of top topics.  
+&emsp;1.5.5 Landing page shall contain a list of top creators.  
+&emsp;1.5.6 Landing page shall contain a list of categories.
+&emsp;&emsp;1.5.6.1 When a category is selected it shall show the topics according to search.  
 <h3>2.Non-Functional Requirements</h3>  
 test4  
