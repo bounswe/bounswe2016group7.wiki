@@ -59,7 +59,7 @@ Creator:
 &emsp;1.5.3 Landing page shall contain a toolbar with login - signup buttons.  
 &emsp;1.5.4 Landing page shall contain a list of top topics.  
 &emsp;1.5.5 Landing page shall contain a list of top creators.  
-&emsp;1.5.6 Landing page shall contain a list of categories.
+&emsp;1.5.6 Landing page shall contain a list of categories.  
 &emsp;&emsp;1.5.6.1 When a category is selected it shall show the topics according to search.  
 <h3>2.Non-Functional Requirements</h3>  
 test4  
