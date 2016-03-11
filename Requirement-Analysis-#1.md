@@ -18,7 +18,8 @@ Creator:
 &emsp;&emsp;1.2.1.1. Users shall be able to upload a profile picture (Maximum 5 Mb in size).  
 &emsp;&emsp;1.2.1.2. Users shall be able to change their profile picture later on.  
 &emsp;&emsp;1.2.1.3. Users shall see their progress on quizzes related topics.  
-&emsp;&emsp;1.2.1.4. Users shall see their topics they checked as "interested" as a list.  
+&emsp;&emsp;1.2.1.4. Users shall see their topics they checked as "interested" as a list. 
+&emsp;&emsp;1.2.1.5. Users shall see their topics they commented on as "commented" as a list.  
 &emsp;1.2.2. "Creator" type users shall be able to see exclusive information below on profile page.  
 &emsp;&emsp;1.2.2.1. "Creator" type users shall see their rating.  
 &emsp;&emsp;1.2.2.2. "Creator" type users shall see their topics they created.  
@@ -35,7 +36,12 @@ Creator:
 &emsp;&emsp;&emsp;1.4.5.1.1 Materials tab shall include materials has been added by creator of topic.  
 &emsp;&emsp;&emsp;1.4.5.1.2 Materials tab shall be able to be edited by "Creator".  
 &emsp;&emsp;1.4.5.2. Every Topic shall have a  discussion tab.  
-&emsp;&emsp;&emsp;1.4.5.2.1. Discussion tab shall display all comments as a list box.  
+&emsp;&emsp;&emsp;1.4.5.2.1. Discussion tab shall display all comments as a list box.
+&emsp;&emsp;&emsp;&emsp;1.4.5.2.1.1. Comments shall be rateable.
+&emsp;&emsp;&emsp;&emsp;1.4.5.2.1.2. Comments shall contain username of "Commentor" as a link to user profile.
+&emsp;&emsp;&emsp;&emsp;1.4.5.2.1.3. Comments shall have profile picture of "Commentor".
+&emsp;&emsp;&emsp;&emsp;1.4.5.2.1.4. Comments shall have a date/time information.
+&emsp;&emsp;&emsp;&emsp;1.4.5.2.1.5. Comments shall have a rate information.
 &emsp;&emsp;&emsp;1.4.5.2.2. "Creator" of that topic shall be able to hide comments.  
 &emsp;&emsp;&emsp;1.4.5.2.3. Users shall add new comments.  
 <h3>2.Non-Functional Requirements</h3>  
