@@ -19,3 +19,9 @@
 * Requirement analysis has been done.
 * Team members are familiarized with ProjectLibre.
 * Gantt chart and the project plan has been created and documented. 
+* Distrubution of weekly tasks left.
+** Summary - Kübra Eşmeli
+** Glossary - Aydın Aksoy
+** Non-Funtional Rquirements - Denizalp Kapısız.
+** Project Plan - Muhammet Yunus Şeker - Salih Can Egin - Yiğit Alperen Bildik.
+** Communication Plan and Ram Chart - Necil Albayrak.
