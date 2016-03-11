@@ -46,7 +46,7 @@ Creator:
 &emsp;&emsp;&emsp;1.4.5.2.2. "Creator" of that topic shall be able to hide comments.    
 &emsp;&emsp;&emsp;1.4.5.2.3. Users shall add new comments.  
 &emsp;&emsp;1.4.5.3. Every Topic shall have a quiz tab.  
-&emsp;&emsp;&emsp;1.4.5.3.1 Quizzes shall consist of multiple choice questions.
+&emsp;&emsp;&emsp;1.4.5.3.1 Quizzes shall consist of multiple choice questions.  
 &emsp;&emsp;&emsp;1.4.5.3.2 Users shall be able to see their scores after clicking the evaluate button at the end.    
 <h3>2.Non-Functional Requirements</h3>  
 test4  
