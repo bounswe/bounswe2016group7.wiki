@@ -26,7 +26,12 @@ Creator:
 &emsp;&emsp;1.2.2.3. "Creator" type users shall have a badge to identify them.  
 &emsp;1.2.3. Every user shall be able to rate "Creator" type users via profile page.  
 &emsp;1.2.4. "Creator" type users shall be able to edit quizzes tab of every topic they create.  
-<h4>1.3. Search Requirements</h4>  
+&emsp;1.2.5. "Creator" type users shall be able to tag the topics they create.  
+<h4>1.3. Search Requirements</h4> 
+&emsp;1.3.1. Users and guests shall be able to search topics semantically.  
+&emsp;1.3.2. There shall be a search result page.  
+&emsp;&emsp;1.3.2.1. Search query shall be shown on top of the result page.  
+&emsp;&emsp;1.3.2.2. Result page shall show topic headers containing tags related to the query as links.  
 <h4>1.4. Topic Requirements</h4>  
 &emsp;1.4.1. Only "Creator" type users shall be able to create topics.  
 &emsp;1.4.2. Only "Creator" type users shall be able to modify existing topics.  
