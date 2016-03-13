@@ -85,7 +85,7 @@ Creator:
 &emsp;2.2.1. The software shall be designed in a modular manner so that new features could be introduced easily.  
 <h4>2.3. Modifiability</h4>  
 &emsp;2.3.1. Developers shall be able to modify the software in order to handle the problems of users and customers.  
-&emsp;2.3.2. The system have an administration that can be used to control users and topics.  
+&emsp;2.3.2. The system shall have an administration that can be used to control users and topics.   
 <h4>2.4. Security</h4>  
 &emsp;2.4.1. There should be a mechanism to protect private information and database from unwanted people.  
 &emsp;2.4.2. Accessing personal data of a user shall require authentication of the user.  
