@@ -60,7 +60,7 @@ A user story encapsulates the action of one function making it possible for soft
 
      + Only instructor can associate questions to his topic.
 
-* As an instructor, I should be able to tag my topics so that when a student searches with that tag it can see my topic more top of the list.
+* As an instructor, I should be able to tag my topics so that when an explorer searches with that tag it can see my topic more top of the list.
 
      + Only instructor should give tags to his topic.
 
@@ -78,16 +78,16 @@ A user story encapsulates the action of one function making it possible for soft
     + My rating should be seen on my user page.
     + I should be able to upload profile picture .jpeg , .png.
 
-* As a creator, I want to be both instructor and student on same profile so that I don't waste my time switching users and also I don't force my self to keep track of these two profiles.
+* As a creator, I want to be both creator and explorer on same profile so that I don't waste my time switching users and also I don't force my self to keep track of these two profiles.
     
     + User profile should be generic.
 
-* As a creator of a topic, I want a section on my profile page about my other topics that I'm giving so that my students from that topic can see and access to my other topics.
+* As a creator of a topic, I want a section on my profile page about my other topics that I'm giving so that my explorers from that topic can see and access to my other topics.
    
     + My topics should be sorted by date.
     + I can go to that topic page by clicking on it.
 
-* As a student, I want a section on my profile page about my other topics that I'm taking so that I can see what I have learned so far or switch between my topics easily.
+* As an explorer, I want a section on my profile page about my other topics that I'm interested so that I can see what I have read so far or switch between my topics easily.
    
     + My topics should be sorted by date.
     + I can go to that topic page by clicking on it.
@@ -99,12 +99,12 @@ A user story encapsulates the action of one function making it possible for soft
 
 <h3> Topic Main Page </h3>
 
-* As a creator, I want to be able to write a basic description of my topic on its main page and upload an icon to it so that students who come to my topic can see what is in this topic and what is topic about or it has quizzes or homework.
+* As a creator, I want to be able to write a basic description of my topic on its main page and upload an icon to it so that explorers who come to my topic can see what is in this topic and what is topic about or it has quizzes or homework.
 
      + I should be edit the information.
      + Icon should be uploaded as .ico , .jpeg
 
-* As an instructor, I should be able to upload different types of topic material to the main page; therefore, the students  can reach various materials. 
+* As a creator, I should be able to upload different types of material to the main page; therefore, the explorers  can reach various materials. 
 
      + It should support document files like .pdf, .ppt, .doc,
      + It should support multimedia files like .mp4, .mp3,
@@ -115,28 +115,28 @@ A user story encapsulates the action of one function making it possible for soft
      + Link should be under the topic title on the page.
      + Its punto should be adequate to see but not to disturb whole page.
 
-* As a student I want to be able to see top review about that topic on its page so that I can understand this is a great topic and people got experienced after they read it or not.
+* As a explorer I want to be able to see top review about that topic on its page so that I can understand this is a great topic and people got experienced after they read it or not.
 
      + I should see reviews and who typed them as a box list under the topic description.
 
-* As a student I want to be able to mark a topic as 'interested' so that It can be shown on my user page and I can read it later.
+* As a explorer I want to be able to mark a topic as 'interested' so that It can be shown on my user page and I can read it later.
 
      + There should be a check box near to topic title
      + Title background should turn into green when a checked 'interested'.
 
 <h3> Discussion Page </h3>
 
-* As a typical user I should be able to create new discussions or questions so that I can brain-storm it with other students or our instructor can answer it .
-    + I should be able to delete my question
+* As a typical user I should be able to add comments so that I can brain-storm it with other explorers or our instructor can answer it .
+    + I should be able to delete my comment.
 
-* As an instructor, when a student have a question , he/she should be able to ask to the discussion platform, where students can reply; so, I can save time and students can brainstorm.
+* As an instructor, when a explorer have a question , he/she should be able to ask to the discussion platform, where explorers can reply; so, I can save time and explorers can brainstorm.
 
     + When I make a comment, it should be in a different color. 
     + I should be able to delete comments which has false information.  
 
 * As a user I want to be able to add pictures, videos or documents that support my replies in discussion pages, so that I can express myself more clearly.
 
-* As a class mate, I want to be able to tag my friend in a comment when I want him to see it so that he can get notified about it and see it.
+* As a explorer mate, I want to be able to tag my friend in a comment when I want him to see it so that he can get notified about it and see it.
     
     + Name should be colored blue when it is tagged.
     + It should linked to that users main page.
@@ -155,9 +155,9 @@ A user story encapsulates the action of one function making it possible for soft
 
 <h3> Self-Tests & Quizzes </h3>
 
-* As a university student, I want to take self-tests after I study the material so that I can measure my understanding of the topic.
+* As an explorer, I want to take quizzes after I read the material so that I can measure my understanding of the topic.
   
-* As a university student, I want to see the answers of the tests after I take them so that I can see my mistakes and misunderstandings.
+* As an explorer, I want to see the answers of the tests after I take them so that I can see my mistakes and misunderstandings.
 
 <h3> Glossary </h3>
 
