@@ -58,11 +58,11 @@ A user story encapsulates the action of one function making it possible for soft
 
 * As a creator, I want to associate questions with my material so that people who ask that questions to the search engine can find my topics with the related questions.
 
-     + Only instructor can associate questions to his topic.
+     + Only creator can associate questions to his topic.
 
-* As an instructor, I should be able to tag my topics so that when an explorer searches with that tag it can see my topic more top of the list.
+* As a creator, I should be able to tag my topics so that when an explorer searches with that tag it can see my topic more top of the list.
 
-     + Only instructor should give tags to his topic.
+     + Only creator should give tags to his topic.
 
 <h3> User Main Page </h3>
 
@@ -126,10 +126,10 @@ A user story encapsulates the action of one function making it possible for soft
 
 <h3> Discussion Page </h3>
 
-* As a typical user I should be able to add comments so that I can brain-storm it with other explorers or our instructor can answer it .
+* As a typical user I should be able to add comments so that I can brain-storm it with other explorers or creator can answer it .
     + I should be able to delete my comment.
 
-* As an instructor, when a explorer have a question , he/she should be able to ask to the discussion platform, where explorers can reply; so, I can save time and explorers can brainstorm.
+* As an creator, when a explorer have a question , he/she should be able to ask to the discussion platform, where explorers can reply; so, I can save time and explorers can brainstorm.
 
     + When I make a comment, it should be in a different color. 
     + I should be able to delete comments which has false information.  
@@ -190,7 +190,7 @@ A user story encapsulates the action of one function making it possible for soft
 
 <h3> Feedback / Communications / Notifications </h3>
 
-* As a typical user I want a notification section so that whenever I tagged on a discussion or my instructor has a announcement I can immediately notified. 
+* As a typical user I want a notification section so that whenever I tagged on a discussion or creator has a comment I can immediately notified. 
 
 * As a typical user I want to contact any other user by just a click of a button/link, either via messaging or integrated e-mail system, so that I can be productive and keep up to date with my fellow users.
 
