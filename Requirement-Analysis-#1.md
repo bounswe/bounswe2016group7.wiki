@@ -26,8 +26,7 @@ Creator:
 &emsp;&emsp;1.2.2.3. "Creator" type users shall have a badge to identify them.  
 &emsp;&emsp;1.2.2.4. "Creator" type users shall have a button to create a new topic.  
 &emsp;1.2.3. Every user shall be able to rate "Creator" type users via profile page.  
-&emsp;1.2.4. "Creator" type users shall be able to edit quizzes tab of every topic they create.  
-&emsp;1.2.5. "Creator" type users shall be able to tag the topics they create.  
+
 <h4>1.3. Search Requirements</h4> 
 &emsp;1.3.1. Users and guests shall be able to search topics semantically.  
 &emsp;1.3.2. There shall be a search result page.  
@@ -63,6 +62,8 @@ Creator:
 &emsp;&emsp;1.4.5.3. Every Topic shall have a quiz tab.  
 &emsp;&emsp;&emsp;1.4.5.3.1 Quizzes shall consist of multiple choice questions.  
 &emsp;&emsp;&emsp;1.4.5.3.2 Users shall be able to see their scores after clicking the evaluate button at the end.    
+&emsp;&emsp;&emsp;1.4.5.3.3."Creator" type users shall be able to edit quizzes tab.  
+&emsp;1.4.6. "Creator" type users shall be able to tag the topics they create.  
 <h4>1.5. Landing Page Requirements</h4>
 &emsp;1.5.1 When site is opened by guest user landing page shall be displayed.  
 &emsp;1.5.2 Landing page shall contain a header with search option.  
