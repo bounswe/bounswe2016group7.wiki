@@ -16,12 +16,14 @@
 
 **Meeting Outcomes:**
 * The general concepts of "Software Requirements Specification" is overviewed.
-* Requirement analysis has been done.
+* Requirement analysis page is opened.
+* Requirements page is filled as a team on the meeting.
+* Functional Requirements are finished on Aydın Aksoy's laptop.
 * Team members are familiarized with ProjectLibre.
 * Gantt chart and the project plan has been created and documented. 
-* Distrubution of weekly tasks left.
+* Distribution of weekly tasks left.
     + Summary - Kübra Eşmeli
     + Glossary - Aydın Aksoy
-    + Non-Funtional Rquirements - Denizalp Kapısız.
+    + Non-Functional Requirements - Denizalp Kapısız.
     + Project Plan - Muhammet Yunus Şeker - Salih Can Egin - Yiğit Alperen Bildik.
     + Communication Plan and Ram Chart - Necil Albayrak.
