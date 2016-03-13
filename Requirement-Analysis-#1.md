@@ -60,7 +60,10 @@ Creator:
 &emsp;1.5.4 Landing page shall contain a list of top topics.  
 &emsp;1.5.5 Landing page shall contain a list of top creators.  
 &emsp;1.5.6 Landing page shall contain a list of categories.  
-<h4>1.6. Sharing Requirements</h4>
 &emsp;&emsp;1.5.6.1 When a category is selected it shall show the topics according to search.  
+<h4>1.6. Sharing Requirements</h4>
+&emsp;1.6.1. Users shall be able to share a topic on Facebook.
+&emsp;1.6.2. Users shall be able to share a topic on Twitter.
+&emsp;1.6.3. Users shall be able to take sharing link of the topic.
 <h3>2.Non-Functional Requirements</h3>  
 test4  
