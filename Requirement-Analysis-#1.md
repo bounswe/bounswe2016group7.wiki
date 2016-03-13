@@ -82,7 +82,7 @@ Creator:
 &emsp;2.1.2. The mobile application should support Android OS.  
 &emsp;&emsp;2.1.2.1. The application should support the most recent API level.  
 <h4>2.2. Flexibility</h4>  
-&emsp;2.2.1. The software shall be designed in a modular manner so that new features could be introduced easily.  
+&emsp;2.2.1. The software shall be designed in a modular pattern so that new features could be introduced easily.  
 <h4>2.3. Modifiability</h4>  
 &emsp;2.3.1. Developers shall be able to modify the software in order to handle the problems of users and customers.  
 &emsp;2.3.2. The system shall have an administration that can be used to control users and topics.   
