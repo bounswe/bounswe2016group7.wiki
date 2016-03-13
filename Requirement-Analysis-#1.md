@@ -21,7 +21,7 @@ Creator:
 &emsp;&emsp;1.2.1.4. Users shall see their topics they checked as "interested" as a list.   
 &emsp;&emsp;1.2.1.5. Users shall see their topics they commented on as "commented" as a list.  
 &emsp;1.2.2. "Creator" type users shall have exclusive information below on profile page.  
-&emsp;&emsp;1.2.2.1. "Creator" type users shall have their rating.  
+&emsp;&emsp;1.2.2.1. "Creator" type users shall have their rating over 5.  
 &emsp;&emsp;1.2.2.2. "Creator" type users shall have their topics they created.  
 &emsp;&emsp;1.2.2.3. "Creator" type users shall have a badge to identify them.  
 &emsp;1.2.3. Every user shall be able to rate "Creator" type users via profile page.  
@@ -35,7 +35,7 @@ Creator:
 <h4>1.4. Topic Requirements</h4>  
 &emsp;1.4.1. Only "Creator" type users shall be able to create topics.  
 &emsp;1.4.2. Only "Creator" type users shall be able to modify existing topics.  
-&emsp;1.4.3. Every user shall be able to rate the topics.  
+&emsp;1.4.3. Every user shall be able to rate the topics over 5.  
 &emsp;1.4.4. Every user shall be able to check topics as "interested" to add it to their list in their profile.  
 &emsp;1.4.5. Every topic shall have a main page consisting of 3 tabs.  
 &emsp;&emsp;1.4.5.1. Every topic shall have a materials tab.  
@@ -43,7 +43,7 @@ Creator:
 &emsp;&emsp;&emsp;1.4.5.1.2 Materials tab shall be able to be edited by "Creator".  
 &emsp;&emsp;1.4.5.2. Every Topic shall have a  discussion tab.  
 &emsp;&emsp;&emsp;1.4.5.2.1. Discussion tab shall display all comments as a list box.  
-&emsp;&emsp;&emsp;&emsp;1.4.5.2.1.1. Comments shall be rateable.  
+&emsp;&emsp;&emsp;&emsp;1.4.5.2.1.1. Comments shall be rateable over 5.  
 &emsp;&emsp;&emsp;&emsp;1.4.5.2.1.2. Comments shall contain username of "Commentor" as a link to user profile.  
 &emsp;&emsp;&emsp;&emsp;1.4.5.2.1.3. Comments shall have profile picture of "Commentor".  
 &emsp;&emsp;&emsp;&emsp;1.4.5.2.1.4. Comments shall have a date/time information.  
@@ -57,8 +57,8 @@ Creator:
 &emsp;1.5.1 When site is opened by guest user landing page shall be displayed.  
 &emsp;1.5.2 Landing page shall contain a header with search option.  
 &emsp;1.5.3 Landing page shall contain a toolbar with login - signup buttons.  
-&emsp;1.5.4 Landing page shall contain a list of top topics.  
-&emsp;1.5.5 Landing page shall contain a list of top creators.  
+&emsp;1.5.4 Landing page shall contain a list of top topics in order to their rate.  
+&emsp;1.5.5 Landing page shall contain a list of top creators order to their rate.  
 &emsp;1.5.6 Landing page shall contain a list of categories.  
 &emsp;&emsp;1.5.6.1 When a category is selected it shall show the topics according to search.  
 <h4>1.6. Sharing Requirements</h4>
