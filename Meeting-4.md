@@ -15,7 +15,8 @@
 * Discussion of "Requirements and Initial Plan" homework.
 
 **Meeting Outcomes:**
-* The general concepts of "Software Requirements Specification" is overviewed.
+* The general concepts of "Software Requirements Specification" is over viewed.
+* We read paragraphs given in Homework description and discuss what we are going to do. 
 * Requirement analysis page is opened.
 * Requirements page is filled as a team on the meeting.
 * Functional Requirements are finished on Aydın Aksoy's laptop.
