@@ -110,7 +110,7 @@ A user story encapsulates the action of one function making it possible for soft
      + It should support multimedia files like .mp4, .mp3,
      + This materials should also be accessible from the mobile application
 
-* As a typical user, I should be able to see and reach to the Instructor by clicking the Instructor link on the topic page so that I can contact him or get information about him easier.
+* As a typical user, I should be able to see and reach to the creator by clicking the creator link on the topic page so that I can contact him or get information about him easier.
 
      + Link should be under the topic title on the page.
      + Its punto should be adequate to see but not to disturb whole page.
@@ -134,7 +134,7 @@ A user story encapsulates the action of one function making it possible for soft
     + When I make a comment, it should be in a different color. 
     + I should be able to delete comments which has false information.  
 
-* As a user I want to be able to add pictures, videos or documents that support my replies in discussion pages, so that I can express myself more clearly.
+* As a user I want to be able to add links of pictures, videos or documents that support my replies in discussion pages, so that I can express myself more clearly.
 
 * As a explorer mate, I want to be able to tag my friend in a comment when I want him to see it so that he can get notified about it and see it.
     
