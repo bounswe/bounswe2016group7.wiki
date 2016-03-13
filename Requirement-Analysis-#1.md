@@ -82,6 +82,7 @@ test4
 user storylere gore eklenmemisler:  
 Glossary  
 Review yazma  
+topiclerde ve creator sayfalarinda top reviewlerin gorunmesi
 searchbar autofill
 Creator profile a cv ekleme ?
 Topiclerin basic description kismi
