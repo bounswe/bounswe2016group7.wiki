@@ -32,11 +32,15 @@ Creator:
 &emsp;1.3.1. Users and guests shall be able to search topics semantically.  
 &emsp;1.3.2. There shall be a search result page.  
 &emsp;&emsp;1.3.2.1. Search query shall be shown on top of the result page.  
-&emsp;&emsp;1.3.2.2. Result page shall show topic headers containing tags related to the query as a list.  
+&emsp;&emsp;1.3.2.2. Result page shall show topic headers as a list.  
 &emsp;&emsp;&emsp;1.3.2.2.1. Every result shall be linked to its topic page.  
-&emsp;&emsp;&emsp;1.3.2.2.2. Every result shall show the creator of it.  
+&emsp;&emsp;&emsp;1.3.2.2.2. Every result shall display the creator of it.  
 &emsp;&emsp;&emsp;1.3.2.2.3. Every result shall display the first 20 characters of the material of the topic.  
-  
+&emsp;&emsp;&emsp;1.3.2.2.4. Every result shall display containing tags related to the query.     
+&emsp;&emsp;&emsp;1.3.2.2.5. Every result shall display the creation date.  
+&emsp;&emsp;1.3.2.3. Result page shall have a filter section on the side of page.  
+&emsp;&emsp;&emsp;1.3.2.3.1. Result page shall have a date filter.        
+&emsp;&emsp;&emsp;1.3.2.3.2. Result page shall have a rating filter.      
 <h4>1.4. Topic Requirements</h4>  
 &emsp;1.4.1. "Creator" type users shall be able to create topics.  
 &emsp;1.4.2. "Creator" type users shall be able to modify existing topics.  
