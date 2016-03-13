@@ -24,6 +24,7 @@ Creator:
 &emsp;&emsp;1.2.2.1. "Creator" type users shall have their rating over 5.  
 &emsp;&emsp;1.2.2.2. "Creator" type users shall have their topics they created.  
 &emsp;&emsp;1.2.2.3. "Creator" type users shall have a badge to identify them.  
+&emps;&emps;1.2.2.4. "Creator" type users shall have a button to create a new topic.  
 &emsp;1.2.3. Every user shall be able to rate "Creator" type users via profile page.  
 &emsp;1.2.4. "Creator" type users shall be able to edit quizzes tab of every topic they create.  
 &emsp;1.2.5. "Creator" type users shall be able to tag the topics they create.  
@@ -33,8 +34,8 @@ Creator:
 &emsp;&emsp;1.3.2.1. Search query shall be shown on top of the result page.  
 &emsp;&emsp;1.3.2.2. Result page shall show topic headers containing tags related to the query as links.  
 <h4>1.4. Topic Requirements</h4>  
-&emsp;1.4.1. Only "Creator" type users shall be able to create topics.  
-&emsp;1.4.2. Only "Creator" type users shall be able to modify existing topics.  
+&emsp;1.4.1. "Creator" type users shall be able to create topics.  
+&emsp;1.4.2. "Creator" type users shall be able to modify existing topics.  
 &emsp;1.4.3. Every user shall be able to rate the topics over 5.  
 &emsp;1.4.4. Every user shall be able to check topics as "interested" to add it to their list in their profile.  
 &emsp;1.4.5. Every topic shall have a main page consisting of 3 tabs.  
