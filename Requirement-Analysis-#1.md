@@ -77,7 +77,11 @@ Creator:
 &emsp;1.6.2. Users shall be able to share a topic on Twitter.  
 &emsp;1.6.3. Users shall be able to take sharing link of the topic.  
 <h3>2.Non-Functional Requirements</h3>  
-test4  
+<h4>2.1. Portability</h4>  
+<h4>2.2. Flexibility</h4>  
+<h4>2.3. Modifiability</h4>  
+<h4>2.4. Security</h4>   
+
 
 
 
