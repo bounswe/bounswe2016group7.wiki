@@ -13,7 +13,7 @@ Creator:
 &emsp;1.1.4. Registered users shall be able to change their username and password at any time.  
 &emsp;1.1.5. The system shall provide password reset when necessary.  
 &emsp;1.1.6. The system shall ask for a account type of either "creator" or "explorer" in creation.  
-<h4>1.2. User Profile Requirements</h4>  
+<h4>1.2. User Page Requirements</h4>  
 &emsp;1.2.1. Every user shall have their own profile page where they can access and see information below.    
 &emsp;&emsp;1.2.1.1. Users shall be able to upload a profile picture (Maximum 5 Mb in size).  
 &emsp;&emsp;1.2.1.2. Users shall be able to change their profile picture later on.  
@@ -41,7 +41,7 @@ Creator:
 &emsp;&emsp;1.3.2.3. Result page shall have a filter section on the side of page.  
 &emsp;&emsp;&emsp;1.3.2.3.1. Result page shall have a date filter.        
 &emsp;&emsp;&emsp;1.3.2.3.2. Result page shall have a rating filter.      
-<h4>1.4. Topic Requirements</h4>  
+<h4>1.4. Topic Page Requirements</h4>  
 &emsp;1.4.1. "Creator" type users shall be able to create topics.  
 &emsp;1.4.2. "Creator" type users shall be able to modify existing topics.  
 &emsp;1.4.3. Every user shall be able to rate the topics over 5.  
