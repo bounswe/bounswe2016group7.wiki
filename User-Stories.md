@@ -56,7 +56,7 @@ A user story encapsulates the action of one function making it possible for soft
      + There should be Check boxes on the left of the main page.
      + Filters should be in categories (Date Filter, Rate Filter ... ) .
 
-* As a teacher, I want to associate questions with my material so that people who ask that questions to the search engine can find my topics with the related questions.
+* As a creator, I want to associate questions with my material so that people who ask that questions to the search engine can find my topics with the related questions.
 
      + Only instructor can associate questions to his topic.
 
@@ -78,7 +78,7 @@ A user story encapsulates the action of one function making it possible for soft
     + My rating should be seen on my user page.
     + I should be able to upload profile picture .jpeg , .png.
 
-* As a teacher, I want to be both instructor and student on same profile so that I don't waste my time switching users and also I don't force my self to keep track of these two profiles.
+* As a creator, I want to be both instructor and student on same profile so that I don't waste my time switching users and also I don't force my self to keep track of these two profiles.
     
     + User profile should be generic.
 
@@ -99,7 +99,7 @@ A user story encapsulates the action of one function making it possible for soft
 
 <h3> Topic Main Page </h3>
 
-* As a teacher, I want to be able to write a basic description of my topic on its main page and upload an icon to it so that students who come to my topic can see what is in this topic and what is topic about or it has quizzes or homework.
+* As a creator, I want to be able to write a basic description of my topic on its main page and upload an icon to it so that students who come to my topic can see what is in this topic and what is topic about or it has quizzes or homework.
 
      + I should be edit the information.
      + Icon should be uploaded as .ico , .jpeg
@@ -161,7 +161,7 @@ A user story encapsulates the action of one function making it possible for soft
 
 <h3> Glossary </h3>
 
-* As a teacher I want to create a glossary page spesific to my topic/material so that my students can easily look up the definitions and useful information on the concepts I mention in my topic/material.
+* As a creator I want to create a glossary page spesific to my topic/material so that my students can easily look up the definitions and useful information on the concepts I mention in my topic/material.
 
 <h3> Recommendations </h3>
 
