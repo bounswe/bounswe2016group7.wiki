@@ -78,17 +78,17 @@ Creator:
 &emsp;1.6.3. Users shall be able to take sharing link of the topic.  
 <h3>2.Non-Functional Requirements</h3>  
 <h4>2.1. Portability</h4>  
-2.1.1. The website should support the latest versions of Google Chrome, Mozilla Firefox, and Safari browsers.  
-2.1.2. The mobile application should support Android OS.  
-2.1.2.1. The application should support the most recent API level.  
+&emsp;2.1.1. The website should support the latest versions of Google Chrome, Mozilla Firefox, and Safari browsers.  
+&emsp;2.1.2. The mobile application should support Android OS.  
+&emsp;&emsp;2.1.2.1. The application should support the most recent API level.  
 <h4>2.2. Flexibility</h4>  
-2.2.1. The software shall be designed in a modular manner so that new features could be introduced easily.  
+&emsp;2.2.1. The software shall be designed in a modular manner so that new features could be introduced easily.  
 <h4>2.3. Modifiability</h4>  
-2.3.1. Developers shall be able to modify the software in order to handle the problems of users and customers.  
-2.3.2. The system have an administration that can be used to control users and topics.  
+&emsp;2.3.1. Developers shall be able to modify the software in order to handle the problems of users and customers.  
+&emsp;2.3.2. The system have an administration that can be used to control users and topics.  
 <h4>2.4. Security</h4>  
-2.4.1. There should be a mechanism to protect private information and database from unwanted people.  
-2.4.2. Accessing personal data of a user shall require authentication of the user.  
+&emsp;2.4.1. There should be a mechanism to protect private information and database from unwanted people.  
+&emsp;2.4.2. Accessing personal data of a user shall require authentication of the user.  
   
 
 
