@@ -24,7 +24,7 @@ Creator:
 &emsp;&emsp;1.2.2.1. "Creator" type users shall have their rating over 5.  
 &emsp;&emsp;1.2.2.2. "Creator" type users shall have their topics they created.  
 &emsp;&emsp;1.2.2.3. "Creator" type users shall have a badge to identify them.  
-&emps;&emps;1.2.2.4. "Creator" type users shall have a button to create a new topic.  
+&emsp;&emsp;1.2.2.4. "Creator" type users shall have a button to create a new topic.  
 &emsp;1.2.3. Every user shall be able to rate "Creator" type users via profile page.  
 &emsp;1.2.4. "Creator" type users shall be able to edit quizzes tab of every topic they create.  
 &emsp;1.2.5. "Creator" type users shall be able to tag the topics they create.  
