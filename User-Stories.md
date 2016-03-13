@@ -21,7 +21,7 @@ A user story encapsulates the action of one function making it possible for soft
      + Rate should be Integer.
      + I should not be able to rate a topic for twice.
 
-* As an attentive user, I want to rate a user page so that a person who gives lectures in a professional way or a dedicated person who contributes and comments to discussions can be seen on top of the searches and prioritized over the other lecturers.
+* As an attentive user, I want to rate a user page so that a person who creates topics in a professional way can be seen on top of the searches and prioritized over the other creators.
 
      + Rating should be over 5.
      + Rate should be Integer.
@@ -51,12 +51,12 @@ A user story encapsulates the action of one function making it possible for soft
      + Seek bar should be on every page.
 
 
-* As a typical user I want my search findings to be filterable, so that I can select the form of the material I want to see(i.e. when searching for cooking, one might want to see only video lectures etc.).
+* As a typical user I want my search findings to be filterable, so that I can select the form of the material I want to see(i.e. when searching for cooking, one might want to see only video materials etc.).
 
      + There should be Check boxes on the left of the main page.
      + Filters should be in categories (Date Filter, Rate Filter ... ) .
 
-* As a teacher, I want to associate questions with my material so that people who ask that questions to the search engine can find my lectures with the related questions.
+* As a teacher, I want to associate questions with my material so that people who ask that questions to the search engine can find my topics with the related questions.
 
      + Only instructor can associate questions to his topic.
 
@@ -82,7 +82,7 @@ A user story encapsulates the action of one function making it possible for soft
     
     + User profile should be generic.
 
-* As a lecturer of a topic, I want a section on my profile page about my other topics that I'm giving so that my students from that topic can see and access to my other topics.
+* As a creator of a topic, I want a section on my profile page about my other topics that I'm giving so that my students from that topic can see and access to my other topics.
    
     + My topics should be sorted by date.
     + I can go to that topic page by clicking on it.
@@ -161,7 +161,7 @@ A user story encapsulates the action of one function making it possible for soft
 
 <h3> Glossary </h3>
 
-* As a teacher I want to create a glossary page spesific to my lecture/material so that my students can easily look up the definitions and useful information on the concepts I mention in my lecture/material.
+* As a teacher I want to create a glossary page spesific to my topic/material so that my students can easily look up the definitions and useful information on the concepts I mention in my topic/material.
 
 <h3> Recommendations </h3>
 
@@ -182,7 +182,7 @@ A user story encapsulates the action of one function making it possible for soft
 
 <h3> Categorization </h3>
 
-* As a musician, I want all the content about music to be categorized so that I can see all the materials and lectures about music processionally.
+* As a musician, I want all the content about music to be categorized so that I can see all the materials and topics about music processionally.
 
      + It should be on the left side of the page and sorted , listed.
      + I should hide it with a button.
@@ -217,6 +217,3 @@ A user story encapsulates the action of one function making it possible for soft
 
 
 * As a university student, I want to see if the materials are available in my local language so that I don't waste time looking at the materials whose languages I don't speak.
-
-
-* As a CmpE student, I would like to be able to see previous years projects of a lecture and to be able download the best one that is written by the students so that i can study more projects related to that lecture.
