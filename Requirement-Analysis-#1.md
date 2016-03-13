@@ -21,8 +21,8 @@ Creator:
 &emsp;&emsp;1.2.1.4. Users shall see their topics they checked as "interested" as a list.   
 &emsp;&emsp;1.2.1.5. Users shall see their topics they commented on as "commented" as a list.  
 &emsp;1.2.2. "Creator" type users shall have exclusive information below on profile page.  
-&emsp;&emsp;1.2.2.1. "Creator" type users shall see their rating.  
-&emsp;&emsp;1.2.2.2. "Creator" type users shall see their topics they created.  
+&emsp;&emsp;1.2.2.1. "Creator" type users shall have their rating.  
+&emsp;&emsp;1.2.2.2. "Creator" type users shall have their topics they created.  
 &emsp;&emsp;1.2.2.3. "Creator" type users shall have a badge to identify them.  
 &emsp;1.2.3. Every user shall be able to rate "Creator" type users via profile page.  
 &emsp;1.2.4. "Creator" type users shall be able to edit quizzes tab of every topic they create.  
@@ -60,6 +60,7 @@ Creator:
 &emsp;1.5.4 Landing page shall contain a list of top topics.  
 &emsp;1.5.5 Landing page shall contain a list of top creators.  
 &emsp;1.5.6 Landing page shall contain a list of categories.  
+<h4>1.6. Sharing Requirements</h4>
 &emsp;&emsp;1.5.6.1 When a category is selected it shall show the topics according to search.  
 <h3>2.Non-Functional Requirements</h3>  
 test4  
