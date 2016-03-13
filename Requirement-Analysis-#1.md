@@ -76,3 +76,14 @@ Creator:
 &emsp;1.6.3. Users shall be able to take sharing link of the topic.  
 <h3>2.Non-Functional Requirements</h3>  
 test4  
+
+
+
+user storylere gore eklenmemisler:  
+Glossary  
+Review yazma  
+searchbar autofill
+Creator profile a cv ekleme ?
+Topiclerin basic description kismi
+Mobil App
+Notification system
