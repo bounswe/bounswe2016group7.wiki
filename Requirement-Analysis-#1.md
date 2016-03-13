@@ -20,7 +20,7 @@ Creator:
 &emsp;&emsp;1.2.1.3. Users shall see their progress on quizzes related topics.  
 &emsp;&emsp;1.2.1.4. Users shall see their topics they checked as "interested" as a list.   
 &emsp;&emsp;1.2.1.5. Users shall see their topics they commented on as "commented" as a list.  
-&emsp;1.2.2. "Creator" type users shall be able to see exclusive information below on profile page.  
+&emsp;1.2.2. "Creator" type users shall have exclusive information below on profile page.  
 &emsp;&emsp;1.2.2.1. "Creator" type users shall see their rating.  
 &emsp;&emsp;1.2.2.2. "Creator" type users shall see their topics they created.  
 &emsp;&emsp;1.2.2.3. "Creator" type users shall have a badge to identify them.  
