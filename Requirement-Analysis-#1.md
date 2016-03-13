@@ -78,7 +78,7 @@ Creator:
 &emsp;1.6.3. Users shall be able to take sharing link of the topic.  
 <h3>2.Non-Functional Requirements</h3>  
 <h4>2.1. Portability</h4>  
-&emsp;2.1.1. The website should support the latest versions of Google Chrome, Mozilla Firefox, and Safari browsers.  
+&emsp;2.1.1. The website should support the latest versions of Google Chrome, Mozilla Firefox, Internet Explorer, Opera, or Safari browsers.    
 &emsp;2.1.2. The mobile application should support Android OS.  
 &emsp;&emsp;2.1.2.1. The application should support the most recent API level.  
 <h4>2.2. Flexibility</h4>  
