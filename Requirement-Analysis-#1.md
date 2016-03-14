@@ -3,10 +3,10 @@ test
 <h2>Glossary</h2>
 <b>System</b>: The software that is being developed.  
 <b>User</b>: A person or a code segment that interacts with the system.  
-<b>Member:</b> A user that is registered to the system. 
+<b>Member:</b> A user that is registered to the system.   
 <b>Creator:</b> A member who has the priviledge to add or modify the topics.  
 <b>Explorer:</b> A member who is signed up to the system and does not have the priviledges as the creator(They can still interact with the topics by commenting, rating etc.).  
-<b>Commentor:</b> A member who comments on any discussion page of any topic.
+<b>Commentor:</b> A member who comments on any discussion page of any topic.  
 <b>Register (Sign up):</b> Providing an e-mail or a username and, a password and in return being accepted by the system as a member. Members have privilage interact with the content on the system.  
 <b>Log in (Sign in):</b> Entering the e-mail or the username and, the password previously provided in order to act as a member. 
 <b>Topic</b>: The main content on the system that is a page of short information, lecture or story.  
