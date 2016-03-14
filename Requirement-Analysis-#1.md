@@ -1,5 +1,13 @@
 <h2>Summary</h2>
-test
+
+   Our project is based on the idea of creating a learning platform that unities learners and teachers. It will enable learners to reach various materials that the teacher provided for the topic. Both teachers and learners will have their profile accordingly, so that the explorers can not open a new topic page, can only contribute to the page via their comments and questions. 
+ 
+   Individuals can reach the materials by searching related words and also be able to tag the contents which is also useful to facilitate semantic search and recommendations. Users can also make comments, rate the creator of the page, see their profiles and reach many information about them. 
+   
+   Maintaining a feedback system is also important for us. The progress of the student will be tracked to improve the  content as well as to provide feedback to the teacher.
+
+   Futhermore, there will be a web and mobile client (android) model for this project.
+ 
 <h2>Glossary</h2>
 <b>System</b>: The software that is being developed.  
 <b>User</b>: A person or a code segment that interacts with the system.  
