@@ -23,6 +23,7 @@
 * [Personas](https://github.com/bounswe/bounswe2016group7/wiki/Personas)  
 * [Features/Themes](https://github.com/bounswe/bounswe2016group7/wiki/Features)  
 * [Requirement Analysis #1](https://github.com/bounswe/bounswe2016group7/wiki/Requirement-Analysis-%231)
+* [Initial Plan](https://github.com/bounswe/bounswe2016group7/wiki/Initial-Plan)
 
 <h3>Useful Information</h3>  
 * [General Tutorials](https://github.com/bounswe/bounswe2016group7/wiki/Useful-Information-and-Tutorials)  
