@@ -70,7 +70,9 @@
 &emsp;1.4.5. Every topic shall have a main page consisting of 3 tabs.  
 &emsp;&emsp;1.4.5.1. Every topic shall have a materials tab.  
 &emsp;&emsp;&emsp;1.4.5.1.1 Materials tab shall include materials has been added by creator of topic.  
-&emsp;&emsp;&emsp;1.4.5.1.2 Materials tab shall be able to be edited by "Creator".  
+&emsp;&emsp;&emsp;1.4.5.1.2 Materials tab shall be able to be edited by "Creator".    
+&emsp;&emsp;&emsp;1.4.5.1.3 Materials tab shall have pictures maximum 20MB.    
+&emsp;&emsp;&emsp;1.4.5.1.4 Materials tab shall have Youtube videos.      
 &emsp;&emsp;1.4.5.2. Every Topic shall have a  discussion tab.  
 &emsp;&emsp;&emsp;1.4.5.2.1. Discussion tab shall display all comments as a list box.  
 &emsp;&emsp;&emsp;&emsp;1.4.5.2.1.1. Comments shall be rateable over 5.  
