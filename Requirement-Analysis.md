@@ -34,7 +34,7 @@
 &emsp;1.1.3. Registered users shall be able to sign-in using their usernames and passwords after they activate their accounts via email.  
 &emsp;1.1.4. Registered users shall be able to change their username and password at any time.  
 &emsp;1.1.5. The system shall provide password reset when necessary.  
-&emsp;1.1.6. The system shall ask for a account type of either "creator" or "explorer" in creation.  
+&emsp;1.1.6. The system shall ask for a account type of either creator or explorer in creation.  
 <h4>1.2. User Profile Requirements</h4>  
 &emsp;1.2.1. Every user shall have their own profile page where they can access and see information below.    
 &emsp;&emsp;1.2.1.1. Users shall be able to upload a profile picture (Maximum 5 Mb in size).  
@@ -42,14 +42,14 @@
 &emsp;&emsp;1.2.1.3. Users shall see their progress on quizzes related topics.  
 &emsp;&emsp;1.2.1.4. Users shall see their topics they checked as "interested" as a list.   
 &emsp;&emsp;1.2.1.5. Users shall see their topics they commented on as "commented" as a list.  
-&emsp;1.2.2. "Creator" type users shall have exclusive information below on profile page.  
-&emsp;&emsp;1.2.2.1. "Creator" type users shall have their rating over 5.  
-&emsp;&emsp;1.2.2.2. "Creator" type users shall have their topics they created.  
-&emsp;&emsp;1.2.2.3. "Creator" type users shall have a badge to identify them.  
-&emsp;&emsp;1.2.2.4. "Creator" type users shall have a button to create a new topic.  
-&emsp;1.2.3. Every user shall be able to rate "Creator" type users via profile page.  
-&emsp;1.2.4. Every user shall be able to write review about a "Creator".  
-&emsp;1.2.5. Top reviews shall be on the "Creator"'s user page.  
+&emsp;1.2.2. Creator type users shall have exclusive information below on profile page.  
+&emsp;&emsp;1.2.2.1. Creator type users shall have their rating over 5.  
+&emsp;&emsp;1.2.2.2. Creator type users shall have their topics they created.  
+&emsp;&emsp;1.2.2.3. Creator type users shall have a badge to identify them.  
+&emsp;&emsp;1.2.2.4. Creator type users shall have a button to create a new topic.  
+&emsp;1.2.3. Every user shall be able to rate Creator type users via profile page.  
+&emsp;1.2.4. Every user shall be able to write review about a Creator.  
+&emsp;1.2.5. Top reviews shall be on the Creator's user page.  
 
 <h4>1.3. Search Requirements</h4> 
 &emsp;1.3.1. Users and guests shall be able to search topics semantically.  
@@ -65,34 +65,34 @@
 &emsp;&emsp;&emsp;1.3.2.3.1. Result page shall have a date filter.        
 &emsp;&emsp;&emsp;1.3.2.3.2. Result page shall have a rating filter.      
 <h4>1.4. Topic Requirements</h4>  
-&emsp;1.4.1. "Creator" type users shall be able to create topics.  
-&emsp;1.4.2. "Creator" type users shall be able to delete existing topics.  
+&emsp;1.4.1. Creator type users shall be able to create topics.  
+&emsp;1.4.2. Creator type users shall be able to delete existing topics.  
 &emsp;1.4.3. Every user shall be able to rate the topics over 5.  
 &emsp;1.4.4. Every user shall be able to check topics as "interested" to add it to their list in their profile.  
 &emsp;1.4.5. Every topic shall have a main page consisting of 3 tabs.  
 &emsp;&emsp;1.4.5.1. Every topic shall have a materials tab.  
 &emsp;&emsp;&emsp;1.4.5.1.1 Materials tab shall include materials has been added by creator of topic.  
-&emsp;&emsp;&emsp;1.4.5.1.2 Materials tab shall be able to be edited by "Creator".    
+&emsp;&emsp;&emsp;1.4.5.1.2 Materials tab shall be able to be edited by Creator.    
 &emsp;&emsp;&emsp;1.4.5.1.3 Materials tab shall have pictures maximum 20MB.    
 &emsp;&emsp;&emsp;1.4.5.1.4 Materials tab shall have Youtube videos.      
 &emsp;&emsp;1.4.5.2. Every Topic shall have a  discussion tab.  
 &emsp;&emsp;&emsp;1.4.5.2.1. Discussion tab shall display all comments as a list box.  
 &emsp;&emsp;&emsp;&emsp;1.4.5.2.1.1. Comments shall be rateable over 5.  
-&emsp;&emsp;&emsp;&emsp;1.4.5.2.1.2. Comments shall contain username of "Commentor" as a link to user profile.  
-&emsp;&emsp;&emsp;&emsp;1.4.5.2.1.3. Comments shall have profile picture of "Commentor".  
+&emsp;&emsp;&emsp;&emsp;1.4.5.2.1.2. Comments shall contain username of Commentor as a link to user profile.  
+&emsp;&emsp;&emsp;&emsp;1.4.5.2.1.3. Comments shall have profile picture of Commentor.  
 &emsp;&emsp;&emsp;&emsp;1.4.5.2.1.4. Comments shall have a date/time information.  
 &emsp;&emsp;&emsp;&emsp;1.4.5.2.1.5. Comments shall have a rate information.  
-&emsp;&emsp;&emsp;1.4.5.2.2. "Creator" of that topic shall be able to hide comments.    
+&emsp;&emsp;&emsp;1.4.5.2.2. Creator of that topic shall be able to hide comments.    
 &emsp;&emsp;&emsp;1.4.5.2.3. Users shall add new comments.      
 &emsp;&emsp;&emsp;1.4.5.2.4. Users shall hide their comments.  
 &emsp;&emsp;1.4.5.3. Every Topic shall have a quiz tab.  
 &emsp;&emsp;&emsp;1.4.5.3.1 Quizzes shall consist of multiple choice questions.  
 &emsp;&emsp;&emsp;1.4.5.3.2 Users shall be able to see their scores after clicking the evaluate button at the end.    
-&emsp;&emsp;&emsp;1.4.5.3.3."Creator" type users shall be able to edit quizzes tab.  
-&emsp;1.4.6. "Creator" type users shall be able to tag the topics they create.  
+&emsp;&emsp;&emsp;1.4.5.3.3.Creator type users shall be able to edit quizzes tab.  
+&emsp;1.4.6. Creator type users shall be able to tag the topics they create.  
 &emsp;1.4.7. Every topic shall have a description.  
 &emsp;1.4.8. Every topic shall have a glossary.  
-&emsp;1.4.9. "Creator" shall be able to edit glossary.  
+&emsp;1.4.9. Creator shall be able to edit glossary.  
 
 <h4>1.5. Landing Page Requirements</h4>
 &emsp;1.5.1 When site is opened by guest user landing page shall be displayed.  
