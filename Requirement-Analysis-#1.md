@@ -84,6 +84,9 @@
 &emsp;&emsp;&emsp;1.4.5.3.2 Users shall be able to see their scores after clicking the evaluate button at the end.    
 &emsp;&emsp;&emsp;1.4.5.3.3."Creator" type users shall be able to edit quizzes tab.  
 &emsp;1.4.6. "Creator" type users shall be able to tag the topics they create.  
+&emsp;1.4.7. Every topic shall have a description.  
+&emsp;1.4.8. Every topic shall have a glossary.  
+&emsp;1.4.9. "Creator" shall be able to edit glossary.  
 <h4>1.5. Landing Page Requirements</h4>
 &emsp;1.5.1 When site is opened by guest user landing page shall be displayed.  
 &emsp;1.5.2 Landing page shall contain a header with search option.  
@@ -96,6 +99,8 @@
 &emsp;1.6.1. Users shall be able to share a topic on Facebook.  
 &emsp;1.6.2. Users shall be able to share a topic on Twitter.  
 &emsp;1.6.3. Users shall be able to take sharing link of the topic.  
+<h4>1.7. Mobile App Requirements</h4>
+&emsp;1.7.1. Mobile App shall have all functions that website has.  
 <h3>2.Non-Functional Requirements</h3>  
 <h4>2.1. Portability</h4>  
 &emsp;2.1.1. The website should support the latest versions of Google Chrome, Mozilla Firefox, Internet Explorer, Opera, or Safari browsers.    
@@ -115,11 +120,8 @@
 
 
 user storylere gore eklenmemisler:  
-Glossary  
 Review yazma  
 topiclerde ve creator sayfalarinda top reviewlerin gorunmesi  
 searchbar autofill  
-Creator profile a cv ekleme ?
-Topiclerin basic description kismi
 Mobil App
 Notification system
