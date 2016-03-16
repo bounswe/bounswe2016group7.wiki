@@ -24,6 +24,7 @@
 * [Features/Themes](https://github.com/bounswe/bounswe2016group7/wiki/Features)  
 * [Requirement Analysis](https://github.com/bounswe/bounswe2016group7/wiki/Requirement-Analysis)
 * [Initial Plan](https://github.com/bounswe/bounswe2016group7/wiki/Initial-Plan)
+* [Communication Plan](https://github.com/bounswe/bounswe2016group7/wiki/Communication-Plan)
 
 <h3>Useful Information</h3>  
 * [General Tutorials](https://github.com/bounswe/bounswe2016group7/wiki/Useful-Information-and-Tutorials)  
