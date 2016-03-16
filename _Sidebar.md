@@ -19,6 +19,7 @@
   * [Requirement Analysis](https://github.com/bounswe/bounswe2016group7/wiki/Requirement-Analysis)
   * [Initial Plan](https://github.com/bounswe/bounswe2016group7/wiki/Initial-Plan)
   * [Communication Plan](https://github.com/bounswe/bounswe2016group7/wiki/Communication-Plan)
+  * [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2016group7/wiki/Responsibility-Assignment-Matrix)
 
 ***
 
