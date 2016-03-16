@@ -16,7 +16,7 @@
 <b>Explorer:</b> A member who is signed up to the system and does not have the priviledges as the creator(They can still interact with the topics by commenting, rating etc.).  
 <b>Commentor:</b> A member who comments on any discussion page of any topic.  
 <b>Register (Sign up):</b> Providing an e-mail or a username and, a password and in return being accepted by the system as a member. Members have privilage interact with the content on the system.  
-<b>Log in (Sign in):</b> Entering the e-mail or the username and, the password previously provided in order to act as a member. 
+<b>Log in (Sign in):</b> Entering the e-mail or the username and, the password previously provided in order to act as a member.  
 <b>Topic</b>: The main content on the system that is a page of short information, lecture or story.  
 <b>Landing Page</b>: The main page that is displayed to a guest user(a user that is not signed up or logged in).  
 <b>Rating</b>:  A simple positive/negative integer value assigned to any topic, comment or member that shows the consensus of other users about it.  
