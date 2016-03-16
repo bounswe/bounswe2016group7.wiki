@@ -46,6 +46,8 @@
 &emsp;&emsp;1.2.2.3. "Creator" type users shall have a badge to identify them.  
 &emsp;&emsp;1.2.2.4. "Creator" type users shall have a button to create a new topic.  
 &emsp;1.2.3. Every user shall be able to rate "Creator" type users via profile page.  
+&emsp;1.2.4. Every user shall be able to write review about a "Creator".  
+&emsp;1.2.5. Top reviews shall be on the "Creator"'s user page.  
 
 <h4>1.3. Search Requirements</h4> 
 &emsp;1.3.1. Users and guests shall be able to search topics semantically.  
@@ -87,6 +89,7 @@
 &emsp;1.4.7. Every topic shall have a description.  
 &emsp;1.4.8. Every topic shall have a glossary.  
 &emsp;1.4.9. "Creator" shall be able to edit glossary.  
+
 <h4>1.5. Landing Page Requirements</h4>
 &emsp;1.5.1 When site is opened by guest user landing page shall be displayed.  
 &emsp;1.5.2 Landing page shall contain a header with search option.  
@@ -119,9 +122,3 @@
 
 
 
-user storylere gore eklenmemisler:  
-Review yazma  
-topiclerde ve creator sayfalarinda top reviewlerin gorunmesi  
-searchbar autofill  
-Mobil App
-Notification system
