@@ -38,7 +38,7 @@
 ***
 
 * <b>Customer Meetings</b>
-  * [Meeting 1 - 25/03/2016](https://github.com/bounswe/bounswe2016group7/wiki/Customer-Meeting-1)
+  * [Meeting 1 - 25.03.2016](https://github.com/bounswe/bounswe2016group7/wiki/Customer-Meeting-1)
 
 ***
 
