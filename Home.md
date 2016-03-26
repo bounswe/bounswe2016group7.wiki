@@ -15,6 +15,10 @@
 * [Meeting 3.1 - 05.03.2016](https://github.com/bounswe/bounswe2016group7/wiki/Meeting-3.1)
 * [Meeting 3.2 - 07.03.2016](https://github.com/bounswe/bounswe2016group7/wiki/Meeting-3.2)
 * [Meeting 4 - 11.03.2016](https://github.com/bounswe/bounswe2016group7/wiki/Meeting-4) 
+* [Meeting 5 - 26.03.2016](https://github.com/bounswe/bounswe2016group7/wiki/Meeting-5)
+
+<b>Customer Meetings</b>
+* [Meeting 1 - 25/03/2016](https://github.com/bounswe/bounswe2016group7/wiki/Customer-Meeting-1)
 
 <h3>About Project</h3>
 * [Project Description](https://github.com/bounswe/bounswe2016group7/wiki/Project-Description)  
