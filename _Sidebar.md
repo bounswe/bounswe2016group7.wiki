@@ -33,7 +33,7 @@
   * [Meeting 3.1 - 05.03.2016](https://github.com/bounswe/bounswe2016group7/wiki/Meeting-3.1)
   * [Meeting 3.2 - 07.03.2016](https://github.com/bounswe/bounswe2016group7/wiki/Meeting-3.2) 
   * [Meeting 4 - 11.03.2016](https://github.com/bounswe/bounswe2016group7/wiki/Meeting-4) 
-  * [Meeting 4 - 11.03.2016](https://github.com/bounswe/bounswe2016group7/wiki/Meeting-5) 
+  * [Meeting 5 - 26.03.2016](https://github.com/bounswe/bounswe2016group7/wiki/Meeting-5) 
 
 ***
 
