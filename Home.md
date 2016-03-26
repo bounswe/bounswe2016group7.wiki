@@ -26,6 +26,10 @@
 * [Initial Plan](https://github.com/bounswe/bounswe2016group7/wiki/Initial-Plan)
 * [Communication Plan](https://github.com/bounswe/bounswe2016group7/wiki/Communication-Plan)
 * [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2016group7/wiki/Responsibility-Assignment-Matrix)
+* [Use Case Diagrams](https://github.com/bounswe/bounswe2016group7/wiki/Use-Case-Diagrams)
+* [Class Diagrams](https://github.com/bounswe/bounswe2016group7/wiki/Class-Diagrams)
+* [Activity Diagrams](https://github.com/bounswe/bounswe2016group7/wiki/Activity-Diagrams)
+* [Sequence Diagrams](https://github.com/bounswe/bounswe2016group7/wiki/Sequence-Diagrams)
 
 <h3>Useful Information</h3>  
 * [General Tutorials](https://github.com/bounswe/bounswe2016group7/wiki/Useful-Information-and-Tutorials)  
