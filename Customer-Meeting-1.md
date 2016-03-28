@@ -25,5 +25,5 @@
 * The project needs a milestone. **First milestone is to create mockups to show the overall design to the customer.**
 
 Requirement Changes:  
-*[Old](https://www.dropbox.com/s/uzhjznr9w22vk0b/Old%20Requirements.txt?dl=0)
-*[Updated](https://www.dropbox.com/s/y2m9tdphsnoqlza/Updated%20Requiremments.txt?dl=0)
+* [Old](https://www.dropbox.com/s/uzhjznr9w22vk0b/Old%20Requirements.txt?dl=0)  
+* [Updated](https://www.dropbox.com/s/y2m9tdphsnoqlza/Updated%20Requiremments.txt?dl=0)
