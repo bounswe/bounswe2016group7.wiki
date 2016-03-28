@@ -18,7 +18,7 @@
 <b>Register (Sign up):</b> Providing an e-mail or a username and, a password and in return being accepted by the system as a member. Members have privilage interact with the content on the system.  
 <b>Log in (Sign in):</b> Entering the e-mail or the username and, the password previously provided in order to act as a member.  
 <b>Topic</b>: The main content on the system that is a page of short information, lecture or story.  
-<b>Content</b>: A piece of information that is in the system including text, pictures, videos, etc.
+<b>Content</b>: A piece of information that is in the system including text, pictures, videos, etc.  
 <b>Landing Page</b>: The main page that is displayed to a guest user(a user that is not signed up or logged in).  
 <b>Rating</b>:  A simple positive/negative integer value assigned to any topic, comment or member that shows the consensus of other users about it.  
 <b>Discussion Page/Tab</b>: A page/tab associated with every topic page in the system that the members can comment upon the topic, discuss related material and add further content as they please.  
