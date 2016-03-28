@@ -18,7 +18,7 @@
 <b>Register (Sign up):</b> Providing an e-mail or a username and, a password and in return being accepted by the system as a member. Members have privilage interact with the content on the system.  
 <b>Log in (Sign in):</b> Entering the e-mail or the username and, the password previously provided in order to act as a member.  
 <b>Topic</b>: The main content on the system that is a page of short information, lecture or story.  
-<b>Content</b>:  
+<b>Content</b>: A piece of information that is in the system including text, pictures, videos, etc.
 <b>Landing Page</b>: The main page that is displayed to a guest user(a user that is not signed up or logged in).  
 <b>Rating</b>:  A simple positive/negative integer value assigned to any topic, comment or member that shows the consensus of other users about it.  
 <b>Discussion Page/Tab</b>: A page/tab associated with every topic page in the system that the members can comment upon the topic, discuss related material and add further content as they please.  
@@ -60,21 +60,21 @@
 &emsp;&emsp;&emsp;1.3.2.2.4. Every result shall display containing tags related to the query.     
 &emsp;&emsp;&emsp;1.3.2.2.5. Every result shall display the creation date.  
 &emsp;&emsp;1.3.2.3. Result page shall have a filter section on the side of page.  
-&emsp;&emsp;&emsp;1.3.2.3.1. Result page shall have a date filter.        
-&emsp;&emsp;&emsp;1.3.2.3.2. Result page shall have a rating filter.
+&emsp;&emsp;&emsp;1.3.2.3.1. Result page shall have a date filter.   
+&emsp;&emsp;&emsp;1.3.2.3.2. Result page shall have a rating filter.  
 &emsp;1.3.3. Users shall be able to search by "Creator" or topic name.       
 <h4>1.4. Topic Requirements</h4>  
 &emsp;1.4.1. Creator type users shall be able to create topics.  
 &emsp;1.4.2. Creator type users shall be able to delete their own existing topics.  
 &emsp;1.4.3. Users shall be able to rate the topics over 5.  
-&emsp;1.4.4. Users shall be able to check topics as "interested" to add it to their list in their main page.  
+&emsp;1.4.4. Users shall be able to check topics as "interested" to add it to their list in their main page.   
 &emsp;1.4.5. Every topic shall have a main page consisting of 3 tabs.  
 &emsp;&emsp;1.4.5.1. Every topic shall have a materials tab.  
 &emsp;&emsp;&emsp;1.4.5.1.1 Materials tab shall include materials has been added by creator of topic.  
-&emsp;&emsp;&emsp;1.4.5.1.2 Materials tab shall be able to be edited by Creator.    
-&emsp;&emsp;&emsp;1.4.5.1.3 Materials tab shall have pictures maximum 20MB.    
-&emsp;&emsp;&emsp;1.4.5.1.4 Materials tab shall have Youtube videos. 
-&emsp;&emsp;&emsp;1.4.5.1.4 Content in materials tab must not exceed 2 pages(Or 6000 characters as text).     
+&emsp;&emsp;&emsp;1.4.5.1.2 Materials tab shall be able to be edited by Creator.  
+&emsp;&emsp;&emsp;1.4.5.1.3 Materials tab shall have pictures maximum 20MB.  
+&emsp;&emsp;&emsp;1.4.5.1.4 Materials tab shall have Youtube videos.  
+&emsp;&emsp;&emsp;1.4.5.1.4 Content in materials tab must not exceed 2 pages(Or 6000 characters as text).      
 &emsp;&emsp;1.4.5.2. Every Topic shall have a  discussion tab.  
 &emsp;&emsp;&emsp;1.4.5.2.1. Discussion tab shall display all comments as a list box.  
 &emsp;&emsp;&emsp;&emsp;1.4.5.2.1.1. Comments shall be rateable over 5.  
@@ -82,12 +82,12 @@
 &emsp;&emsp;&emsp;&emsp;1.4.5.2.1.3. Comments shall have profile picture of Commentor.  
 &emsp;&emsp;&emsp;&emsp;1.4.5.2.1.4. Comments shall have a date/time information.  
 &emsp;&emsp;&emsp;&emsp;1.4.5.2.1.5. Comments shall have a rate information.  
-&emsp;&emsp;&emsp;1.4.5.2.2. Creator of that topic shall be able to hide comments.    
-&emsp;&emsp;&emsp;1.4.5.2.3. Users shall be able to add new comments.      
+&emsp;&emsp;&emsp;1.4.5.2.2. Creator of that topic shall be able to hide comments.  
+&emsp;&emsp;&emsp;1.4.5.2.3. Users shall be able to add new comments.  
 &emsp;&emsp;&emsp;1.4.5.2.4. Users shall be able to hide their comments.  
 &emsp;&emsp;1.4.5.3. Every Topic shall have a quiz tab.  
 &emsp;&emsp;&emsp;1.4.5.3.1 Quizzes shall consist of multiple choice questions.  
-&emsp;&emsp;&emsp;1.4.5.3.2 Users shall be able to see their scores after clicking the evaluate button at the end.    
+&emsp;&emsp;&emsp;1.4.5.3.2 Users shall be able to see their scores after clicking the evaluate button at the end.  
 &emsp;&emsp;&emsp;1.4.5.3.3.Creator type users shall be able to edit quizzes tab.  
 &emsp;1.4.6. Creator type users shall be able to tag the topics they create.  
 &emsp;1.4.7. Every topic shall have a description.  
@@ -101,17 +101,17 @@
 &emsp;1.5.5 Main page shall contain a list of top creators sorted by average rating.  
 &emsp;1.5.6 Main page shall contain a list of categories.  
 &emsp;1.5.7 Main page shall contain a link to the profile page of logged in user.  
-&emsp;1.5.8 Main page shall contain a list of recommended topics to the user.   
+&emsp;1.5.8 Main page shall contain a list of recommended topics to the user.  
 &emsp;1.5.9 Main page shall contain topics that the user commented on as a list. 
 <h4>1.6. Sharing Requirements</h4>
 &emsp;1.6.1. Users shall be able to share a topic on Facebook.  
 &emsp;1.6.2. Users shall be able to share a topic on Twitter.  
 &emsp;1.6.3. Users shall be able to take sharing link of the topic.  
 <h4>1.7. Mobile App Requirements</h4>
-&emsp;1.7.1. Mobile App shall have all functions that website has.  
+&emsp;1.7.1. Mobile App shall have all functions that website has.    
 <h4>1.8. Recommendation Requirements</h4>
-&emsp;1.8.1. Recommendation shall be based on tags on topics.
-&emsp;1.8.2. The system shall recommend new topics based on what tags the topic user interacted with.
+&emsp;1.8.1. Recommendation shall be based on tags on topics.  
+&emsp;1.8.2. The system shall recommend new topics based on what tags the topic user interacted with.  
 <h3>2.Non-Functional Requirements</h3>  
 <h4>2.1. Portability</h4>  
 &emsp;2.1.1. The website should support the all versions of Google Chrome, Mozilla Firefox, Internet Explorer, Opera, or Safari browsers.    
