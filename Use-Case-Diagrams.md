@@ -36,3 +36,31 @@
      + If username and password checks true, user logs in to system.
      + User is directed to home page.
      + If username and password doesn't check, system tells user that this information is not valid.
+
+###Use Case 3: Guest Basic Search
+
+* Actors: Guest
+* Purpose: Searching a query
+* Preconditions: None
+* Action Items:
+     + Guest opens the website.
+     + Guest types the query on search bar.
+     + Guest clicks Search button.
+     + System returns with a result page.
+* Post-conditions:
+     + If there is a result, it is shown in result page in a list.
+     + When guest wants to click to a result. Sign-up page appears and system tells guest that only registered users can open a result.
+
+###Use Case 4: Registered User Basic Search
+
+* Actors: Registered User
+* Purpose: Searching a query
+* Preconditions: 
+     + User must logged in to system.
+* Action Items:
+     + User types the query on search bar.
+     + User clicks Search button.
+     + System returns with a result page.
+* Post-conditions:
+     + If there is a result, it is shown in result page in a list.
+     + When user clicks to a result he/she is directed to the page he/she wants.
