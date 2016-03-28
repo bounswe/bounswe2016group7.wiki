@@ -1,1 +1,1 @@
-<div style="width: 640px; height: 480px; margin: 10px; position: relative;"><iframe allowfullscreen frameborder="0" style="width:640px; height:480px" src="https://www.lucidchart.com/documents/embeddedchart/c178f535-0402-4774-8cb8-e14afa4992cb" id="otJ7HmNz7gN6"></iframe></div>
+![Use Case Diagram](https://www.lucidchart.com/publicSegments/view/ca0483af-701c-47ea-be83-09929d3c868a/image.png)
