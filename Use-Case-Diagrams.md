@@ -1,5 +1,11 @@
 ![Use Case Diagram](https://www.lucidchart.com/publicSegments/view/ca0483af-701c-47ea-be83-09929d3c868a/image.png)
 
+***
+
+[Diagram Project Link](https://www.lucidchart.com/invitations/accept/a536e2f1-8660-4474-8533-3c12c84ecd3a)
+
+![](https://www.lucidchart.com/publicSegments/view/baba6f8f-8fc2-4088-8cfb-d7c9ce791697/image.png)
+
 ##Use Cases
 
 ###Use Case 1: Registration
