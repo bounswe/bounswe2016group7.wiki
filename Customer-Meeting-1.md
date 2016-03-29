@@ -22,7 +22,7 @@
 * New requirements added. **Complete change of requirements are shown below.**
 * Communication plan needs to be expanded to cover more cases.
 * Initial plan must be detailed further.
-* The project needs a milestone. **First milestone is to create mockups to show the overall design to the customer.**
+* The project needs a milestone. **First milestone is to draw diagrams to show the overall design to the customer.**
 
 Requirement Changes:  
 * [Old](https://www.dropbox.com/s/uzhjznr9w22vk0b/Old%20Requirements.txt?dl=0)  
