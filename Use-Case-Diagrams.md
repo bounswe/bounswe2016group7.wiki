@@ -83,3 +83,24 @@
 * Post-conditions:
      + Topic is created and added to the list of creator.
      + If creation is ended up in success, creator is directed to the topic page.
+
+###Use Case 6: Editing a Topic
+
+* Actors: Creator
+* Purpose: Editing a Topic
+* Preconditions: 
+     + Creator must be logged in.
+     + Creator must have created his/her own topic.
+* Action Items:
+     + Creator clicks his profile button.
+     + Profile page is shown.
+     + Creator clicks a topic from his/her topic list.
+     + Topic page is shown.
+     + Creator clicks edit button.
+     + Edit page is shown.
+     + Creator edits material,discussion,tag and quiz as he/she wants.
+     + Creator clicks edit completion button.
+     + System takes information and processes it.
+* Post-conditions:
+     + Topic is edited and changed as creator wants.
+     + If edition is ended up in success, creator is directed to the topic page.
