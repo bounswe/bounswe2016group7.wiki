@@ -127,3 +127,74 @@
      + Topic is deleted and removed from creators topic list.
      + Topic is no more shown in every other list that it used to be.
      + If deletion is ended up in success, creator is directed to the profile page.
+
+###Use Case 8: Adding a Comment on a Discussion
+
+* Actors: Registered User
+* Purpose: Adding a Comment on a Discussion
+* Preconditions: 
+     + User must be logged in.
+     + User must be on the discussion page.
+* Action Items:
+     + User clicks discussion tab.
+     + Discussion tab is shown.
+     + User fills the blank area on the bottom of the comment list.
+     + User pushes to comment button.
+     + System takes the input and processes it.
+* Post-conditions:
+     + Comment is added to end of the list.
+     + Topic is added to user's commented on list.
+     + If addition is ended up in success discussion tab is shown again.
+
+###Use Case 9: Deleting a Comment on a Discussion
+
+* Actors: Registered User
+* Purpose: Deleting a Comment on a Discussion
+* Preconditions: 
+     + User must be logged in.
+     + User must be on the discussion page.
+     + User must have added a comment.
+* Action Items:
+     + User clicks discussion tab.
+     + Discussion tab is shown.
+     + User pushes to delete button near to his/her comment.
+     + System asks that he/she is sure about deleting the comment.
+     + User clicks confirm button.
+     + System takes the order and processes it.
+* Post-conditions:
+     + Comment is deleted from list.
+     + Topic is removed user's commented on list if that was the last comment he/she added on discussion.
+     + If deletion is ended up in success discussion tab is shown again.
+
+###Use Case 10: Rating a Comment on a Discussion
+
+* Actors: Registered User
+* Purpose: Rating a Comment on a Discussion
+* Preconditions: 
+     + User must be logged in.
+     + User must be on the discussion page.
+     + There must be some comments on the page.
+* Action Items:
+     + User clicks discussion tab.
+     + Discussion tab is shown.
+     + User pushes the rate over 5 on a comment.
+     + System takes the rate and processes it.
+* Post-conditions:
+     + Comment is rated.
+     + If user's rate changes the total rate of the comment, rate is changed.
+
+###Use Case 11: Rating a Creator
+
+* Actors: Registered User
+* Purpose: Rating a Creator
+* Preconditions: 
+     + User must be logged in.
+     + User must be on a creator profile page.
+* Action Items:
+     + User clicks to a creator's profile page.
+     + Profile page is shown.
+     + User rates over five and pushes to rate button near to the creator name.
+     + System takes the rate and processes it.
+* Post-conditions:
+     + Creator is rated.
+     + If user's rate changes the total rate of the creator, rate is changed.
