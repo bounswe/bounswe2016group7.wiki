@@ -104,3 +104,24 @@
 * Post-conditions:
      + Topic is edited and changed as creator wants.
      + If edition is ended up in success, creator is directed to the topic page.
+
+###Use Case 7: Deleting a Topic
+
+* Actors: Creator
+* Purpose: Deleting a Topic
+* Preconditions: 
+     + Creator must be logged in.
+     + Creator must have created his/her own topic.
+* Action Items:
+     + Creator clicks his profile button.
+     + Profile page is shown.
+     + Creator clicks a topic from his/her topic list.
+     + Topic page is shown.
+     + Creator clicks delete button.
+     + System asks creator that he/she is sure to delete this topic.
+     + Creator clicks confirm button.
+     + System takes the order and processes it.
+* Post-conditions:
+     + Topic is deleted and removed from creators topic list.
+     + Topic is no more shown in every other list that it used to be.
+     + If deletion is ended up in success, creator is directed to the profile page.
