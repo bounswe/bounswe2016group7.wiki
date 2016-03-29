@@ -47,7 +47,7 @@
 &emsp;&emsp;1.2.2.4. Creator type users shall see a button to create a new topic.  
 &emsp;1.2.3. Every user shall be able to rate "Creator" type users via profile page.  
 &emsp;1.2.4. Every user shall be able to write review about a "Creator".  
-&emsp;1.2.5. Top reviews sorted by average rating, shall be on the Creator's user page. 
+&emsp;1.2.5. Top reviews sorted by average rating, shall be on the Creator's user page.  
 &emsp;1.2.6. The system shall have a badge system to distinguish active "Creators" with more than 5 topics.   
 <h4>1.3. Search Requirements</h4> 
 &emsp;1.3.1. Users and guests shall be able to search topics semantically.  
