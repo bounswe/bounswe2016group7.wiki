@@ -64,3 +64,22 @@
 * Post-conditions:
      + If there is a result, it is shown in result page in a list.
      + When user clicks to a result he/she is directed to the page he/she wants.
+
+###Use Case 5: Creating a Topic
+
+* Actors: Creator
+* Purpose: Creating a Topic
+* Preconditions: 
+     + Creator must be logged in.
+* Action Items:
+     + Creator clicks his profile button.
+     + Profile page is shown.
+     + Creator clicks Create a New Topic button.
+     + Creation page is shown.
+     + Creator types a title.
+     + Creator adds material,discussion,tag and quiz as he/she wants.
+     + Creator clicks create completion button.
+     + System takes information and processes it.
+* Post-conditions:
+     + Topic is created and added to the list of creator.
+     + If creation is ended up in success, creator is directed to the topic page.
