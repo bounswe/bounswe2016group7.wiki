@@ -42,7 +42,7 @@
 
 ***
 
-* <b>Useful Information and Homeworks</b>  
+* <b>Useful Information</b>  
   * [General Tutorials](https://github.com/bounswe/bounswe2016group7/wiki/Useful-Information-and-Tutorials)  
   * [About Versioning System](https://github.com/bounswe/bounswe2016group7/wiki/About-Versioning-System)
   * [About Issue System](https://github.com/bounswe/bounswe2016group7/wiki/About-Issue-System)
