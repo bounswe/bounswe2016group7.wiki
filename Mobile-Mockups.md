@@ -16,4 +16,4 @@ Explorer Profile
 
 ### Create a Topic
 
-![](http://i.imgur.com/5J6fsl2.png)
+<img src="http://i.imgur.com/5J6fsl2.png" height="621" width="500">
