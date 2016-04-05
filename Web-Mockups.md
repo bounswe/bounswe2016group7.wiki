@@ -15,3 +15,13 @@ Explorer Profile
 ### Create a Topic
 
 ![](http://i.imgur.com/0zh8ofo.png)
+
+### Material Tab
+![](http://i.imgur.com/L6xjraH.png)
+
+### Discussion Tab
+![](http://i.imgur.com/XidOeXY.png)
+
+
+
+
