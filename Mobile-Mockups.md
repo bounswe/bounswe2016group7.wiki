@@ -33,3 +33,7 @@ Explorer Profile
 ### Topic Page and Material Tab
 
 ![](http://i.imgur.com/T9q3ZHY.png)
+
+### Discussion and Quiz Tab
+
+![](http://i.imgur.com/RUvc41f.png)
