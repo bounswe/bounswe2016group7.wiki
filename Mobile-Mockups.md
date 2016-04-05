@@ -16,4 +16,4 @@ Explorer Profile
 
 ### Create a Topic
 
-![](https://raw.githubusercontent.com/bounswe/bounswe2016group7/master/Mockups/createTopicMobile_ver2.png)
+![](http://imgur.com/5J6fsl2)
