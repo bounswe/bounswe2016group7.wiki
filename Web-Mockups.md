@@ -10,4 +10,4 @@ Creator Profile
 ![](http://imgur.com/RA9Y8bo)
 ![](http://imgur.com/xpUDioU)
 Explorer Profile
-![](http://imgur.com/BJhOj7P)
+![](http://i.imgur.com/BJhOj7P.png)
