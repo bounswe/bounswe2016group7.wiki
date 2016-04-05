@@ -19,3 +19,7 @@ Explorer Profile
 <img src="http://i.imgur.com/5J6fsl2.png" height="621" width="400">
 
 
+### Materials
+
+<img src="http://i.imgur.com/xsdf6M9.png" height="640" width="380">
+
