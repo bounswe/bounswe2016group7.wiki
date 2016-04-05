@@ -12,7 +12,7 @@ Creator Profile
 Explorer Profile
 ![](http://i.imgur.com/BJhOj7P.png)  
 
-### Create a Topic
+### Create/Edit a Topic
 
 ![](http://i.imgur.com/0zh8ofo.png)
 
