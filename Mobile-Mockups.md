@@ -23,3 +23,10 @@ Explorer Profile
 
 <img src="http://i.imgur.com/xsdf6M9.png" height="640" width="380">
 
+### Search and Advanced Search
+
+![](http://i.imgur.com/0apZWhK.png)
+
+![](http://i.imgur.com/PCtnY0a.png)
+
+
