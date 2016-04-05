@@ -6,8 +6,8 @@
 
 ### Profile Pages
 Creator Profile
-![](http://imgur.com/RNKMY5f)
-![](http://imgur.com/RA9Y8bo)
-![](http://imgur.com/xpUDioU)
+![](http://i.imgur.com/xpUDioU.png)
+![](http://i.imgur.com/RNKMY5f.png)
+![](http://i.imgur.com/RA9Y8bo.png)
 Explorer Profile
 ![](http://i.imgur.com/BJhOj7P.png)
