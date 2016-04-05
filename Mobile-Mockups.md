@@ -16,4 +16,4 @@ Explorer Profile
 
 ### Create a Topic
 
-![](http://imgur.com/5J6fsl2)
+![](http://i.imgur.com/5J6fsl2.png)
