@@ -22,6 +22,6 @@ Explorer Profile
 ### Discussion Tab
 ![](http://i.imgur.com/XidOeXY.png)
 
-
-
+### Quiz Tab
+![](http://i.imgur.com/bbQicil.png)
 
