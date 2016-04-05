@@ -25,3 +25,6 @@ Explorer Profile
 ### Quiz Tab
 ![](http://i.imgur.com/bbQicil.png)
 
+### Search and Advanced Search
+![](http://i.imgur.com/PP43Frg.png)
+![](http://i.imgur.com/JDRMUbT.png)
