@@ -27,6 +27,12 @@
 
 ***
 
+* <b> Mock-ups </b>
+  * [Mobile Mock-ups](https://github.com/bounswe/bounswe2016group7/wiki/Mobile-Mockups)
+  * [Web Mock-ups](https://github.com/bounswe/bounswe2016group7/wiki/Web-Mockups)
+
+***
+
 * <b>Meetings</b>  
   * [Meeting 1 - 16.02.2016](https://github.com/bounswe/bounswe2016group7/wiki/Meeting-1)
   * [Meeting 2 - 23.02.2016](https://github.com/bounswe/bounswe2016group7/wiki/Meeting-2)
