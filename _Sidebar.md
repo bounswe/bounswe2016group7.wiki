@@ -24,7 +24,7 @@
   * [Class Diagrams](https://github.com/bounswe/bounswe2016group7/wiki/Class-Diagrams)
   * [Activity Diagrams](https://github.com/bounswe/bounswe2016group7/wiki/Activity-Diagrams)
   * [Sequence Diagrams](https://github.com/bounswe/bounswe2016group7/wiki/Sequence-Diagrams)
-
+  * [Peer Review for Group 3](https://github.com/bounswe/bounswe2016group7/wiki/Peer-Review-for-Group-3)  
 ***
 
 * <b> Mock-ups </b>
