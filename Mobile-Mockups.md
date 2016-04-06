@@ -33,3 +33,7 @@ Explorer Profile
 ### Discussion and Quiz Tab
 
 ![](http://i.imgur.com/RUvc41f.png)
+
+### Home page (on the left guest user, on the right logged in user)
+
+![](http://necilalbayrak.com/cmpe352/home-mobil.png)
