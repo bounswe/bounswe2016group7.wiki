@@ -1,1 +1,1 @@
-test
+Denizalp Kapısız: https://github.com/bounswe/bounswe2016group7/issues/24
