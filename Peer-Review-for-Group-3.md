@@ -1,3 +1,3 @@
 Denizalp Kapısız: https://github.com/bounswe/bounswe2016group7/issues/24  
-Yiğit Alperen Bildik: https://github.com/bounswe/bounswe2016group7/issues/27
+Yiğit Alperen Bildik: https://github.com/bounswe/bounswe2016group7/issues/27  
 Aydın Aksoy: https://github.com/bounswe/bounswe2016group7/issues/29
