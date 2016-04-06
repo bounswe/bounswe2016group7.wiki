@@ -28,3 +28,8 @@ Explorer Profile
 ### Search and Advanced Search
 ![](http://i.imgur.com/PP43Frg.png)
 ![](http://i.imgur.com/JDRMUbT.png)
+
+### Home Page Guest User
+![](http://necilalbayrak.com/cmpe352/home-guest.png)
+### Home Page Logged In User
+![](http://necilalbayrak.com/cmpe352/home-logged-in.png)
