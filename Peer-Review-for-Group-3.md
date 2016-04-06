@@ -9,3 +9,6 @@ Salih Can Egin: https://github.com/bounswe/bounswe2016group7/issues/30
 Yunus Seker: https://github.com/bounswe/bounswe2016group7/issues/31
 
 Necil Albayrak: https://github.com/bounswe/bounswe2016group7/issues/32
+
+Kübra Eşmeli: https://github.com/bounswe/bounswe2016group7/issues/33
+
