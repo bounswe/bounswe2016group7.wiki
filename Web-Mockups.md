@@ -30,6 +30,6 @@ Explorer Profile
 ![](https://raw.githubusercontent.com/bounswe/bounswe2016group7/master/Mockups/advancedSearchFilled.PNG)
 
 ### Home Page Guest User
-![](https://www.lucidchart.com/publicSegments/view/d1c12b29-eb46-4912-8904-be2058dc49be/image.png)
+![](https://www.lucidchart.com/publicSegments/view/ed7b2045-164e-4738-8450-a0960cc49b8d/image.png)
 ### Home Page Logged In User
-![](https://www.lucidchart.com/publicSegments/view/7d3054ce-c4af-4fd3-b2d0-3965c0f63434/image.png)
+![](https://www.lucidchart.com/publicSegments/view/c80add85-be3b-4970-864e-0d3b6d620737/image.png)
