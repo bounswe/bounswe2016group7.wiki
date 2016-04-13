@@ -14,7 +14,7 @@ Explorer Profile
 
 ### Create/Edit a Topic
 
-![](http://i.imgur.com/0zh8ofo.png)
+![](https://raw.githubusercontent.com/bounswe/bounswe2016group7/master/Mockups/Create_a_New_Topic%20Filled.png)
 
 ### Material Tab
 ![](http://i.imgur.com/L6xjraH.png)
