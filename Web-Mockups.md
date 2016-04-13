@@ -27,7 +27,7 @@ Explorer Profile
 
 ### Search and Advanced Search
 ![](http://i.imgur.com/PP43Frg.png)
-![](http://i.imgur.com/JDRMUbT.png)
+![](https://raw.githubusercontent.com/bounswe/bounswe2016group7/master/Mockups/advancedSearchFilled.PNG)
 
 ### Home Page Guest User
 ![](http://necilalbayrak.com/cmpe352/home-guest.png)
