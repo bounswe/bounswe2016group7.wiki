@@ -34,9 +34,10 @@
 * [Class Diagrams](https://github.com/bounswe/bounswe2016group7/wiki/Class-Diagrams)
 * [Activity Diagrams](https://github.com/bounswe/bounswe2016group7/wiki/Activity-Diagrams)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2016group7/wiki/Sequence-Diagrams)
-* [Mobile Mock-ups (NEW!)](https://github.com/bounswe/bounswe2016group7/wiki/Mobile-Mockups)
-* [Web Mock-ups (NEW!)](https://github.com/bounswe/bounswe2016group7/wiki/Web-Mockups)
-* [Peer Review for Group 3 (NEW!)](https://github.com/bounswe/bounswe2016group7/wiki/Peer-Review-for-Group-3)
+* [Mobile Mock-ups](https://github.com/bounswe/bounswe2016group7/wiki/Mobile-Mockups)
+* [Web Mock-ups](https://github.com/bounswe/bounswe2016group7/wiki/Web-Mockups)
+* [Peer Review for Group 3](https://github.com/bounswe/bounswe2016group7/wiki/Peer-Review-for-Group-3)
+* [Amazon Machine Server Link](https://github.com/bounswe/bounswe2016group7/wiki/Amazon-Machine-Server-Link)
 
 <h3>Useful Information</h3>  
 * [General Tutorials](https://github.com/bounswe/bounswe2016group7/wiki/Useful-Information-and-Tutorials)  
