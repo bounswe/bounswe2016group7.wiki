@@ -159,5 +159,5 @@
 |Creator clicks "Add Question".|---|"Add Question Page" is displayed.|
 |Creator writes the question|Question: "Which country currently emits the most greenhouse gasses?"|---|
 |Creator writes the choices|Choices: "USA" "China" "Russia" "India"|---|
-|Creator specify the correct answer|Correct answer: USA|---|
+|Creator specifies the correct answer|Correct answer: USA|---|
 |Creator clicks done|---|Question is added, quiz tab of the topic is displayed.|
