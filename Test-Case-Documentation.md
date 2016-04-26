@@ -72,3 +72,22 @@
 |Creator clicks "Discussion Tab"|---|Discussion tab is displayed.|
 |Creator clicks delete button on the discussion|Discussion = "I dont like this topic, and i spam this discussion for no reason"|Creator is asked that he/she is sure about it.|
 |Creator cliks confirm|---|Discussion is deleted, Discussion tab is displayed.| 
+***
+| Test Case 10  |  |
+|---|---|
+| Design Date | 26/04/2016 |
+| Test Title | Delete a comment as a Creator  |
+| Purpose  | Creator wants to delete a comment under one of his/her topic. |
+| Preconditions | User must be logged in.|
+|| User must be a Creator.|
+|| User must on his Topic Page.|
+|Post Conditions| Comment is deleted.|
+|| Comment under that discussion is not valid fot that user anymore.|
+
+| Test Steps |Data |Expected Results |
+|---|---|---|
+|Creator enters his topic.|Topic="What you know about Kebab?"|Topic page is displayed.|
+|Creator clicks "Discussion Tab"|---|Discussion tab is displayed.|
+|Creator clicks the discussion|Discussion = "Wow, where can I find that taste?"|Comments under this discussion is displayed.|
+|Creator deletes the comment|Comment = "You will never find it ha ha"|Creator is asked that he/she is sure|
+|Creator cliks confirm|---|Comment is deleted, Discussion is displayed.|
