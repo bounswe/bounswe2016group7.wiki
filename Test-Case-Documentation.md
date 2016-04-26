@@ -18,6 +18,37 @@
 |6.User enters his password again for confirmation.|Password_again = "316269"|6.Green tick text appears near the field when passwords match.|
 |7.User clicks "OK".|---|7.System sends an email to the user.|
 |8.User checks his email, clicks on verification link.|---|8.Succesfull Verification page appears.|
+***
+
+| Test Case 2  |  |
+|---|---|
+| Design Date | 26/04/2016 |
+| Test Title | Login to System  |
+| Purpose  | To test if a registered individiual can login to the system. |
+| Preconditions | - User must have an account.|
+|Post Conditions|- User is logged in and can use the functions dedicated to a logged in user. |  
+
+| Test Steps | Data | Expected Results |
+|---|---|---|
+|1.User enters website.|url = "http://www.group7project.com"|1.Homepage is displayed.|
+|2.User clicks "Login".|---|2.Username and password field appear.|
+|3.User enters username.|Username = "osmanThEdestroyer"|3.Green tick appears near the field.|
+|4.User enters password.|Password = "316269"|4.Green tick appears near the field.|
+|5.User clicks "Login" again.|---|5.Successful login prompt displayed|
+***
+| Test Case 3  |  |
+|---|---|
+| Design Date | 26/04/2016 |
+| Test Title | Log out from System  |
+| Purpose  | To test if a registered and logged in individiual can log out of the system. |
+| Preconditions | - User must have an account.|
+| | - User must be logged in|
+|Post Conditions|- User is logged out of the system. |  
+
+| Test Steps | Data | Expected Results |
+|---|---|---|
+|1.User clicks "Log Out".|---|1.Message box appears, confirming log out. "Yes" or "No" buttons appear.|
+|2.User clicks "Yes".|---|---|
 
 ***
 | Test Case 6  |  |
