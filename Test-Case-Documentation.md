@@ -51,7 +51,7 @@
 |2.User clicks "Yes".|---|---|
 
 ***
-| Test Case 6  |  |
+| Test Case 4  |  |
 |---|---|
 | Design Date | 26/04/2016 |
 | Test Title | Create a new Topic as a Creator  |
@@ -72,7 +72,7 @@
 |Creator selects true answer|true answer = "1st"|---|
 |Creator clicks done|---|Topic is created, Topic page is displayed.|
 ***
-| Test Case 7  |  |
+| Test Case 5  |  |
 |---|---|
 | Design Date | 26/04/2016 |
 | Test Title | Edit A Quiz Question  |
@@ -90,7 +90,7 @@
 |Creator edits answer1| answer1 changed to "Turkey" from "Turrkey" |---|
 |Creator cliks "Done"|---|Quiz is edited, Topic Page is displayed| 
 ***
-| Test Case 8  |  |
+| Test Case 6  |  |
 |---|---|
 | Design Date | 26/04/2016 |
 | Test Title | Edit Material Tab of A Topic  |
@@ -107,7 +107,7 @@
 |Creator edits Material| Sentence in the Material "TTTurkey is the homeland of the Kebab" to "Turkey is the homeland of the Kebab" |---|
 |Creator cliks "Done"|---|Material is changed, Topic Page is displayed| 
 ***
-| Test Case 9  |  |
+| Test Case 7  |  |
 |---|---|
 | Design Date | 26/04/2016 |
 | Test Title | Delete a discussion as a Creator  |
@@ -125,7 +125,7 @@
 |Creator clicks delete button on the discussion|Discussion = "I dont like this topic, and i spam this discussion for no reason"|Creator is asked that he/she is sure about it.|
 |Creator cliks confirm|---|Discussion is deleted, Discussion tab is displayed.| 
 ***
-| Test Case 10  |  |
+| Test Case 8  |  |
 |---|---|
 | Design Date | 26/04/2016 |
 | Test Title | Delete a comment as a Creator  |
