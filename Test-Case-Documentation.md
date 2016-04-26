@@ -143,3 +143,22 @@
 |Creator clicks the discussion|Discussion = "Wow, where can I find that taste?"|Comments under this discussion is displayed.|
 |Creator deletes the comment|Comment = "You will never find it ha ha"|Creator is asked that he/she is sure|
 |Creator cliks confirm|---|Comment is deleted, Discussion is displayed.|
+***
+| Test Case 9  |  |
+|---|---|
+| Design Date | 26/04/2016 |
+| Test Title | Add A Quiz Question As Creator  |
+| Purpose  | Creator wants to add a quiz question to his/her topic. |
+| Preconditions | User must be logged in.|
+|| User must be a Creator.|
+|| User must be on his/her topic's quiz tab.|
+|Post Conditions| Topic is created.|
+|| Question is added under the quiz tab of the related topic.|
+
+| Test Steps |Data |Expected Results |
+|---|---|---|
+|Creator clicks "Add Question".|---|"Add Question Page" is displayed.|
+|Creator writes the question|Question: "Which country currently emits the most greenhouse gasses?"|---|
+|Creator writes the choices|Choices: "USA" "China" "Russia" "India"|---|
+|Creator specify the correct answer|Correct answer: USA|---|
+|Creator clicks done|---|Question is added, quiz tab of the topic is displayed.|
