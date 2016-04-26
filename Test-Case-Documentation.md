@@ -176,3 +176,18 @@
 |User clicks "Add Discussion".|---|"Add Discussion Page" is displayed.|
 |User writes his/her opinions/questions|Discussion: Climate change is impossible.|---|
 |User clicks done|---|Discussion is added, discussion tab of the topic is displayed.|
+***
+| Test Case 11  |  |
+|---|---|
+| Design Date | 26/04/2016 |
+| Test Title | Add A Comment to A Discussion  |
+| Purpose  | User wants to add a comment to a discussion of a topic. |
+| Preconditions | User must be logged in.|
+|| User must be on the related topic's discussion tab.|
+|Post Conditions| Comment is added under the related discussion, under discussion tab of the related topic.|
+
+| Test Steps |Data |Expected Results |
+|---|---|---|
+|User clicks "Reply" button above the related discussion.|---|"Add Comment Page" is displayed.|
+|User writes his/her comments/answers.|Comment: It is possible because...|---|
+|User clicks done|---|Comment is added, discussion tab of the topic is displayed.|
