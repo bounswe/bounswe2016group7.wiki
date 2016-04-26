@@ -174,5 +174,5 @@
 | Test Steps |Data |Expected Results |
 |---|---|---|
 |User clicks "Add Discussion".|---|"Add Discussion Page" is displayed.|
-|User writes his/her opinions/questions|Climate change is impossible.|---|
+|User writes his/her opinions/questions|Discussion: Climate change is impossible.|---|
 |Creator clicks done|---|Discussion is added, discussion tab of the topic is displayed.|
