@@ -37,3 +37,20 @@
 |Creator selects question number that he/she wants to edit| question number = 2|Information of Question 2 appears|
 |Creator edits answer1| answer1 changed to "Turkey" from "Turrkey" |---|
 |Creator cliks "Done"|---|Topic Page is displayed| 
+***
+| Test Case 8  |  |
+|---|---|
+| Design Date | 26/04/2016 |
+| Test Title | Edit Material Tab of A Topic  |
+| Purpose  | Creator wants to edit material that he/she wrote previously |
+| Preconditions | User must be logged in.|
+|| User must be a Creator.|
+|| User must wrote information to Material|
+|Post Conditions| Material tab is changed|
+
+| Test Steps |Data |Expected Results |
+|---|---|---|
+|Creator enters his topic.|---|Topic page is displayed.|
+|Creator clicks "Edit"|---|Edit Topic page is displayed.|
+|Creator edits Material| Sentence in the Material "TTTurkey is the homeland of the Kebab" to "Turkey is the homeland of the Kebab" |---|
+|Creator cliks "Done"|---|Topic Page is displayed| 
