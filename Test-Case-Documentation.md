@@ -36,7 +36,7 @@
 |Creator clicks "Edit"|---|Edit Topic page is displayed.|
 |Creator selects question number that he/she wants to edit| question number = 2|Information of Question 2 appears|
 |Creator edits answer1| answer1 changed to "Turkey" from "Turrkey" |---|
-|Creator cliks "Done"|---|Topic Page is displayed| 
+|Creator cliks "Done"|---|Quiz is edited, Topic Page is displayed| 
 ***
 | Test Case 8  |  |
 |---|---|
@@ -52,5 +52,23 @@
 |---|---|---|
 |Creator enters his topic.|---|Topic page is displayed.|
 |Creator clicks "Edit"|---|Edit Topic page is displayed.|
-|Creator edits Material| Sentence in the Material "TTTurkey is the homeland of the Kebab" is changed to "Turkey is the homeland of the Kebab" |---|
-|Creator cliks "Done"|---|Topic Page is displayed| 
+|Creator edits Material| Sentence in the Material "TTTurkey is the homeland of the Kebab" to "Turkey is the homeland of the Kebab" |---|
+|Creator cliks "Done"|---|Material is changed, Topic Page is displayed| 
+***
+| Test Case 9  |  |
+|---|---|
+| Design Date | 26/04/2016 |
+| Test Title | Delete a discussion as a Creator  |
+| Purpose  | Creator wants to delete a discussion under one of his/her topic. |
+| Preconditions | User must be logged in.|
+|| User must be a Creator.|
+|| User must on his Topic Page|
+|Post Conditions| Discussion is deleted|
+|| All comments under that discussion is not valid anymore for any user.|
+
+| Test Steps |Data |Expected Results |
+|---|---|---|
+|Creator enters his topic.|---|Topic page is displayed.|
+|Creator clicks "Discussion Tab"|---|Discussion tab is displayed.|
+|Creator clicks delete button on the discussion|---|Creator is asked that he/she is sure about it.|
+|Creator cliks confirm|---|Discussion is deleted, Discussion tab is displayed.| 
