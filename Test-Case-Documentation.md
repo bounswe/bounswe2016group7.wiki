@@ -20,6 +20,27 @@
 |7.User clicks "OK".|7.System sends an email to the user.|
 |8.User checks his email, clicks on verification link.|8.Successfull Verification page appears.|
 ***
+| Test Case 6  |  |
+|---|---|
+| Design Date | 26/04/2016 |
+| Test Title | Create a new Topic as a Creator  |
+| Purpose  | Creator wants to create a new topic. |
+| Preconditions | User must be logged in.|
+|| User must be a Creator.|
+|| User must on his Profile Page.|
+|Post Conditions| Topic is created.|
+|| Topic is added under the section of "My Topics" of the Creator.|
+
+| Test Steps |Data |Expected Results |
+|---|---|---|
+|Creator clicks "Create New Topic".|---|Create Topic page is displayed.|
+|Creator writes Title|Title = "What you know about Kebab?"|---|
+|Creator writes Material|Material = "TTTurkey is the homeland of the Kebab"|---|
+|Creator selects question number|question number = 1|---|
+|Creator writes question and answers|question = "Where is the home land of the Kebab?" answer1 = "Turrkey" answer2="USA" answer3="Uganda"|---|
+|Creator selects true answer|true answer = "1st"|---|
+|Creator clicks done|---|Topic is created, Topic page is displayed.|
+***
 | Test Case 7  |  |
 |---|---|
 | Design Date | 26/04/2016 |
