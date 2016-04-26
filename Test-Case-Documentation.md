@@ -70,5 +70,5 @@
 |---|---|---|
 |Creator enters his topic.|---|Topic page is displayed.|
 |Creator clicks "Discussion Tab"|---|Discussion tab is displayed.|
-|Creator clicks delete button on the discussion|---|Creator is asked that he/she is sure about it.|
+|Creator clicks delete button on the discussion|Discussion = "I dont like this topic, and i spam this discussion for no reason"|Creator is asked that he/she is sure about it.|
 |Creator cliks confirm|---|Discussion is deleted, Discussion tab is displayed.| 
