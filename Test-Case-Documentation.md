@@ -52,5 +52,5 @@
 |---|---|---|
 |Creator enters his topic.|---|Topic page is displayed.|
 |Creator clicks "Edit"|---|Edit Topic page is displayed.|
-|Creator edits Material| Sentence in the Material "TTTurkey is the homeland of the Kebab" to "Turkey is the homeland of the Kebab" |---|
+|Creator edits Material| Sentence in the Material "TTTurkey is the homeland of the Kebab" is changed to "Turkey is the homeland of the Kebab" |---|
 |Creator cliks "Done"|---|Topic Page is displayed| 
