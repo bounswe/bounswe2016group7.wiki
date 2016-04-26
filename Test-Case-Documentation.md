@@ -19,19 +19,21 @@
 |6.User enters his password again for confirmation.|6.Green tick text appears near the field when passwords match.|
 |7.User clicks "OK".|7.System sends an email to the user.|
 |8.User checks his email, clicks on verification link.|8.Successfull Verification page appears.|
+***
+| Test Case 7  |  |
+|---|---|
+| Design Date | 26/04/2016 |
+| Test Title | Edit A Quiz Question  |
+| Purpose  | Creator wants to edit a question that he/she wrote previously |
+| Preconditions | User must be logged in.|
+|| User must be a Creator.|
+|| User must wrote a quiz question previously.|
+|Post Conditions| Quiz question is changed|
 
-
-
-
-
-
-
-
-
-
-Successfull Verification page appears
-
-
-
-
-
+| Test Steps |Data |Expected Results |
+|---|---|---|
+|Creator enters his topic.|---|Topic page is displayed.|
+|Creator clicks "Edit"|---|Edit Topic page is displayed.|
+|Creator selects question number that he/she wants to edit| question number = 2|Information of Question 2 appears|
+|Creator edits answer1| answer1 changed to "Turkey" from "Turrkey" |---|
+|Creator cliks "Done"|---|Topic Page is displayed| 
