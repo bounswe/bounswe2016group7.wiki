@@ -152,8 +152,7 @@
 | Preconditions | User must be logged in.|
 || User must be a Creator.|
 || User must be on his/her topic's quiz tab.|
-|Post Conditions| |
-|| Question is added under the quiz tab of the related topic.|
+|Post Conditions| Question is added under the quiz tab of the related topic.|
 
 | Test Steps |Data |Expected Results |
 |---|---|---|
