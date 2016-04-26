@@ -38,7 +38,7 @@
 * [Web Mock-ups](https://github.com/bounswe/bounswe2016group7/wiki/Web-Mockups)
 * [Peer Review for Group 3](https://github.com/bounswe/bounswe2016group7/wiki/Peer-Review-for-Group-3)
 * [Amazon Machine Link (NEW!)](https://github.com/bounswe/bounswe2016group7/wiki/Amazon-Machine-Link)
-* [Test Case Documentation](https://github.com/bounswe/bounswe2016group7/wiki/Test-Case-Documentation)  
+* [Test Case Documentation (NEW!)](https://github.com/bounswe/bounswe2016group7/wiki/Test-Case-Documentation)  
 
 <h3>Useful Information</h3>  
 * [General Tutorials](https://github.com/bounswe/bounswe2016group7/wiki/Useful-Information-and-Tutorials)  
