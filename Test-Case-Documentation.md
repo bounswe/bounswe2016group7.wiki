@@ -32,7 +32,7 @@
 
 | Test Steps |Data |Expected Results |
 |---|---|---|
-|Creator enters his topic.|---|Topic page is displayed.|
+|Creator enters his topic.|Topic = "What you know about Kebab?"|Topic page is displayed.|
 |Creator clicks "Edit"|---|Edit Topic page is displayed.|
 |Creator selects question number that he/she wants to edit| question number = 2|Information of Question 2 appears|
 |Creator edits answer1| answer1 changed to "Turkey" from "Turrkey" |---|
@@ -50,7 +50,7 @@
 
 | Test Steps |Data |Expected Results |
 |---|---|---|
-|Creator enters his topic.|---|Topic page is displayed.|
+|Creator enters his topic.|Topic = "What you know about Kebab?"|Topic page is displayed.|
 |Creator clicks "Edit"|---|Edit Topic page is displayed.|
 |Creator edits Material| Sentence in the Material "TTTurkey is the homeland of the Kebab" to "Turkey is the homeland of the Kebab" |---|
 |Creator cliks "Done"|---|Material is changed, Topic Page is displayed| 
@@ -68,7 +68,7 @@
 
 | Test Steps |Data |Expected Results |
 |---|---|---|
-|Creator enters his topic.|---|Topic page is displayed.|
+|Creator enters his topic.|Topic = "What you know about Kebab?"|Topic page is displayed.|
 |Creator clicks "Discussion Tab"|---|Discussion tab is displayed.|
 |Creator clicks delete button on the discussion|Discussion = "I dont like this topic, and i spam this discussion for no reason"|Creator is asked that he/she is sure about it.|
 |Creator cliks confirm|---|Discussion is deleted, Discussion tab is displayed.| 
