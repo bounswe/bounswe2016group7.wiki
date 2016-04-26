@@ -161,3 +161,18 @@
 |Creator writes the choices|Choices: "USA" "China" "Russia" "India"|---|
 |Creator specifies the correct answer|Correct answer: USA|---|
 |Creator clicks done|---|Question is added, quiz tab of the topic is displayed.|
+***
+| Test Case 10  |  |
+|---|---|
+| Design Date | 26/04/2016 |
+| Test Title | Add A Discussion  |
+| Purpose  | User wants to add a discussion to a topic. |
+| Preconditions | User must be logged in.|
+|| User must be on the related topic's discussion tab.|
+|Post Conditions| Discussion is added under the discussion tab of the related topic.|
+
+| Test Steps |Data |Expected Results |
+|---|---|---|
+|User clicks "Add Discussion".|---|"Add Discussion Page" is displayed.|
+|User writes his/her opinions/questions|Climate change is impossible.|---|
+|Creator clicks done|---|Discussion is added, discussion tab of the topic is displayed.|
