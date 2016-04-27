@@ -206,3 +206,18 @@
 |User clicks "Rate" button above the related creator.|---|"Rate Bar" is displayed.|
 |User selects a number|3|---|
 |User clicks ok|---|Creator is rated, and average rating of him/her is displayed.|
+***
+| Test Case 13  |  |
+|---|---|
+| Design Date | 27/04/2016 |
+| Test Title | Rate a comment of a discussion  |
+| Purpose  | User wants to rate a comment of a discussion of a topic. |
+| Preconditions | User must be logged in.|
+|| User must be on the related topic's discussion tab.|
+|Post Conditions| Comment is rated under the related discussion, under discussion tab of the related topic, and average rating is displayed as stars.|
+
+| Test Steps |Data |Expected Results |
+|---|---|---|
+|User clicks "Rate" button near the related comment.|---|"Rate Bar" is displayed.|
+|User selects a number|4|---|
+|User clicks ok|---|Comment is rated, average rating is displayed near the comment,and discussion tab of the topic is displayed.|
