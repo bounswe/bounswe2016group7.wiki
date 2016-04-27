@@ -221,3 +221,18 @@
 |User clicks "Rate" button near the related comment.|---|"Rate Bar" is displayed.|
 |User selects a number|4|---|
 |User clicks ok|---|Comment is rated, average rating is displayed near the comment,and discussion tab of the topic is displayed.|
+***
+| Test Case 12  |  |
+|---|---|
+| Design Date | 27/04/2016 |
+| Test Title | Rate a topic  |
+| Purpose  | User wants to rate a topic |
+| Preconditions | User must be logged in.|
+|| User must be on the related topic's page.|
+|Post Conditions| Average rating is displayed as star on the rated topic.|
+
+| Test Steps |Data |Expected Results |
+|---|---|---|
+|User clicks "Rate" button above the related topic.|---|"Rate Bar" is displayed.|
+|User selects a number|5|---|
+|User clicks ok|---|Topic is rated, and its average rating is displayed.|
