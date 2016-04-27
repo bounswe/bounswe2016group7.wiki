@@ -222,7 +222,7 @@
 |User selects a number|4|---|
 |User clicks ok|---|Comment is rated, average rating is displayed near the comment,and discussion tab of the topic is displayed.|
 ***
-| Test Case 12  |  |
+| Test Case 14  |  |
 |---|---|
 | Design Date | 27/04/2016 |
 | Test Title | Rate a topic  |
