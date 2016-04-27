@@ -191,3 +191,18 @@
 |User clicks "Reply" button above the related discussion.|---|"Add Comment Page" is displayed.|
 |User writes his/her comments/answers.|Comment: It is possible because...|---|
 |User clicks done|---|Comment is added, discussion tab of the topic is displayed.|
+***
+| Test Case 12  |  |
+|---|---|
+| Design Date | 27/04/2016 |
+| Test Title | Rate a creator  |
+| Purpose  | User wants to rate a creator |
+| Preconditions | User must be logged in.|
+|| User must be on the related creator.|
+|Post Conditions| Average rating is displayed as star on the rated creator.|
+
+| Test Steps |Data |Expected Results |
+|---|---|---|
+|User clicks "Rate" button above the related creator.|---|"Rate Bar" is displayed.|
+|User selects a number|3|---|
+|User clicks ok|---|Creator is rated, and average rating of him/her is displayed.|
