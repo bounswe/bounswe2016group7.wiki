@@ -28,3 +28,6 @@ Public IP:
 52.37.74.4
 
 pscp -i Group7.ppk homework.war ubuntu@ec2-52-37-74-4.us-west-2.compute.amazonaws.com:/home/ubuntu/homework.war
+
+
+jre version = jre 1.8.0_91
