@@ -22,6 +22,7 @@
 
 <h3>Customer Meetings</h3>
 * [Meeting 1 - 25.03.2016](https://github.com/bounswe/bounswe2016group7/wiki/Customer-Meeting-1)
+* [Meeting 2 - 20.04.2016](https://github.com/bounswe/bounswe2016group7/wiki/Customer-Meeting-2)
 
 <h3>About Project</h3>
 * [Project Description](https://github.com/bounswe/bounswe2016group7/wiki/Project-Description)  
