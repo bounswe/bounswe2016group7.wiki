@@ -16,6 +16,7 @@
 * [Meeting 3.2 - 07.03.2016](https://github.com/bounswe/bounswe2016group7/wiki/Meeting-3.2)
 * [Meeting 4 - 11.03.2016](https://github.com/bounswe/bounswe2016group7/wiki/Meeting-4) 
 * [Meeting 5 - 26.03.2016](https://github.com/bounswe/bounswe2016group7/wiki/Meeting-5)
+* [Meeting 6](https://github.com/bounswe/bounswe2016group7/wiki/Meeting-6)
 
 <h3>Customer Meetings</h3>
 * [Meeting 1 - 25.03.2016](https://github.com/bounswe/bounswe2016group7/wiki/Customer-Meeting-1)
