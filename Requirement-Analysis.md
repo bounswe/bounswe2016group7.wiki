@@ -32,18 +32,18 @@
 &emsp;1.1.1. New users shall be able to sign-up using a valid e-mail address, a username and a password.  
 &emsp;1.1.2. There shall not be any payment during registration.  
 &emsp;1.1.3. Registered users shall be able to sign-in using their usernames and passwords after they activate their accounts via email.  
-&emsp;1.1.4. Registered users shall be able to change their username and password at any time.  
+&emsp;1.1.4. Registered users shall be able to change their password at any time.  
 &emsp;1.1.5. User shall be able to reset password when necessary.  
 &emsp;1.1.6. The system shall ask for a valid organization or domain email for creating a "Creator" type of user.  
 <h4>1.2. User Profile Requirements</h4>  
 &emsp;1.2.1. Every user shall have their own profile page where they can access and see information below.    
-&emsp;&emsp;1.2.1.1. Users shall be able to upload a profile picture (Maximum 5 Mb in size).  
+&emsp;&emsp;1.2.1.1. Users shall be able to upload a profile picture.  
 &emsp;&emsp;1.2.1.2. Users shall be able to change their profile picture later on.  
 &emsp;&emsp;1.2.1.3. Users shall see their progress on quizzes related topics.  
 &emsp;1.2.2. Creator type users shall have exclusive information below on profile page.  
 &emsp;&emsp;1.2.2.1. Creator type users shall see their rating over 5.  
 &emsp;&emsp;1.2.2.2. Creator type users shall see their topics they created.  
-&emsp;&emsp;1.2.2.3. Creator type users shall see a badge to identify them.  
+&emsp;&emsp;1.2.2.3. Creator type users shall see badges to identify them.  
 &emsp;&emsp;1.2.2.4. Creator type users shall see a button to create a new topic.  
 &emsp;1.2.3. Every user shall be able to rate "Creator" type users via profile page.  
 &emsp;1.2.4. Every user shall be able to write review about a "Creator".  
@@ -56,7 +56,7 @@
 &emsp;&emsp;1.3.2.2. Result page shall show topic headers as a list.  
 &emsp;&emsp;&emsp;1.3.2.2.1. Every result shall be linked to its topic page.  
 &emsp;&emsp;&emsp;1.3.2.2.2. Every result shall display the creator of it.  
-&emsp;&emsp;&emsp;1.3.2.2.3. Every result shall display the first 20 characters of the material of the topic.  
+&emsp;&emsp;&emsp;1.3.2.2.3. Every result shall display the first 60 characters of the material of the topic.  
 &emsp;&emsp;&emsp;1.3.2.2.4. Every result shall display containing tags related to the query.     
 &emsp;&emsp;&emsp;1.3.2.2.5. Every result shall display the creation date.  
 &emsp;&emsp;1.3.2.3. Result page shall have a filter section on the side of page.  
@@ -73,7 +73,7 @@
 &emsp;&emsp;&emsp;1.4.5.1.1 Materials tab shall include materials has been added by creator of topic.  
 &emsp;&emsp;&emsp;1.4.5.1.2 Materials tab shall be able to be edited by Creator.  
 &emsp;&emsp;&emsp;1.4.5.1.3 Materials tab shall have pictures maximum 20MB.  
-&emsp;&emsp;&emsp;1.4.5.1.4 Materials tab shall have Youtube videos.  
+&emsp;&emsp;&emsp;1.4.5.1.4 Materials tab shall have Youtube videos (via youtube API).  
 &emsp;&emsp;&emsp;1.4.5.1.4 Content in materials tab must not exceed 2 pages(Or 6000 characters as text).      
 &emsp;&emsp;1.4.5.2. Every Topic shall have a  discussion tab.  
 &emsp;&emsp;&emsp;1.4.5.2.1. Discussion tab shall display all comments as a list box.  
@@ -114,7 +114,7 @@
 &emsp;1.8.2. The system shall recommend new topics based on what tags the topic user interacted with.  
 <h3>2.Non-Functional Requirements</h3>  
 <h4>2.1. Portability</h4>  
-&emsp;2.1.1. The website should support the all versions of Google Chrome, Mozilla Firefox, Internet Explorer, Opera, or Safari browsers.    
+&emsp;2.1.1. The website should support the modern web browsers(chrome, opera, safari etc.) and internet explorer +11 
 &emsp;2.1.2. The mobile application should support Android OS 4.0 or higher.  
 &emsp;&emsp;2.1.2.1. The application should support the most recent API level.  
 <h4>2.2. Flexibility</h4>  
@@ -127,5 +127,4 @@
 &emsp;2.4.2. Accessing personal data of a user shall require authentication of the user.  
 <h4>2.5. Reliability</h4>  
 &emsp;2.5.1. The system shall be available %99.9 of the time.  
-&emsp;2.5.2. The system shall be restarted in at most 2 hours in an event of failure.  
-&emsp;2.5.3. The system shall be backed up weekly.  
+&emsp;2.5.2. The system shall be restarted in at most 2 hours in an event of failure. 
