@@ -114,7 +114,7 @@
 &emsp;1.8.2. The system shall recommend new topics based on what tags the topic user interacted with.  
 <h3>2.Non-Functional Requirements</h3>  
 <h4>2.1. Portability</h4>  
-&emsp;2.1.1. The website should support the modern web browsers(chrome, opera, safari etc.) and internet explorer +11 
+&emsp;2.1.1. The website should support the modern web browsers(chrome, opera, safari etc.) and internet explorer +11  
 &emsp;2.1.2. The mobile application should support Android OS 4.0 or higher.  
 &emsp;&emsp;2.1.2.1. The application should support the most recent API level.  
 <h4>2.2. Flexibility</h4>  
