@@ -17,7 +17,7 @@
 * Revision of responsibility assignment matrix.
 * Discussion about the general framework and the software tools to use.
 * Coming up with a milestone.
-* Discussing of the methods and algorithms used on the project.
+* Discussion of the methods and algorithms used on the project.
 
 **Meeting Outcomes:**
 * New responsibility distribution is assigned.
