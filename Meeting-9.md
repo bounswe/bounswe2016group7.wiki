@@ -24,7 +24,7 @@
 
 Web - API Server: Uğur Bor, Yunus Şeker.
 Web - Backend: Batuhan Tuna, Uğur Bor, Necil Albayrak
-Web - Front End Design: Necil Albayrak
+Web - Frontend Design: Necil Albayrak
 
 Android: Aydın Aksoy, Denizalp Kapısız, Kübra Eşmeli, Yiğit Alp Bildik, Salih Can Egin
 Note: These assignments are subject to change.
