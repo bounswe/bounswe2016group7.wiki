@@ -1,6 +1,6 @@
 **Date:** 03.10.2016  
 **Time:** 13:00  
-**Location:** Student Lounge @Boğaziçi University North Campus  
+**Location:** Student Lounge@Boğaziçi University North Campus  
 
 **Participants:**
 * Muhammet Yunus Şeker
@@ -14,7 +14,7 @@
 * Batuhan Tuna
 
 **Meeting Objectives:**
-* Revision the responsibility assignment matrix.
+* Revision of responsibility assignment matrix.
 * Discussion about the general framework and the software tools to use.
 * Coming up with a milestone.
 * Discussing about the methods and algorithms used on the project.
