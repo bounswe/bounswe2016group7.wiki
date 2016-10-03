@@ -26,7 +26,7 @@ Web - API Server: Uğur Bor, Yunus Şeker.
 Web - Backend: Batuhan Tuna, Uğur Bor, Necil Albayrak
 Web - Frontend Design: Necil Albayrak
 
-Android: Aydın Aksoy, Denizalp Kapısız, Kübra Eşmeli, Yiğit Alp Bildik, Salih Can Egin
+Android: Aydın Aksoy, Denizalp Kapısız, Kübra Eşmeli, Yiğit Alp Bildik, Salih Can Egin  
 Note: These assignments are subject to change.
 
 * Next milestone is decided as the implementation of register and login functions along with the general API of the project (24-30/10/2016).
