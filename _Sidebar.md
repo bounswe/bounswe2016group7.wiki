@@ -6,7 +6,8 @@
   * [Kübra Eşmeli](https://github.com/bounswe/bounswe2016group7/wiki/K%C3%BCbra-E%C5%9Fmeli)  
   * [Yiğit Alperen Bildik](https://github.com/bounswe/bounswe2016group7/wiki/Yi%C4%9Fit-Alperen-Bildik)
   * [Salih Can Egin](https://github.com/bounswe/bounswe2016group7/wiki/Salih-Can-Egin)
-  * [Necil Albayrak](https://github.com/bounswe/bounswe2016group7/wiki/Necil-Albayrak)  
+  * [Necil Albayrak](https://github.com/bounswe/bounswe2016group7/wiki/Necil-Albayrak)
+  * [Batuhan Tuna](https://github.com/bounswe/bounswe2016group7/wiki/Batuhan-Tuna)  
 
 ***
 
