@@ -7,7 +7,8 @@
 [Salih Can Egin](https://github.com/bounswe/bounswe2016group7/wiki/Salih-Can-Egin)  
 [Aydın Aksoy](https://github.com/bounswe/bounswe2016group7/wiki/Ayd%C4%B1n-Aksoy)  
 [Kübra Eşmeli](https://github.com/bounswe/bounswe2016group7/wiki/K%C3%BCbra-E%C5%9Fmeli)  
-[Denizalp Kapısız](https://github.com/bounswe/bounswe2016group7/wiki/Denizalp-KAPISIZ)  
+[Denizalp Kapısız](https://github.com/bounswe/bounswe2016group7/wiki/Denizalp-KAPISIZ)
+[Batuhan Tuna](https://github.com/bounswe/bounswe2016group7/wiki/Batuhan-Tuna)    
 
 * <b>Meetings</b>  
 * [Meeting 1 - 16.02.2016](https://github.com/bounswe/bounswe2016group7/wiki/Meeting-1)
