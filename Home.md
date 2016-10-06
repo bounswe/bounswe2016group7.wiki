@@ -9,6 +9,7 @@
 [Kübra Eşmeli](https://github.com/bounswe/bounswe2016group7/wiki/K%C3%BCbra-E%C5%9Fmeli)  
 [Denizalp Kapısız](https://github.com/bounswe/bounswe2016group7/wiki/Denizalp-KAPISIZ)  
 [Batuhan Tuna](https://github.com/bounswe/bounswe2016group7/wiki/Batuhan-Tuna)    
+[Uğur Bor](https://github.com/bounswe/bounswe2016group7/wiki/U%C4%9Fur-Bor)
 
 * <b>Meetings</b>  
 * [Meeting 1 - 16.02.2016](https://github.com/bounswe/bounswe2016group7/wiki/Meeting-1)
