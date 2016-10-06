@@ -53,11 +53,11 @@
 &emsp;1.3.1. Users and guests shall be able to search topics semantically.  
 &emsp;1.3.2. There shall be a search result page.   
 &emsp;&emsp;1.3.2.1. Result page shall show topic headers as a list.  
-&emsp;&emsp;&emsp;1.3.2.2.1. Every result shall be linked to its topic page.  
-&emsp;&emsp;&emsp;1.3.2.2.2. Every result shall display the creator of it.  
-&emsp;&emsp;&emsp;1.3.2.2.3. Every result shall display the first 60 characters of the material of the topic.  
-&emsp;&emsp;&emsp;1.3.2.2.4. Every result shall display containing tags related to the query.     
-&emsp;&emsp;&emsp;1.3.2.2.5. Every result shall display the creation date.  
+&emsp;&emsp;&emsp;1.3.2.1.1. Every result shall be linked to its topic page.  
+&emsp;&emsp;&emsp;1.3.2.1.2. Every result shall display the creator of it.  
+&emsp;&emsp;&emsp;1.3.2.1.3. Every result shall display the first 60 characters of the material of the topic.  
+&emsp;&emsp;&emsp;1.3.2.1.4. Every result shall display containing tags related to the query.     
+&emsp;&emsp;&emsp;1.3.2.1.5. Every result shall display the creation date.  
 &emsp;&emsp;1.3.2.3. Result page shall have a filter section on the side of page.  
 &emsp;&emsp;&emsp;1.3.2.3.1. Result page shall have a date filter.   
 &emsp;&emsp;&emsp;1.3.2.3.2. Result page shall have a rating filter.  
@@ -102,11 +102,11 @@
 &emsp;1.5.7 Main page shall contain a link to the profile page of logged in user.  
 &emsp;1.5.8 Main page shall contain a list of recommended topics to the user.  
 &emsp;1.5.9 Main page shall contain topics that the user commented on as a list. 
-<h4>1.7. Mobile App Requirements</h4>
-&emsp;1.7.1. Mobile App shall have all functions that website has.    
-<h4>1.8. Recommendation Requirements</h4>
-&emsp;1.8.1. Recommendation shall be based on tags on topics.  
-&emsp;1.8.2. The system shall recommend new topics based on what tags the topic user interacted with.  
+<h4>1.6. Mobile App Requirements</h4>
+&emsp;1.6.1. Mobile App shall have all functions that website has.    
+<h4>1.7. Recommendation Requirements</h4>
+&emsp;1.7.1. Recommendation shall be based on tags on topics.  
+&emsp;1.7.2. The system shall recommend new topics based on what tags the topic user interacted with.  
 <h3>2.Non-Functional Requirements</h3>  
 <h4>2.1. Portability</h4>  
 &emsp;2.1.1. The website should support the modern web browsers(chrome, opera, safari etc.) and internet explorer +11  
