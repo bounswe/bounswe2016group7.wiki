@@ -2,4 +2,4 @@
 
 I am Uğur Bor. I am a Computer Engineering student in Bogazici University. I am working in a technology company about a year and I write Java webservices. You can contact me anytime via email. I am mostly responsive while not having DOS attacks personally or serverside.
 
-Email: <ugurbohr@gmail.com/>
+Email: mailto:ugurbohr@gmail.com
