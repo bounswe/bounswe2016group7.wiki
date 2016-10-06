@@ -51,9 +51,8 @@
 &emsp;1.2.6. The system shall have a badge system to distinguish active "Creators" with more than 5 topics.   
 <h4>1.3. Search Requirements</h4> 
 &emsp;1.3.1. Users and guests shall be able to search topics semantically.  
-&emsp;1.3.2. There shall be a search result page.  
-&emsp;&emsp;1.3.2.1. Search query shall be shown on top of the result page.  
-&emsp;&emsp;1.3.2.2. Result page shall show topic headers as a list.  
+&emsp;1.3.2. There shall be a search result page.   
+&emsp;&emsp;1.3.2.1. Result page shall show topic headers as a list.  
 &emsp;&emsp;&emsp;1.3.2.2.1. Every result shall be linked to its topic page.  
 &emsp;&emsp;&emsp;1.3.2.2.2. Every result shall display the creator of it.  
 &emsp;&emsp;&emsp;1.3.2.2.3. Every result shall display the first 60 characters of the material of the topic.  
@@ -103,10 +102,6 @@
 &emsp;1.5.7 Main page shall contain a link to the profile page of logged in user.  
 &emsp;1.5.8 Main page shall contain a list of recommended topics to the user.  
 &emsp;1.5.9 Main page shall contain topics that the user commented on as a list. 
-<h4>1.6. Sharing Requirements</h4>
-&emsp;1.6.1. Users shall be able to share a topic on Facebook.  
-&emsp;1.6.2. Users shall be able to share a topic on Twitter.  
-&emsp;1.6.3. Users shall be able to take sharing link of the topic.  
 <h4>1.7. Mobile App Requirements</h4>
 &emsp;1.7.1. Mobile App shall have all functions that website has.    
 <h4>1.8. Recommendation Requirements</h4>
