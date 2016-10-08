@@ -1,4 +1,4 @@
-I'm a senior student in Computer Engineering department of Boğaziçi University. I've done internship in Monitise for 1,5 months. I've worked there as a Back-End Developer Intern. I've worked as a developer for a website called PiHunt for two months. I'm also a board member in Compec(Boğaziçi University IT Club) and before that I was a part of Compec's Development Team.
+I'm a senior student in Computer Engineering department of Boğaziçi University. I've done two internships. First one was about Spring and Java Applications in a software company called Monitise. The second one was about Big Data and Python in the telecommunication company, Turk Telekom. Also, I'm the president of Compec (Bogazici University IT Club). I was also the developer of the website called PiHunt.
 
 E-Mail: [batu.tuna5@gmail.com](mailto:batu.tuna5@gmail.com)
 
