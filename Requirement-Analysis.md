@@ -32,7 +32,7 @@
 <h4>1.1. Sign Up/ Sign In Requirements</h4>
 &emsp;1.1.1. New users shall be able to sign-up using a valid e-mail address, a username and a password.  
 &emsp;1.1.2. There shall not be any payment during registration.  
-&emsp;1.1.3. Registered users shall be able to sign-in using their usernames and passwords after they activate their accounts via email.  
+&emsp;1.1.3. Registered users shall be able to sign-in using their usernames and passwords after they activate their &emsp;accounts via email.  
 &emsp;1.1.4. Registered users shall be able to change their password at any time.  
 &emsp;1.1.5. User shall be able to reset password when necessary.  
 &emsp;1.1.6. The system shall ask for a valid organization or domain email for creating a "Creator" type of user.  
@@ -71,7 +71,7 @@
 &emsp;1.4.4. Users shall be able to check topics as "interested" to add it to their list in their main page.   
 &emsp;1.4.5. Every topic shall have a main page consisting of 3 tabs.  
 &emsp;&emsp;1.4.5.1. Every topic shall have a materials tab.  
-&emsp;&emsp;&emsp;1.4.5.1.1 Materials tab shall include documents(.word,.pdf,.pptx(max. 20MB each)) that is added by creator of topic.    
+&emsp;&emsp;&emsp;1.4.5.1.1 Materials tab shall include documents(.word,.pdf,.pptx(max. 20MB each)) that is added by &emsp;&emsp;&emsp;creator of topic.    
 &emsp;&emsp;&emsp;1.4.5.1.2 Materials tab shall be able to be edited by Creator.  
 &emsp;&emsp;&emsp;1.4.5.1.3 Materials tab shall have pictures maximum 20MB.  
 &emsp;&emsp;&emsp;1.4.5.1.4 Materials tab shall have Youtube videos (via youtube API).  
@@ -90,8 +90,8 @@
 &emsp;&emsp;1.4.5.3. Every Topic shall have a quiz tab.  
 &emsp;&emsp;&emsp;1.4.5.3.1 Quizzes shall consist of multiple choice questions.  
 &emsp;&emsp;&emsp;1.4.5.3.2 Users shall be able to see their scores after clicking the evaluate button at the end.  
-&emsp;&emsp;&emsp;1.4.5.3.3.Creator type users shall be able to edit quizzes tab.
-&emsp;&emsp;&emsp;1.4.5.3.4.Topic packs shall take every single quiz of the topic it includes into consideration while calculating the overall score/completion rate.   
+&emsp;&emsp;&emsp;1.4.5.3.3.Creator type users shall be able to edit quizzes tab.  
+&emsp;&emsp;&emsp;1.4.5.3.4.Topic packs shall take every single quiz of the topic it includes into consideration while &emsp;&emsp;&emsp;calculating the overall score/completion rate.     
 &emsp;1.4.6. Creator type users shall be able to tag the topics they create.  
 &emsp;1.4.7. Every topic shall have a description.  
 &emsp;1.4.8. Every topic shall have a glossary.  
@@ -102,8 +102,8 @@
 &emsp;1.5.3 Main page shall contain a toolbar with login - signup buttons.  
 &emsp;1.5.4 Main page shall contain a list of top topics sorted by average rating.  
 &emsp;1.5.5 Main page shall contain a list of top creators sorted by average rating.  
-&emsp;1.5.6 Main page shall contain a list of categories.  
-&emsp;&emsp;1.5.6.1 Tags shall become categories if they are frequently searched or used.
+&emsp;1.5.6 Main page shall contain a list of categories.    
+&emsp;&emsp;1.5.6.1 Tags shall become categories if they are frequently searched or used.  
 &emsp;1.5.7 Main page shall contain a link to the profile page of logged in user.  
 &emsp;1.5.8 Main page shall contain a list of recommended topics to the user.  
 &emsp;1.5.9 Main page shall contain topics that the user commented on as a list. 
@@ -112,7 +112,7 @@
 <h4>1.7. Recommendation Requirements</h4>
 &emsp;1.7.1. Recommendations shall be based on tags on topics.  
 &emsp;1.7.2. The system shall recommend new topics based on what tags the topic user interacted with.  
-&emsp;1.7.3. The system shall show a link to a topic pack if the topic that is being viewed is included in a topic pack with multiple topics.   
+&emsp;1.7.3. The system shall show a link to a topic pack if the topic that is being viewed is included in a topic pack &emsp;with multiple topics.   
 <h3>2.Non-Functional Requirements</h3>  
 <h4>2.1. Portability</h4>  
 &emsp;2.1.1. The website should support the modern web browsers(chrome, opera, safari etc.) and internet explorer +11  
