@@ -32,7 +32,7 @@
 <h4>1.1. Sign Up/ Sign In Requirements</h4>
 &emsp;1.1.1. New users shall be able to sign-up using a valid e-mail address, a username and a password.  
 &emsp;1.1.2. There shall not be any payment during registration.  
-&emsp;1.1.3. Registered users shall be able to sign-in using their usernames and passwords after they activate their &emsp;accounts via email.  
+&emsp;1.1.3. Registered users shall be able to sign-in using their usernames and passwords after they activate their accounts via email.  
 &emsp;1.1.4. Registered users shall be able to change their password at any time.  
 &emsp;1.1.5. User shall be able to reset password when necessary.  
 &emsp;1.1.6. The system shall ask for a valid organization or domain email for creating a "Creator" type of user.  
@@ -71,7 +71,7 @@
 &emsp;1.4.4. Users shall be able to check topics as "interested" to add it to their list in their main page.   
 &emsp;1.4.5. Every topic shall have a main page consisting of 3 tabs.  
 &emsp;&emsp;1.4.5.1. Every topic shall have a materials tab.  
-&emsp;&emsp;&emsp;1.4.5.1.1 Materials tab shall include documents(.word,.pdf,.pptx(max. 20MB each)) that is added by &emsp;&emsp;&emsp;creator of topic.    
+&emsp;&emsp;&emsp;1.4.5.1.1 Materials tab shall include documents(.word,.pdf,.pptx(max. 20MB each)) that is added by creator of topic.    
 &emsp;&emsp;&emsp;1.4.5.1.2 Materials tab shall be able to be edited by Creator.  
 &emsp;&emsp;&emsp;1.4.5.1.3 Materials tab shall have pictures maximum 20MB.  
 &emsp;&emsp;&emsp;1.4.5.1.4 Materials tab shall have Youtube videos (via youtube API).  
