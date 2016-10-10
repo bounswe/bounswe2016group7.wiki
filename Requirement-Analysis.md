@@ -91,7 +91,7 @@
 &emsp;&emsp;&emsp;1.4.5.3.1 Quizzes shall consist of multiple choice questions.  
 &emsp;&emsp;&emsp;1.4.5.3.2 Users shall be able to see their scores after clicking the evaluate button at the end.  
 &emsp;&emsp;&emsp;1.4.5.3.3.Creator type users shall be able to edit quizzes tab.  
-&emsp;&emsp;&emsp;1.4.5.3.4.Topic packs shall take every single quiz of the topic it includes into consideration while   &emsp;&emsp;&emsp;calculating the overall score/completion rate.     
+&emsp;&emsp;&emsp;1.4.5.3.4.Topic packs shall take every single quiz of the topic it includes into consideration while  &emsp;&emsp;&emsp;calculating the overall score/completion rate.     
 &emsp;1.4.6. Creator type users shall be able to tag the topics they create.  
 &emsp;1.4.7. Every topic shall have a description.  
 &emsp;1.4.8. Every topic shall have a glossary.  
@@ -112,7 +112,7 @@
 <h4>1.7. Recommendation Requirements</h4>
 &emsp;1.7.1. Recommendations shall be based on tags on topics.  
 &emsp;1.7.2. The system shall recommend new topics based on what tags the topic user interacted with.  
-&emsp;1.7.3. The system shall show a link to a topic pack if the topic that is being viewed is included in a topic pack   &emsp;with multiple topics.   
+&emsp;1.7.3. The system shall show a link to a topic pack if the topic that is being viewed is included in a topic pack  &emsp;with multiple topics.   
 <h3>2.Non-Functional Requirements</h3>  
 <h4>2.1. Portability</h4>  
 &emsp;2.1.1. The website should support the modern web browsers(chrome, opera, safari etc.) and internet explorer +11  
