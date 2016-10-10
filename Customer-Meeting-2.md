@@ -20,5 +20,4 @@
 
 **Meeting Outcomes:**
 * Some of the diagrams and mockups are edited..
-* Initial plan edited.
-* Feedback is given and said that The group is on the right way to success.  
+* Initial plan edited. 
