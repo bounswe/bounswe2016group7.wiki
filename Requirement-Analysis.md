@@ -64,19 +64,19 @@
 &emsp;&emsp;&emsp;1.3.2.3.2. Result page shall have a rating filter.  
 &emsp;1.3.3. Users shall be able to search by "Creator" or topic name.       
 <h4>1.4. Topic Requirements</h4>  
-&emsp;1.4.1. Creator type users shall be able to create topics or topic packs.
-&emsp;1.4.2. Creator type users shall be able to delete or modify their own existing topics and topic packs.  
-&emsp;&emsp;1.4.2.1. Creator type users shall be able to add or remove an existing topic to an existing topic pack.
-&emsp;1.4.3. Users shall be able to rate the topics over 5.  
+&emsp;1.4.1. Creator type users shall be able to create topics or topic packs.  
+&emsp;1.4.2. Creator type users shall be able to delete or modify their own existing topics and topic packs.    
+&emsp;&emsp;1.4.2.1. Creator type users shall be able to add or remove an existing topic to an existing topic pack.  
+&emsp;1.4.3. Users shall be able to rate the topics over 5.    
 &emsp;1.4.4. Users shall be able to check topics as "interested" to add it to their list in their main page.   
 &emsp;1.4.5. Every topic shall have a main page consisting of 3 tabs.  
 &emsp;&emsp;1.4.5.1. Every topic shall have a materials tab.  
-&emsp;&emsp;&emsp;1.4.5.1.1 Materials tab shall include documents(.word,.pdf,.pptx(max. 20MB each)) that is added by creator of topic.  
+&emsp;&emsp;&emsp;1.4.5.1.1 Materials tab shall include documents(.word,.pdf,.pptx(max. 20MB each)) that is added by creator of topic.    
 &emsp;&emsp;&emsp;1.4.5.1.2 Materials tab shall be able to be edited by Creator.  
 &emsp;&emsp;&emsp;1.4.5.1.3 Materials tab shall have pictures maximum 20MB.  
 &emsp;&emsp;&emsp;1.4.5.1.4 Materials tab shall have Youtube videos (via youtube API).  
 &emsp;&emsp;&emsp;1.4.5.1.4 Content in materials tab must not exceed 2 pages(Or 6000 characters as text). 
-&emsp;&emsp;&emsp;1.4.5.1.5 Creator can select whether the content in materials tab shall be revealed immediately or with a certain delay(10 mins, 1 hr, 24 hrs, 100 comments, 200 comments).
+&emsp;&emsp;&emsp;1.4.5.1.5 Creator can select whether the content in materials tab shall be revealed immediately or with a certain delay(10 mins, 1 hr, 24 hrs, 100 comments, 200 comments).  
 &emsp;&emsp;1.4.5.2. Every Topic shall have a  discussion tab.  
 &emsp;&emsp;&emsp;1.4.5.2.1. Discussion tab shall display all comments as a list box.  
 &emsp;&emsp;&emsp;&emsp;1.4.5.2.1.1. Comments shall be rateable over 5.  
@@ -91,7 +91,7 @@
 &emsp;&emsp;&emsp;1.4.5.3.1 Quizzes shall consist of multiple choice questions.  
 &emsp;&emsp;&emsp;1.4.5.3.2 Users shall be able to see their scores after clicking the evaluate button at the end.  
 &emsp;&emsp;&emsp;1.4.5.3.3.Creator type users shall be able to edit quizzes tab.
-&emsp;&emsp;&emsp;1.4.5.3.4.Topic packs shall take every single quiz of the topic it includes into consideration while calculating the overall score/completion rate.  
+&emsp;&emsp;&emsp;1.4.5.3.4.Topic packs shall take every single quiz of the topic it includes into consideration while calculating the overall score/completion rate.   
 &emsp;1.4.6. Creator type users shall be able to tag the topics they create.  
 &emsp;1.4.7. Every topic shall have a description.  
 &emsp;1.4.8. Every topic shall have a glossary.  
@@ -112,7 +112,7 @@
 <h4>1.7. Recommendation Requirements</h4>
 &emsp;1.7.1. Recommendations shall be based on tags on topics.  
 &emsp;1.7.2. The system shall recommend new topics based on what tags the topic user interacted with.  
-&emsp;1.7.3. The system shall show a link to a topic pack if the topic that is being viewed is included in a topic pack with multiple topics. 
+&emsp;1.7.3. The system shall show a link to a topic pack if the topic that is being viewed is included in a topic pack with multiple topics.   
 <h3>2.Non-Functional Requirements</h3>  
 <h4>2.1. Portability</h4>  
 &emsp;2.1.1. The website should support the modern web browsers(chrome, opera, safari etc.) and internet explorer +11  
