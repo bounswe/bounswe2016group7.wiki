@@ -17,13 +17,13 @@ Explorer Profile
 ![](https://raw.githubusercontent.com/bounswe/bounswe2016group7/master/Mockups/Create_a_New_Topic%20Filled.png)
 
 ### Material Tab
-![](http://i.imgur.com/L6xjraH.png)
+![](https://i.imgsafe.org/e8aedc7f05.png)
 
 ### Discussion Tab
 ![](https://i.imgsafe.org/e8a3113bfe.png)
 
 ### Quiz Tab
-![](http://i.imgur.com/bbQicil.png)
+![](https://i.imgsafe.org/e8af277635.png)
 
 ### Search and Advanced Search
 ![](http://i.imgur.com/PP43Frg.png)
