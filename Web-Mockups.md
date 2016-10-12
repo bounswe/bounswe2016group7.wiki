@@ -20,7 +20,7 @@ Explorer Profile
 ![](http://i.imgur.com/L6xjraH.png)
 
 ### Discussion Tab
-![](http://tinypic.com/r/2co4pwi/9)
+![](https://i.imgsafe.org/e8a3113bfe.png)
 
 ### Quiz Tab
 ![](http://i.imgur.com/bbQicil.png)
