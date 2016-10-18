@@ -1,7 +1,7 @@
 Customer Milestone 1: “Implementation Kickoff”  
 Date: 13.10.2016  
   
-**Participants:  **
+**Participants:**  
 * Necil Albayrak  
 * Muhammet Yunus Şeker  
 * Yiğit Alperen Bildik  
@@ -12,7 +12,7 @@ Date: 13.10.2016
 * Batuhan Tuna  
 * Uğur Bor  
 
-**Objectives:  **
+**Objectives:**  
 * Present the final mock-ups to the customer and taking feedback.  
 * Finalize the requirements before implementation.  
 * Divide the team into sub-development groups.  
@@ -42,7 +42,7 @@ In general, all of the objectives are met satisfactorily.
 * Tasks are created and divided among team members.  
 * Communication channels were used efficiently.  
 
-**4. Team Process Management  **
+**4. Team Process Management**
 * Every sub-group has a leader who is knowledgeable in their area and the leader is constantly in contact with the communicator.  
 * Communicator is constructing the bridge between customers and group leaders/team members.  
 
