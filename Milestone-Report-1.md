@@ -42,25 +42,17 @@ In general, all of the objectives are met satisfactorily.
  * Frontend – Aydın Aksoy, Necil Albayrak (Lead)  
  * Android - Yiğit Alperen Bildik, Salih Can Egin, Kübra Eşmeli, Denizalp Kapısız(Lead)  
 
-***
-
 **2.Tools and Technologies**  
 * Android Studio will be used for android development and NetBeans(Java) will be used for web development (Still subject to change.).  
-
-***
 
 **3. Execution of Plan**  
 * Objectives are discussed in regular team and customer meetings.  
 * Tasks are created and divided among team members.  
 * Communication channels were used efficiently.  
 
-***
-
 **4. Team Process Management**  
 * Every sub-group has a leader who is knowledgeable in their area and the leader is constantly in contact with the communicator.  
 * Communicator is constructing the bridge between customers and group leaders/team members.  
-
-***
 
 **5. Alignment with the Customer**  
 * General design was met with positive feedback.  
