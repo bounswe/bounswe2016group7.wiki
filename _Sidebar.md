@@ -58,6 +58,11 @@
 
 ***
 
+* <b> Milestone Reports</b>
+  * [Milestone 1 - "Implementation Kickoff"](https://github.com/bounswe/bounswe2016group7/wiki/Milestone-Report-1)  
+
+***
+
 * <b>Useful Information</b>  
   * [General Tutorials](https://github.com/bounswe/bounswe2016group7/wiki/Useful-Information-and-Tutorials)  
   * [About Versioning System](https://github.com/bounswe/bounswe2016group7/wiki/About-Versioning-System)
