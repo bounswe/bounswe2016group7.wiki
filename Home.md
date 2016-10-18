@@ -28,6 +28,9 @@
 * [Meeting 2 - 20.04.2016](https://github.com/bounswe/bounswe2016group7/wiki/Customer-Meeting-2)  
 * [Meeting 3 - 10.10.2016](https://github.com/bounswe/bounswe2016group7/wiki/Customer-Meeting-3)
 
+<h3>Milestone Reports</h3>
+* [Milestone 1 - "Implementation Kickoff"](https://github.com/bounswe/bounswe2016group7/wiki/Milestone-Report-1)  
+
 <h3>About Project</h3>
 * [Project Description](https://github.com/bounswe/bounswe2016group7/wiki/Project-Description)  
 * [Domain Analysis](https://github.com/bounswe/bounswe2016group7/wiki/Domain-Analysis)  
