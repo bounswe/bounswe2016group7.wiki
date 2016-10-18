@@ -33,7 +33,7 @@
 ***
 
 **Assessment of Milestone:**  
-**1.How Well the Objectives are Met:  
+**1.How Well the Objectives are Met:**  
 In general, all of the objectives are met satisfactorily.  
 * Mock-ups are finalized according to customer feedback and requirements are fairly robust for now. 
 * Team is divided into flexible sub-development groups as follows:  
