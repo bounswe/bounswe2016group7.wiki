@@ -1,7 +1,7 @@
 Customer Milestone 1: “Implementation Kickoff”  
 Date: 13.10.2016  
   
-**Participants:  
+*** Participants:  
 * Necil Albayrak  
 * Muhammet Yunus Şeker  
 * Yiğit Alperen Bildik  
