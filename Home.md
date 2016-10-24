@@ -1,4 +1,4 @@
-<h2>uTopic: An exploratory learning platform consisting of bite size information.</h2>
+<h2>uTopic: An exploratory learning platform consisting of bite size information provided by many experts.</h2>
 <p>This is a group project developed by Boğaziçi University Computer Engineering students.</p>
 <h3>Developers</h3>
 [Necil Albayrak](https://github.com/bounswe/bounswe2016group7/wiki/Necil-Albayrak)  
