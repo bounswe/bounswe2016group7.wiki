@@ -1,4 +1,5 @@
 <h2>uTopic: An exploratory learning platform consisting of bite size information provided by many experts.</h2>
+<p>Actual application can be seen<a href="http://54.93.106.33:8080/"> here</a>!
 <p>This is a group project developed by Boğaziçi University Computer Engineering students.</p>
 <h3>Developers</h3>
 [Necil Albayrak](https://github.com/bounswe/bounswe2016group7/wiki/Necil-Albayrak)  
