@@ -23,7 +23,7 @@
 <b>Landing Page</b>: The main page that is displayed to a guest user(a user that is not signed up or logged in).  
 <b>Rating</b>:  A simple positive/negative integer value assigned to any topic, comment or member that shows the consensus of other users about it.  
 <b>Discussion Page/Tab</b>: A page/tab associated with every topic page in the system that the members can comment upon the topic, discuss related material and add further content as they please.  
-<b>Quiz Page/Tab</b>:  A page/tab associated with every topic page in the system that contains short tests consisting of multiple choice questions on the topic so that the members can test their knowledge on the topic. 
+<b>Quiz Page/Tab</b>:  A page/tab associated with every topic page in the system that contains short tests consisting of multiple choice questions on the topic so that the members can test their knowledge on the topic.  
 <b>Review</b>: A special type of a comment.  
 <b>Glossary</b>: A dictionary written by creator to declare some ambiguous words or terms.  
 
