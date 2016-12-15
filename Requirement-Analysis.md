@@ -32,10 +32,9 @@
 <h4>1.1. Sign Up/ Sign In Requirements</h4>
 &emsp;1.1.1. New users shall be able to sign-up using a valid e-mail address, a username and a password.  
 &emsp;1.1.2. There shall not be any payment during registration.  
-&emsp;1.1.3. Registered users shall be able to sign-in using their usernames and passwords after they activate their accounts via email.  
+&emsp;1.1.3. Registered users shall be able to sign-in using their usernames and passwords.  
 &emsp;1.1.4. Registered users shall be able to change their password at any time.  
-&emsp;1.1.5. User shall be able to reset password when necessary.  
-&emsp;1.1.6. The system shall ask for a valid organization or domain email for creating a "Creator" type of user.  
+&emsp;1.1.5. User shall be able to reset password when necessary.   
 <h4>1.2. User Profile Requirements</h4>  
 &emsp;1.2.1. Every user shall have their own profile page where they can access and see information below.    
 &emsp;&emsp;1.2.1.1. Users shall be able to upload a profile picture.  
@@ -56,12 +55,9 @@
 &emsp;&emsp;1.3.2.1. Result page shall show topic headers as a list.  
 &emsp;&emsp;&emsp;1.3.2.1.1. Every result shall be linked to its topic page.  
 &emsp;&emsp;&emsp;1.3.2.1.2. Every result shall display the creator of it.  
-&emsp;&emsp;&emsp;1.3.2.1.3. Every result shall display the first 60 characters of the material of the topic.  
+&emsp;&emsp;&emsp;1.3.2.1.3. Every result shall display the description of the topic.  
 &emsp;&emsp;&emsp;1.3.2.1.4. Every result shall display containing tags related to the query.     
-&emsp;&emsp;&emsp;1.3.2.1.5. Every result shall display the creation date.  
-&emsp;&emsp;1.3.2.3. Result page shall have a filter section on the side of page.  
-&emsp;&emsp;&emsp;1.3.2.3.1. Result page shall have a date filter.   
-&emsp;&emsp;&emsp;1.3.2.3.2. Result page shall have a rating filter.  
+&emsp;&emsp;&emsp;1.3.2.1.5. Every result shall display the creation date.   
 &emsp;1.3.3. Users shall be able to search by "Creator" or topic name.       
 <h4>1.4. Topic Requirements</h4>  
 &emsp;1.4.1. Creator type users shall be able to create topics or topic packs.  
@@ -71,42 +67,36 @@
 &emsp;1.4.4. Users shall be able to check topics as "interested" to add it to their list in their main page.   
 &emsp;1.4.5. Every topic shall have a main page consisting of 3 tabs.  
 &emsp;&emsp;1.4.5.1. Every topic shall have a materials tab.  
-&emsp;&emsp;&emsp;1.4.5.1.1 Materials tab shall include documents(.word,.pdf,.pptx(max. 20MB each)) that is added by creator of topic.    
+&emsp;&emsp;&emsp;1.4.5.1.1 Materials tab shall include content that is added by creator of topic.    
 &emsp;&emsp;&emsp;1.4.5.1.2 Materials tab shall be able to be edited by Creator.  
-&emsp;&emsp;&emsp;1.4.5.1.3 Materials tab shall have pictures maximum 20MB.  
-&emsp;&emsp;&emsp;1.4.5.1.4 Materials tab shall have Youtube videos (via youtube API).  
-&emsp;&emsp;&emsp;1.4.5.1.4 Content in materials tab must not exceed 2 pages(Or 6000 characters as text). 
+&emsp;&emsp;&emsp;1.4.5.1.3 Materials tab shall have pictures.  
+&emsp;&emsp;&emsp;1.4.5.1.4 Materials tab shall have Youtube videos.   
 &emsp;&emsp;&emsp;1.4.5.1.5 Creator can select whether the content in materials tab shall be revealed immediately or with a certain delay(10 mins, 1 hr, 24 hrs, 100 comments, 200 comments).  
 &emsp;&emsp;1.4.5.2. Every Topic shall have a  discussion tab.  
 &emsp;&emsp;&emsp;1.4.5.2.1. Discussion tab shall display all comments as a list box.  
-&emsp;&emsp;&emsp;&emsp;1.4.5.2.1.1. Comments shall be rateable over 5.  
+&emsp;&emsp;&emsp;&emsp;1.4.5.2.1.1. Comments shall be upvotable or downvotable.  
 &emsp;&emsp;&emsp;&emsp;1.4.5.2.1.2. Comments shall contain username of Commentor as a link to user profile.  
-&emsp;&emsp;&emsp;&emsp;1.4.5.2.1.3. Comments shall have profile picture of Commentor.  
-&emsp;&emsp;&emsp;&emsp;1.4.5.2.1.4. Comments shall have a date/time information.  
-&emsp;&emsp;&emsp;&emsp;1.4.5.2.1.5. Comments shall have a rate information.  
+&emsp;&emsp;&emsp;&emsp;1.4.5.2.1.3. Comments shall have a date/time information.  
+&emsp;&emsp;&emsp;&emsp;1.4.5.2.1.4. Comments shall have a rate information.  
 &emsp;&emsp;&emsp;1.4.5.2.2. Creator of that topic shall be able to hide comments.  
-&emsp;&emsp;&emsp;1.4.5.2.3. Users shall be able to add new comments.  
-&emsp;&emsp;&emsp;1.4.5.2.4. Users shall be able to hide their comments.  
+&emsp;&emsp;&emsp;1.4.5.2.3. Users shall be able to add new comments.   
 &emsp;&emsp;1.4.5.3. Every Topic shall have a quiz tab.  
 &emsp;&emsp;&emsp;1.4.5.3.1 Quizzes shall consist of multiple choice questions.  
 &emsp;&emsp;&emsp;1.4.5.3.2 Users shall be able to see their scores after clicking the evaluate button at the end.  
 &emsp;&emsp;&emsp;1.4.5.3.3.Creator type users shall be able to edit quizzes tab.  
 &emsp;&emsp;&emsp;1.4.5.3.4.Topic packs shall take every single quiz of the topic it includes into consideration while calculating the overall score/completion rate.     
 &emsp;1.4.6. Creator type users shall be able to tag the topics they create.  
-&emsp;1.4.7. Every topic shall have a description.  
-&emsp;1.4.8. Every topic shall have a glossary.  
-&emsp;1.4.9. Creator shall be able to edit glossary.  
+&emsp;1.4.7. Every topic shall have a description.   
 <h4>1.5. Main Page Requirements</h4>
 &emsp;1.5.1 When site is opened by guest user main page shall be displayed.  
-&emsp;1.5.2 Main page shall contain a header with a search bar, with filtering options.  
+&emsp;1.5.2 Main page shall contain a header with a search bar.  
 &emsp;1.5.3 Main page shall contain a toolbar with login - signup buttons.  
 &emsp;1.5.4 Main page shall contain a list of top topics sorted by average rating.  
 &emsp;1.5.5 Main page shall contain a list of top creators sorted by average rating.  
 &emsp;1.5.6 Main page shall contain a list of categories.    
 &emsp;&emsp;1.5.6.1 Tags shall become categories if they are frequently searched or used.  
 &emsp;1.5.7 Main page shall contain a link to the profile page of logged in user.  
-&emsp;1.5.8 Main page shall contain a list of recommended topics to the user.  
-&emsp;1.5.9 Main page shall contain topics that the user commented on as a list. 
+&emsp;1.5.8 Main page shall contain a list of recommended topics to the user.   
 <h4>1.6. Mobile App Requirements</h4>
 &emsp;1.6.1. Mobile App shall have all functions that website has.    
 <h4>1.7. Recommendation Requirements</h4>
