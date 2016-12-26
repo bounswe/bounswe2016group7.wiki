@@ -77,4 +77,8 @@ In this milestone we were planning the
  * Discord App and Whatsapp for communication
  * Biteable for video presentation
 
-### Objectives of the Milestone
+### How Well The Objectives Met and Lessons Learned
+ * For back-end all objectives are met. We see that Spring is a framework that really helps a back-end developer to make connections with database and models. With the help of it we finalize all back-end in a very fast way. Also the good communication between back-end members help us to finalize it faster. Bugs are fixed fast, there was no problem.
+ * For front-end all major objectives are met. We see that implementing front-end is faster when there is a working back-end function behind it. So we change our working style to not working synchronously. Front-end waited back-end to finish a minor functionality, then implemented it with the help of the good communication between team members. By doing this, our work progress increased importantly.
+ * For android all objectives are met. We see that there is a clear and excellent communication between back-end and android team so this factor made android project finalize faster. Communication on discord also was the crucial point.
+ * As the final lesson learned, we see that we are working better when we are together. The power of friendship made us work more passionately. We are all happy at the end of the semester as a group.
