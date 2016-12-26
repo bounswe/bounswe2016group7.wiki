@@ -32,6 +32,7 @@
 <h3>Milestone Reports</h3>
 * [Milestone 1 - "Implementation Kickoff"](https://github.com/bounswe/bounswe2016group7/wiki/Milestone-Report-1)  
 * [Milestone 2 - "Initial Demo](https://github.com/bounswe/bounswe2016group7/wiki/Milestone-Report-2)
+* [Milestone 2 - "Initial Demo](https://github.com/bounswe/bounswe2016group7/wiki/Milestone-3-%22Final-Demo%22-22-12-2016)
 
 <h3>About Project</h3>
 * [Project Description](https://github.com/bounswe/bounswe2016group7/wiki/Project-Description)  
