@@ -60,8 +60,8 @@
 
 * <b> Milestone Reports</b>
   * [Milestone 1 - "Implementation Kickoff"](https://github.com/bounswe/bounswe2016group7/wiki/Milestone-Report-1)  
-  * [Milestone 2 - "Initial Demo"](https://github.com/bounswe/bounswe2016group7/wiki/Milestone-Report-2);
-
+  * [Milestone 2 - "Initial Demo"](https://github.com/bounswe/bounswe2016group7/wiki/Milestone-Report-2)
+  * [Milestone 3 - "Final Demo"](https://github.com/bounswe/bounswe2016group7/wiki/Milestone-Report-2)
 ***
 
 * <b>Useful Information</b>  
