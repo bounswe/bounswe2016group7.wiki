@@ -5,6 +5,7 @@
 * Aydin Aksoy
 * Denizalp Kapisiz
 * Ugur Bor
+* Batuhan Tuna
 * Necil Albayrak
 * Kubra Esmeli
 * Yigit Alp Bildik
